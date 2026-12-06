@@ -8,4 +8,4 @@ Create one with `/new-niche <slug>` (from [_template.md](_template.md)).
 
 | Niche | Slug (folder in `projects/`) | Playbook |
 |---|---|---|
-| — | — | — |
+| Clínicas dentárias | `clinicas-dentarias` | [clinicas-dentarias.md](clinicas-dentarias.md) |
