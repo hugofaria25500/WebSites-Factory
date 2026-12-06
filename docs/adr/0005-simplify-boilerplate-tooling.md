@@ -1,6 +1,6 @@
 # ADR 0005 — Simplify the boilerplate tooling
 
-- **Status:** Accepted
+- **Status:** Accepted — CI and Dependabot scope amended by [ADR 0006](0006-website-factory-monorepo.md)
 - **Date:** 2026-12-04
 - **Supersedes (in part):** [ADR 0004](0004-containers-ci-and-git-hooks.md) — sections 3 (git hooks) and 4 (image scans, weekly run, PR title check), and the production compose file
 

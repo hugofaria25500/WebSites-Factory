@@ -4,18 +4,22 @@ description: End-to-end workflow to build a new feature across database, backend
 argument-hint: <short feature description>
 ---
 
-# New feature workflow
+# New feature workflow (webapp)
+
+> **Project:** a webapp — `projects/<niche>/<company>/` or `templates/webapp/`. Find it from the user's request or ask; paths below are relative to that project folder. Read its `CLAUDE.md` first.
+
+On a **website**, a "feature" is usually a page or section: use `/new-page` or `/new-component`.
 
 Feature requested: **$ARGUMENTS**
 
 Follow the steps in order. Do not skip the approval gate.
 
 ## 1. Understand
-- Read `CLAUDE.md` and the reference feature (`backend/.../project/`, `frontend/src/features/projects/`).
+- Read the root and project `CLAUDE.md`, `docs/brief.md` and the reference feature (`backend/.../project/`, `frontend/src/features/projects/`).
 - List open questions (business rules, who can do what, validations, edge cases). Ask them before continuing if anything is unclear.
 
 ## 2. Spec
-- Create a branch: `git switch -c feat/<feature-name>`.
+- Create a branch: `git switch -c feat/<company>-<feature-name>`.
 - Copy `docs/features/_template.md` to `docs/features/<feature-name>.md` and fill it (status: `Draft`). You can delegate to the `architect` agent.
 
 ## 3. Plan → ⛔ wait for approval

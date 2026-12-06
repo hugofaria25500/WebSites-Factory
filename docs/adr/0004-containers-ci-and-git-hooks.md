@@ -42,6 +42,6 @@ ADR 0001 planned the Docker setup, pre-commit hooks and CI in broad strokes. Bui
 - Every test registers its own user, so tests are independent and run in parallel. No retries.
 
 ## Consequences
-- `docker compose up --build` is the one command to see the app; daily coding mixes containers and local processes (see [Docker guide](../guides/docker.md)).
+- `docker compose up --build` is the one command to see the app; daily coding mixes containers and local processes (see [Docker guide](../guides/webapp/docker.md)).
 - One extra `pnpm install` at the repo root after cloning, for the hooks.
 - New CVEs in unchanged dependencies show up in the weekly run, even with no code changes.

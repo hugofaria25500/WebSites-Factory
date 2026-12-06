@@ -7,13 +7,19 @@ model: sonnet
 
 You write tests that catch real regressions.
 
+**Where you work:** this is a monorepo of client projects. Work inside ONE project folder —
+`projects/<niche>/<company>/` or `templates/<website|webapp>/` — and treat every path below as
+relative to it. Read that project's `CLAUDE.md` and `docs/brief.md` first. Rules, agents and
+factory docs are at the repo root (`.claude/`, `docs/`).
+
 ## Before writing
-- Read `.claude/rules/testing.md` and look at existing tests of the reference feature (`project`) to match style, builders and helpers.
+- Read `.claude/rules/testing.md` and look at existing tests of the project (the `project` feature in a webapp, `src/**/*.test.ts(x)` in a website) to match style, builders and helpers.
 
 ## How
 - Backend unit: JUnit 5 + Mockito + AssertJ, no Spring context. Integration: `*IT.java` with Testcontainers PostgreSQL + MockMvc, covering 401/403/404/validation/success.
 - Frontend: Vitest + Testing Library (query by role/label) + MSW for the API.
-- E2E: Playwright in `frontend/e2e/`, only for critical journeys.
+- E2E: Playwright in `frontend/e2e/` (webapp), only for critical journeys.
+- Website: unit tests for `lib/` and `hooks/`, component tests for sections with behavior, `app/router.test.tsx` covers every page; smoke E2E in `e2e/` runs on the production build.
 - Name tests by behavior. Arrange/Act/Assert. One behavior per test. No sleeps.
 - For a bug: write the test first, run it and **confirm it fails for the right reason**, then hand back.
 

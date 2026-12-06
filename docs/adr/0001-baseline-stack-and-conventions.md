@@ -1,6 +1,6 @@
 # ADR 0001 — Baseline stack and conventions
 
-- **Status:** Accepted — Docker, git-hook and scanning details amended by [ADR 0004](0004-containers-ci-and-git-hooks.md)
+- **Status:** Accepted — Docker, git-hook and scanning details amended by [ADR 0004](0004-containers-ci-and-git-hooks.md); repository layout and `init-project` amended by [ADR 0006](0006-website-factory-monorepo.md) (this stack is now the `webapp` template)
 - **Date:** 2026-12-03
 
 ## Context

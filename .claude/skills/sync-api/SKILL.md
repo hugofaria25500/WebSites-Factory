@@ -5,6 +5,8 @@ description: Regenerate the frontend TypeScript API client (orval) from the back
 
 # Sync the API client
 
+> **Project:** a webapp. Find it from the user's request or ask; paths below are relative to that project folder. Read its `CLAUDE.md` first.
+
 1. Update the contract: `cd backend && ./mvnw verify` — it rewrites `docs/api/openapi.json` from the code (no running server needed).
 2. Regenerate: `cd frontend && pnpm api:generate`.
    This rewrites `frontend/src/api/generated/` — never edit those files by hand.

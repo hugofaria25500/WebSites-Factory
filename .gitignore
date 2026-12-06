@@ -20,18 +20,20 @@ Thumbs.db
 .claude/settings.local.json
 CLAUDE.local.md
 
-# ---- Backend (Maven) ----
-backend/target/
-backend/.mvn/wrapper/maven-wrapper.jar
-
-# ---- Frontend (Node) ----
+# ---- Build output and dependencies (any template or project) ----
 node_modules/
-frontend/dist/
-frontend/coverage/
-frontend/playwright-report/
-frontend/test-results/
+dist/
+coverage/
+playwright-report/
+test-results/
 *.tsbuildinfo
+.wrangler/
+**/backend/target/
+**/backend/.mvn/wrapper/maven-wrapper.jar
 
 # ---- Logs ----
 *.log
 logs/
+
+# ---- Website release packages (/launch) ----
+release/

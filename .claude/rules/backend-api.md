@@ -1,7 +1,7 @@
 ---
 paths:
-  - "backend/**"
-  - "frontend/src/api/**"
+  - "**/backend/**"
+  - "**/frontend/src/api/**"
 ---
 
 # REST API rules

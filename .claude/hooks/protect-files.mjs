@@ -20,11 +20,12 @@ if (/\.(pem|key|p12|jks)$/i.test(name)) {
   deny(`"${rel}" looks like a key/certificate and is protected.`);
 }
 
-// 2. Generated code: regenerate instead of editing.
-if (rel.startsWith('frontend/src/api/generated/')) {
+// 2. Generated code: regenerate instead of editing. Matches the webapp template and every
+//    project created from it (projects/<niche>/<company>/frontend/...).
+if (/(^|\/)frontend\/src\/api\/generated\//.test(rel)) {
   deny('Generated API client. Change the backend contract and run `pnpm api:generate` (see /sync-api).');
 }
-if (rel === 'docs/api/openapi.json') {
+if (/(^|\/)docs\/api\/openapi\.json$/.test(rel)) {
   deny('Generated API contract. Change the backend controllers/DTOs and run `./mvnw verify` to regenerate it.');
 }
 

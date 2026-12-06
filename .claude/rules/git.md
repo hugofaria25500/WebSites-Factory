@@ -4,6 +4,8 @@
 - `main` is always deployable. Never commit directly to it.
 - Short-lived branches (ideally < 2 days), named `<type>/<short-description>`:
   - `feat/project-archiving`, `fix/login-redirect-loop`, `chore/bump-spring-boot`, `docs/setup-guide`, `refactor/extract-pagination`
+  - Client work names the company: `feat/sorriso-azul-services-page`, `fix/fit-lab-mobile-menu`.
+- One branch / PR touches **one project** (or one template, or the factory itself). CI then checks only what changed.
 - Rebase on `main` before opening/merging a PR. Squash-merge into `main`.
 
 ## Commits — Conventional Commits
@@ -21,7 +23,11 @@ Format: `<type>(<scope>): <summary>`
 | `perf` | Performance improvement |
 | `build` | Build system, Docker |
 
-- **Scope** = area or feature: `backend`, `frontend`, `auth`, `project`, `infra`, `docs`.
+- **Scope** = what changed:
+  - a client project → the company slug: `feat(sorriso-azul): add implants page`
+  - a template → `website-template`, `webapp-template` (add the area if useful: `fix(webapp-template): ...`)
+  - the factory itself → `factory`, `scripts`, `ci`, `claude` (rules/agents/skills), `docs`
+  - inside a webapp, the area or feature is fine too: `backend`, `frontend`, `auth`, `infra`.
 - **Summary:** imperative, lowercase, no period, ≤ 72 chars. `feat(project): add archive endpoint`.
 - Breaking change: add `!` (`feat(api)!: ...`) and a `BREAKING CHANGE:` footer.
 - One logical change per commit. Don't mix formatting with behavior changes.

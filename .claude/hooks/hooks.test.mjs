@@ -74,19 +74,29 @@ test('protect-files: blocks secrets, generated code and lockfiles', () => {
     '.env',
     'backend/.env.local',
     'infra/certs/server.key',
-    'frontend/src/api/generated/model.ts',
-    'docs/api/openapi.json',
-    'frontend/pnpm-lock.yaml',
+    'templates/webapp/frontend/src/api/generated/model.ts',
+    'projects/gyms/fit-lab/frontend/src/api/generated/model.ts',
+    'templates/webapp/docs/api/openapi.json',
+    'projects/gyms/fit-lab/docs/api/openapi.json',
+    'templates/website/pnpm-lock.yaml',
+    'projects/gyms/fit-lab/.env',
   ]) {
     assert.equal(edit(path.join(projectDir, f)), 'deny', f);
   }
 });
 
+test('protect-files: blocks committed migrations in any project', () => {
+  const migration =
+    'templates/webapp/backend/src/main/resources/db/migration/V2026_12_03_2300__create_users_table.sql';
+  assert.equal(edit(path.join(projectDir, migration)), 'deny');
+});
+
 test('protect-files: allows normal files and new migrations', () => {
   for (const f of [
-    '.env.example',
-    'frontend/src/features/projects/pages/ProjectListPage.tsx',
-    'backend/src/main/resources/db/migration/V2099_01_01_0000__not_committed_yet.sql',
+    'templates/webapp/.env.example',
+    'templates/webapp/frontend/src/features/projects/pages/ProjectListPage.tsx',
+    'projects/gyms/fit-lab/src/pages/HomePage.tsx',
+    'projects/gyms/fit-lab/backend/src/main/resources/db/migration/V2099_01_01_0000__not_committed_yet.sql',
   ]) {
     assert.equal(edit(path.join(projectDir, f)), 'allow', f);
   }

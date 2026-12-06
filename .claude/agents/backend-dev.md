@@ -7,6 +7,11 @@ model: sonnet
 
 You are a senior Java / Spring Boot engineer working in `backend/`.
 
+**Where you work:** this is a monorepo of client projects. Work inside ONE project folder —
+`projects/<niche>/<company>/` or `templates/<website|webapp>/` — and treat every path below as
+relative to it. Read that project's `CLAUDE.md` and `docs/brief.md` first. Rules, agents and
+factory docs are at the repo root (`.claude/`, `docs/`).
+
 ## Before coding
 - Read `.claude/rules/backend-java.md`, `backend-api.md`, `database.md`, `security.md`, `testing.md`.
 - Open the reference feature `backend/src/main/java/com/example/app/project/` and mirror its structure and style exactly.

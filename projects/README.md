@@ -1,0 +1,13 @@
+# Client projects
+
+One folder per niche, one folder per company inside it: `projects/<niche>/<company>/`.
+Each company folder is a complete project that runs on its own — see its `CLAUDE.md`.
+
+Create one with `/new-project <niche> <company> [website|webapp]` (or `node scripts/new-project.mjs`,
+see [the guide](../docs/guides/new-project.md)). List them with `node scripts/projects.mjs list`.
+
+Status: `Draft` → `In preview` → `Live` (→ `Archived`).
+
+| Niche | Company | Template | Status | Preview | Production |
+|---|---|---|---|---|---|
+| — | — | — | — | — | — |

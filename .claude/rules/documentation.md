@@ -5,9 +5,13 @@ Docs are part of the change, not an afterthought. Keep them **short, simple and 
 ## What to write, when
 | Situation | Document | Where |
 |---|---|---|
-| New feature | Feature spec (before coding) | `docs/features/<feature>.md` (from `_template.md`) |
-| Technical decision (new library, pattern, infra change, deviation from a rule) | ADR | `docs/adr/NNNN-title.md` (from `_template.md`) |
-| Setup or command changed | Update guide | `README.md` / `docs/guides/` |
+| New client project | Client brief | `<project>/docs/brief.md` (created by `/new-project`) |
+| New niche | Niche playbook | `docs/niches/<niche>.md` (from `_template.md`, `/new-niche`) |
+| New webapp feature | Feature spec (before coding) | `<project>/docs/features/<feature>.md` (from `_template.md`) |
+| Decision for the whole factory or a template | ADR | `docs/adr/NNNN-title.md` (repo root) |
+| Decision for one client project only | Project ADR | `<project>/docs/adr/NNNN-title.md` (numbered from 0001) |
+| Something learned on a project that helps the whole niche | Update the playbook | `docs/niches/<niche>.md` |
+| Setup or command changed | Update guide | `README.md` / `docs/guides/` / the project's `CLAUDE.md` |
 | New rule or convention | Update the rule | `.claude/rules/*.md` |
 | Public API changed | OpenAPI annotations | Controller code (spec is generated) |
 | Non-obvious code | A "why" comment | In the code |

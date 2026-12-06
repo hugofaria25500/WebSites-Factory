@@ -6,6 +6,8 @@ argument-hint: <what the migration does>
 
 # New database migration
 
+> **Project:** a webapp. Find it from the user's request or ask; paths below are relative to that project folder. Read its `CLAUDE.md` first.
+
 Change: **$ARGUMENTS**
 
 1. Read `.claude/rules/database.md` and the existing migrations in `backend/src/main/resources/db/migration/`.

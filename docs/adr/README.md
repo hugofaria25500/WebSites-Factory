@@ -1,5 +1,7 @@
 # Architecture Decision Records (ADRs)
 
+These are the **factory-wide** ADRs: they apply to the templates, the rules and every project. Decisions for one client live in that project's `docs/adr/`.
+
 An ADR records **one technical decision**: the context, the options, what we chose and why.
 They answer the question *"why is it done this way?"* months later.
 
@@ -22,3 +24,6 @@ Use the `/new-adr` skill or copy [_template.md](_template.md).
 | [0003](0003-frontend-api-contract-and-tooling.md) | Frontend API contract, client generation and tooling versions | Accepted |
 | [0004](0004-containers-ci-and-git-hooks.md) | Containers, CI, git hooks and E2E | Accepted (partly superseded by 0005) |
 | [0005](0005-simplify-boilerplate-tooling.md) | Simplify the boilerplate tooling | Accepted |
+| [0006](0006-website-factory-monorepo.md) | Website factory: one monorepo with templates and client projects | Accepted |
+| [0007](0007-website-template.md) | Website template: static React SPA, contact by phone/WhatsApp/email | Accepted |
+| [0008](0008-hosting-cloudflare-previews-hostinger-production.md) | Hosting: Cloudflare Pages for client previews, Hostinger for production | Accepted |
