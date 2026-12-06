@@ -1,0 +1,60 @@
+{
+  "skipToContent": "Saltar para o conteúdo",
+  "nav": {
+    "main": "Navegação principal",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "home": "Início",
+    "services": "Serviços",
+    "about": "Sobre nós",
+    "contact": "Contactos",
+    "privacy": "Política de privacidade",
+    "team": "Equipa",
+    "agreements": "Convénios e seguros"
+  },
+  "health": {
+    "ersRegistration": "Entidade inscrita na ERS com o n.º {{number}}",
+    "establishmentRegistry": "Estabelecimento registado na ERS com o n.º {{number}}",
+    "operatingLicence": "Licença de funcionamento n.º {{number}}"
+  },
+  "contact": {
+    "call": "Ligar",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "whatsappMessage": "Olá! Gostaria de mais informações.",
+    "emailSubject": "Pedido de informação",
+    "whatsappFloating": "Falar connosco no WhatsApp",
+    "directions": "Como chegar",
+    "phoneLabel": "Telefone",
+    "emailLabel": "Email",
+    "addressLabel": "Morada",
+    "hoursLabel": "Horário",
+    "closedOtherDays": "Encerrado nos restantes dias"
+  },
+  "cta": {
+    "book": "Marcar agora",
+    "learnMore": "Saber mais"
+  },
+  "footer": {
+    "social": "Redes sociais",
+    "rights": "© {{year}} {{legalName}}. Todos os direitos reservados.",
+    "taxId": "NIF {{taxId}}",
+    "complaints": "Livro de Reclamações"
+  },
+  "language": {
+    "label": "Idioma",
+    "switchTo": "Mudar para {{language}}",
+    "pt-PT": "Português",
+    "en": "English"
+  },
+  "errorState": {
+    "title": "Algo correu mal",
+    "description": "Não foi possível mostrar esta página. Tente novamente.",
+    "retry": "Tentar novamente"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "A página que procura não existe ou foi movida.",
+    "home": "Ir para o início"
+  }
+}
