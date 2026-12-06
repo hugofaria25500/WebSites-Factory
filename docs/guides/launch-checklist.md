@@ -24,6 +24,7 @@ before a site goes to production.
 - [ ] Privacy policy reviewed with the client, "last updated" date filled, matches what the site does
 - [ ] Livro de Reclamações link in the footer; legal name + NIF visible
 - [ ] Niche notices from the playbook (e.g. health regulator registration number)
+- [ ] Health sites: `site.health` filled, licence number for every professional shown, no forbidden wording (free, best, guaranteed), no patient testimonials
 - [ ] Any third-party script/embed added → policy, CSP (`.htaccess` + `_headers`) and consent updated
 
 **Quality**

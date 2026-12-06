@@ -1,5 +1,6 @@
 import { MailIcon, MapPinIcon, PhoneIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { HealthRegistration } from '@/components/HealthRegistration';
 import { OpeningHoursList } from '@/components/OpeningHoursList';
 import { Button } from '@/components/ui/button';
 import { site } from '@/config/site';
@@ -53,6 +54,7 @@ export function ContactDetails() {
       <div className="space-y-3 rounded-lg border bg-card p-6">
         <h2 className="text-lg font-medium">{t('contact.hoursLabel')}</h2>
         <OpeningHoursList />
+        <HealthRegistration health={site.health} />
       </div>
     </div>
   );

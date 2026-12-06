@@ -21,8 +21,9 @@ Follow the checklist in `/docs/guides/launch-checklist.md` and the rules in `.cl
 4. Accessibility: alt text, heading order, link/button names, contrast of the brand tokens in `globals.css` (≥ 4.5:1 for text pairs).
 5. Performance: `pnpm build` output — `vendor` chunk size, image sizes in `public/` and `src/assets/` (flag > 300 KB), lazy images below the fold.
 6. Legal: privacy policy matches what the site does (third-party scripts? analytics? embeds?), Complaints Book link, legal name + NIF in the footer, niche-specific notices from the playbook.
-7. Deploy: `public/.htaccess` host rule matches `site.url`; CSP allows every third-party domain the site uses; `wrangler.toml` name; `_headers` keeps `noindex` (preview only).
-8. Run `pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm e2e` and report the real results.
+7. Niche rules: read the Legal section of `/docs/niches/<niche>.md` and check each item. Health: `site.health` filled; a licence number for every professional on the team page; no `grátis`, `gratuito`, `melhor`, `garantido`, `sem dor` in `src/i18n`; no patient testimonials.
+8. Deploy: `public/.htaccess` host rule matches `site.url`; CSP allows every third-party domain the site uses; `wrangler.toml` name; `_headers` keeps `noindex` (preview only).
+9. Run `pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm e2e` and report the real results.
 
 ## Output
 Findings grouped as **Blocker** (must fix before going live) / **Should fix** / **Nice to have**, each with `file:line` and the fix. End with: **Ready for preview** / **Ready for launch** / **Not ready**.

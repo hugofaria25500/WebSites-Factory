@@ -11,6 +11,34 @@ export type OpeningHours = {
   closes: string;
 };
 
+/**
+ * Registration data that Portuguese law requires in every health advertisement, websites
+ * included (ERS Regulamento n.º 1058/2016, art. 2.º). Leave the whole block out for sites that
+ * are not about health care.
+ */
+export type HealthRegistration = {
+  /** Registration number of the entity at the ERS (Entidade Reguladora da Saúde). */
+  ersRegistration?: string;
+  /** Registry number of the establishment at the ERS, when the site is about the establishment. */
+  establishmentRegistry?: string;
+  /** Operating licence number, when the establishment needs a licence for its activity. */
+  operatingLicence?: string;
+};
+
+/** A person shown on the Team page. Role and qualifications are text in i18n (team:members.<id>). */
+export type TeamMember = {
+  /** Stable id: names the i18n keys `team:members.<id>.role` and `.qualifications`. */
+  id: string;
+  /** Full name, as registered. */
+  name: string;
+  /** Professional licence (cédula) number. Mandatory for health professionals. */
+  licenseNumber?: string;
+  /** Body that issued the licence, e.g. "OMD" (dentists) or "Ordem dos Médicos". */
+  licenseBody?: string;
+  /** Photo under public/, e.g. "/team/ana-silva.jpg" (square, at least 400×400). Empty = none. */
+  photo?: string;
+};
+
 export type SiteConfig = {
   /** Public brand name, shown in the header and page titles. */
   name: string;
@@ -44,6 +72,8 @@ export type SiteConfig = {
     mapsUrl: string;
   };
   openingHours: readonly OpeningHours[];
+  /** Health-care sites only: the registration numbers shown in the footer and contact page. */
+  health?: HealthRegistration;
   /** Full profile URLs. Leave a network out if the business doesn't use it. */
   social: Partial<Record<'instagram' | 'facebook' | 'linkedin' | 'tiktok' | 'youtube', string>>;
 };

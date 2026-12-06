@@ -1,20 +1,28 @@
 import aboutEn from './locales/en/about.json';
+import agreementsEn from './locales/en/agreements.json';
 import commonEn from './locales/en/common.json';
 import contactEn from './locales/en/contact.json';
 import homeEn from './locales/en/home.json';
 import privacyEn from './locales/en/privacy.json';
 import servicesEn from './locales/en/services.json';
+import teamEn from './locales/en/team.json';
 import aboutPt from './locales/pt-PT/about.json';
+import agreementsPt from './locales/pt-PT/agreements.json';
 import commonPt from './locales/pt-PT/common.json';
 import contactPt from './locales/pt-PT/contact.json';
 import homePt from './locales/pt-PT/home.json';
 import privacyPt from './locales/pt-PT/privacy.json';
 import servicesPt from './locales/pt-PT/services.json';
+import teamPt from './locales/pt-PT/team.json';
 
 export const DEFAULT_LANGUAGE = 'pt-PT';
-/** Portuguese-only site: keep just 'pt-PT', delete the en/ files and remove LanguageSwitcher. */
-export const SUPPORTED_LANGUAGES = ['pt-PT', 'en'] as const;
-export type Language = (typeof SUPPORTED_LANGUAGES)[number];
+const LANGUAGES = ['pt-PT', 'en'] as const;
+export type Language = (typeof LANGUAGES)[number];
+/**
+ * Portuguese-only site (e.g. health care aimed at residents, see the niche playbook): keep just
+ * 'pt-PT' in LANGUAGES and delete the en/ files. The language switcher then hides itself.
+ */
+export const SUPPORTED_LANGUAGES: readonly Language[] = LANGUAGES;
 
 export const defaultNS = 'common';
 
@@ -25,6 +33,8 @@ export const resources = {
     home: homePt,
     services: servicesPt,
     about: aboutPt,
+    team: teamPt,
+    agreements: agreementsPt,
     contact: contactPt,
     privacy: privacyPt,
   },
@@ -33,6 +43,8 @@ export const resources = {
     home: homeEn,
     services: servicesEn,
     about: aboutEn,
+    team: teamEn,
+    agreements: agreementsEn,
     contact: contactEn,
     privacy: privacyEn,
   },

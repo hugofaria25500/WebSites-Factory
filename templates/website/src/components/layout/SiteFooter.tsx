@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
+import { HealthRegistration } from '@/components/HealthRegistration';
 import { OpeningHoursList } from '@/components/OpeningHoursList';
 import { pathOf } from '@/config/pages';
 import { site } from '@/config/site';
@@ -33,6 +34,7 @@ export function SiteFooter() {
               </a>
             </p>
           </address>
+          <HealthRegistration health={site.health} />
         </div>
 
         <div className="space-y-3">
