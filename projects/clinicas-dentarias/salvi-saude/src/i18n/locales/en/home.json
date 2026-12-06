@@ -54,5 +54,34 @@
   "finalCta": {
     "title": "Ready to start?",
     "subtitle": "Get in touch today. We reply quickly."
+  },
+  "trust": {
+    "label": "At a glance",
+    "location": "In {{city}}",
+    "areas": "Medicine and dental medicine",
+    "booking": "Book by phone or WhatsApp",
+    "ers": "ERS registration no. {{number}}"
+  },
+  "why": {
+    "title": "Why Salvi-Saúde",
+    "items": {
+      "first": {
+        "title": "[PLACEHOLDER: reason 1]",
+        "text": "[PLACEHOLDER: verifiable fact from the brief]"
+      },
+      "second": {
+        "title": "[PLACEHOLDER: reason 2]",
+        "text": "[PLACEHOLDER: verifiable fact from the brief]"
+      },
+      "third": {
+        "title": "[PLACEHOLDER: reason 3]",
+        "text": "[PLACEHOLDER: verifiable fact from the brief]"
+      }
+    }
+  },
+  "team": {
+    "title": "Our team",
+    "subtitle": "Professionals who take care of you.",
+    "seeAll": "Meet the team"
   }
 }

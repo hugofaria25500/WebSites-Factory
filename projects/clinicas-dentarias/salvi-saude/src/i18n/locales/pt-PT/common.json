@@ -10,7 +10,8 @@
     "contact": "Contactos",
     "privacy": "Política de privacidade",
     "team": "Equipa",
-    "agreements": "Convénios e seguros"
+    "agreements": "Convénios e seguros",
+    "book": "Marcar consulta"
   },
   "health": {
     "ersRegistration": "Entidade inscrita na ERS com o n.º {{number}}",

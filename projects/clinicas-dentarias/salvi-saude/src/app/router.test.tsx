@@ -1,12 +1,26 @@
 import { screen, within } from '@testing-library/react';
-import { pages } from '@/config/pages';
+import { allPages } from '@/config/pages';
+import { serviceConfigs } from '@/config/services';
 import { renderSite } from '@/test/render';
 
 describe('site navigation', () => {
-  it.each(pages.map((page) => [page.path]))('renders %s with exactly one main heading', (path) => {
-    renderSite(path);
+  it.each(allPages.map((page) => [page.path]))(
+    'renders %s with exactly one main heading',
+    (path) => {
+      renderSite(path);
 
-    expect(screen.getAllByRole('heading', { level: 1 })).toHaveLength(1);
+      expect(screen.getAllByRole('heading', { level: 1 })).toHaveLength(1);
+    },
+  );
+
+  it('links every service card to its own page', async () => {
+    const { user, router } = renderSite('/servicos');
+
+    const links = screen.getAllByRole('link', { name: /learn more/i });
+    expect(links).toHaveLength(serviceConfigs.length);
+    await user.click(links[0]!);
+
+    expect(router.state.location.pathname).toBe(`/servicos/${serviceConfigs[0].slug}`);
   });
 
   it('navigates between pages from the header', async () => {

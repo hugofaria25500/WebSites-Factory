@@ -54,5 +54,34 @@
   "finalCta": {
     "title": "Pronto para começar?",
     "subtitle": "Fale connosco hoje. Respondemos rapidamente."
+  },
+  "trust": {
+    "label": "Em resumo",
+    "location": "Na {{city}}",
+    "areas": "Medicina e medicina dentária",
+    "booking": "Marcação por telefone ou WhatsApp",
+    "ers": "Registo ERS n.º {{number}}"
+  },
+  "why": {
+    "title": "Porquê a Salvi-Saúde",
+    "items": {
+      "first": {
+        "title": "[PLACEHOLDER: razão 1]",
+        "text": "[PLACEHOLDER: facto verificável do briefing]"
+      },
+      "second": {
+        "title": "[PLACEHOLDER: razão 2]",
+        "text": "[PLACEHOLDER: facto verificável do briefing]"
+      },
+      "third": {
+        "title": "[PLACEHOLDER: razão 3]",
+        "text": "[PLACEHOLDER: facto verificável do briefing]"
+      }
+    }
+  },
+  "team": {
+    "title": "A nossa equipa",
+    "subtitle": "Profissionais que cuidam de si.",
+    "seeAll": "Conhecer a equipa"
   }
 }

@@ -8,15 +8,20 @@
   "items": {
     "consultation": {
       "title": "Consulta",
-      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]"
+      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
     },
     "treatment": {
       "title": "Tratamento",
-      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]"
+      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
     },
     "followUp": {
       "title": "Acompanhamento",
-      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]"
+      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
     }
-  }
+  },
+  "backToServices": "Ver todos os serviços",
+  "learnMore": "Saber mais"
 }

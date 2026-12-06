@@ -3,7 +3,7 @@
  * Rebrand the site by changing the values below (see .claude/rules/frontend-styling.md).
  * Components use semantic names (bg-primary, text-muted-foreground), never raw colors.
  *
- * Palette: warm cream + deep teal brand + soft sage tint. Values are OKLCH; every pair
+ * Palette: cool white + clinic blue brand + deep navy text + sky tint. Values are OKLCH; every pair
  * (x / x-foreground) must meet WCAG AA contrast (≥ 4.5:1). Light theme only (ADR 0007).
  */
 @import 'tailwindcss';
@@ -46,30 +46,30 @@
 }
 
 :root {
-  --radius: 1.25rem;
+  --radius: 1rem;
 
-  --background: oklch(0.99 0.006 85); /* warm cream */
-  --foreground: oklch(0.22 0.03 200); /* deep ink-teal */
-  --card: oklch(1 0.003 85);
+  --background: oklch(0.995 0.003 250); /* cool white */
+  --foreground: oklch(0.24 0.06 262); /* deep navy */
+  --card: oklch(1 0 0);
   --card-foreground: oklch(0.141 0.005 285.823);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.141 0.005 285.823);
 
-  --primary: oklch(0.42 0.075 195); /* deep teal — brand */
+  --primary: oklch(0.52 0.2 262); /* clinic blue */
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.967 0.001 286.375); /* zinc-100 */
+  --secondary: oklch(0.965 0.012 250); /* cool grey */
   --secondary-foreground: oklch(0.21 0.006 285.885); /* zinc-900 */
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.442 0.017 285.786); /* zinc-600: body-size text on muted */
-  --accent: oklch(0.955 0.025 175); /* soft sage */
-  --accent-foreground: oklch(0.22 0.03 200);
+  --muted: oklch(0.965 0.012 250);
+  --muted-foreground: oklch(0.45 0.035 258); /* slate: body text on muted */
+  --accent: oklch(0.955 0.025 245); /* sky tint */
+  --accent-foreground: oklch(0.24 0.06 262);
 
   --destructive: oklch(0.577 0.245 27.325); /* red-600 */
   --destructive-foreground: oklch(0.985 0 0);
 
-  --border: oklch(0.92 0.004 286.32); /* zinc-200 */
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.58 0.09 190); /* teal */
+  --border: oklch(0.92 0.012 250);
+  --input: oklch(0.92 0.012 250);
+  --ring: oklch(0.62 0.18 262); /* blue */
 }
 
 @layer base {

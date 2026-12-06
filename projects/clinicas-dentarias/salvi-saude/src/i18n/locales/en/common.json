@@ -10,7 +10,8 @@
     "contact": "Contact",
     "privacy": "Privacy policy",
     "team": "Team",
-    "agreements": "Agreements and insurance"
+    "agreements": "Agreements and insurance",
+    "book": "Book an appointment"
   },
   "health": {
     "ersRegistration": "Entity registered with the ERS (Portuguese Health Regulatory Authority), no. {{number}}",

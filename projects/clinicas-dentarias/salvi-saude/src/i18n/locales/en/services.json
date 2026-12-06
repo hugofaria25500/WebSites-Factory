@@ -8,15 +8,20 @@
   "items": {
     "consultation": {
       "title": "Consultation",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
     },
     "treatment": {
       "title": "Treatment",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
     },
     "followUp": {
       "title": "Follow-up",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
     }
-  }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more"
 }

@@ -1,10 +1,10 @@
 import { MenuIcon, PhoneIcon, XIcon } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, NavLink } from 'react-router';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { Button } from '@/components/ui/button';
-import { pages } from '@/config/pages';
+import { pages, pathOf } from '@/config/pages';
 import { site } from '@/config/site';
 import { telUrl } from '@/lib/contact-links';
 import { cn } from '@/lib/utils';
@@ -14,6 +14,17 @@ const navPages = pages.filter((page) => page.isInNav);
 export function SiteHeader() {
   const { t } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => {
+      setIsScrolled(window.scrollY > 16);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+    };
+  }, []);
   const closeMenu = () => {
     setIsMenuOpen(false);
   };
@@ -37,8 +48,18 @@ export function SiteHeader() {
   ));
 
   return (
-    <header className="sticky top-0 z-30 border-b bg-background/95 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 md:px-6">
+    <header
+      className={cn(
+        'sticky top-0 z-30 border-b bg-background/90 backdrop-blur transition-shadow',
+        isScrolled && 'shadow-md',
+      )}
+    >
+      <div
+        className={cn(
+          'mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 transition-[height] duration-200 md:px-6',
+          isScrolled ? 'h-14' : 'h-20',
+        )}
+      >
         <Link to="/" className="text-lg font-semibold tracking-tight" onClick={closeMenu}>
           {site.name}
         </Link>
@@ -49,11 +70,14 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2">
           <LanguageSwitcher />
-          <Button asChild className="hidden sm:inline-flex">
+          <Button asChild variant="ghost" className="hidden lg:inline-flex">
             <a href={telUrl(site.contact.phone)}>
               <PhoneIcon aria-hidden />
               {site.contact.phone}
             </a>
+          </Button>
+          <Button asChild className="hidden sm:inline-flex">
+            <Link to={pathOf('contact')}>{t('nav.book')}</Link>
           </Button>
           <Button
             variant="ghost"
