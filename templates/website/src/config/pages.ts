@@ -7,7 +7,9 @@ import type { PageConfig } from './types';
 export const pages = [
   { id: 'home', path: '/', isInNav: true, isInSitemap: true },
   { id: 'services', path: '/servicos', isInNav: true, isInSitemap: true },
+  { id: 'team', path: '/equipa', isInNav: true, isInSitemap: true },
   { id: 'about', path: '/sobre', isInNav: true, isInSitemap: true },
+  { id: 'agreements', path: '/convenios', isInNav: false, isInSitemap: true },
   { id: 'contact', path: '/contactos', isInNav: true, isInSitemap: true },
   { id: 'privacy', path: '/politica-de-privacidade', isInNav: false, isInSitemap: false },
 ] as const satisfies readonly PageConfig[];

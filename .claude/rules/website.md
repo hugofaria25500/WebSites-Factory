@@ -17,8 +17,8 @@ For sites built from `templates/website/`: React SPA, no backend. Styling follow
 ## Folder structure (`src/`)
 ```
 app/         router (pages.ts id → page component), error boundary
-config/      site.ts (business data), pages.ts (every page), types.ts — no browser APIs here
-content/     structure of lists: ids + icons (services, FAQ, testimonials). Text is in i18n
+config/      site.ts (business data, optional `health`), pages.ts (every page), team.ts, types.ts — no browser APIs here
+content/     structure of lists: ids + icons (services, FAQ, testimonials, agreements). Text is in i18n
 pages/       one component per page: calls usePageSeo, composes sections
 sections/    page sections (HeroSection, ServicesGrid, FaqSection, CtaSection...)
 components/  shared pieces (Section, ContactActions, PageHeader...), layout/, ui/ (shadcn)
@@ -59,6 +59,12 @@ lib/         pure functions: seo.ts (also used at build time), contact-links.ts,
 ## Legal (Portugal / EU)
 - Footer links: privacy policy page and the online Complaints Book (Livro de Reclamações) — mandatory.
 - The privacy policy matches what the site really does. Adding analytics, maps embeds, pixels or any third-party script → update the policy, the CSP in `public/.htaccess` and `public/_headers`, and add cookie consent if it sets non-essential cookies (prefer cookieless analytics).
+
+## Health niches
+- Fill `site.health` (ERS registration, establishment registry, operating licence): it renders in the footer and on the contact page. Read the niche playbook's Legal section first.
+- Every professional shown on the team page needs a licence number (`licenseNumber`, `licenseBody`). A specialist title only if the professional body granted it.
+- No testimonials of patients, no "free" offers, no superlatives ("best", "guaranteed"). Empty `testimonialIds` hides the section.
+- Agreements (`/convenios`) list real conditions only; remove the page if there are none.
 
 ## Performance
 - No new runtime dependency without a reason in the PR; the site must stay small (check the `vendor` chunk size in `pnpm build`).

@@ -8,7 +8,14 @@
     "services": "Services",
     "about": "About us",
     "contact": "Contact",
-    "privacy": "Privacy policy"
+    "privacy": "Privacy policy",
+    "team": "Team",
+    "agreements": "Agreements and insurance"
+  },
+  "health": {
+    "ersRegistration": "Entity registered with the ERS (Portuguese Health Regulatory Authority), no. {{number}}",
+    "establishmentRegistry": "Establishment registered with the ERS, no. {{number}}",
+    "operatingLicence": "Operating licence no. {{number}}"
   },
   "contact": {
     "call": "Call",

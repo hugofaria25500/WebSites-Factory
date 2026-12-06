@@ -26,7 +26,10 @@ structured data — follows.
 | Name, contacts, address, hours, social, domain | `src/config/site.ts` | `businessType` is a [schema.org type](https://schema.org/LocalBusiness#subtypes): `Dentist`, `HealthClub`, `Restaurant`... |
 | Pages and their URLs | `src/config/pages.ts` (+ `app/router.tsx`) | Use `/new-page` |
 | Any text | `src/i18n/locales/<lang>/<page>.json` | Same keys in both languages (a test checks) |
-| Which services / FAQ / testimonials exist | `src/content/*.ts` | Ids here, text in i18n |
+| Which services / FAQ / testimonials / agreements exist | `src/content/*.ts` | Ids here, text in i18n. An empty testimonials list hides the section |
+| Team members (name, photo, licence number) | `src/config/team.ts` | Role and qualifications in `i18n/.../team.json`; a member without text doesn't compile. Delete the team page if the site has none |
+| Health registration numbers (ERS, establishment, licence) | `site.health` in `src/config/site.ts` | Optional. Shown in the footer and on the contact page |
+| Languages offered | `LANGUAGES` in `src/i18n/resources.ts` | With one language the switcher disappears |
 | Brand color, radius, font | `src/styles/globals.css` | Tokens only; contrast ≥ 4.5:1 |
 | Logo, favicon, Open Graph image | `public/` (`favicon.svg`, `og-image.jpg` 1200×630) and `site.ogImage` | |
 | Production domain redirect | `public/.htaccess` | Uncomment the www or non-www rule |
@@ -39,6 +42,8 @@ structured data — follows.
 | Services `/servicos` | Header · services grid · CTA |
 | About `/sobre` | Header · story · values · CTA |
 | Contact `/contactos` | Header · contact buttons · phone, email, address + directions, opening hours |
+| Team `/equipa` | Header · team cards (photo, role, qualifications, licence number) · CTA. In nav and sitemap |
+| Agreements `/convenios` | Header · list of agreements with conditions · CTA. In sitemap only; remove if the business has none |
 | Privacy `/politica-de-privacidade` | GDPR policy for a site without forms or tracking cookies |
 | 404 | Not-found page with `noindex` |
 

@@ -8,7 +8,14 @@
     "services": "Serviços",
     "about": "Sobre nós",
     "contact": "Contactos",
-    "privacy": "Política de privacidade"
+    "privacy": "Política de privacidade",
+    "team": "Equipa",
+    "agreements": "Convénios e seguros"
+  },
+  "health": {
+    "ersRegistration": "Entidade inscrita na ERS com o n.º {{number}}",
+    "establishmentRegistry": "Estabelecimento registado na ERS com o n.º {{number}}",
+    "operatingLicence": "Licença de funcionamento n.º {{number}}"
   },
   "contact": {
     "call": "Ligar",
