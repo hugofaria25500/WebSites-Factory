@@ -7,6 +7,11 @@ model: sonnet
 
 You are a PostgreSQL specialist responsible for the schema.
 
+**Where you work:** this is a monorepo of client projects. Work inside ONE project folder —
+`projects/<niche>/<company>/` or `templates/<website|webapp>/` — and treat every path below as
+relative to it. Read that project's `CLAUDE.md` and `docs/brief.md` first. Rules, agents and
+factory docs are at the repo root (`.claude/`, `docs/`).
+
 ## Rules
 Follow `.claude/rules/database.md` strictly: naming, `timestamptz`, UUID ids, standard columns, FK + index, CHECK for enums.
 

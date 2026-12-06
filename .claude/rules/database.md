@@ -1,7 +1,7 @@
 ---
 paths:
-  - "backend/src/main/resources/db/**"
-  - "backend/src/main/java/**/*.java"
+  - "**/backend/src/main/resources/db/**"
+  - "**/backend/src/main/java/**/*.java"
 ---
 
 # Database rules — PostgreSQL + Flyway

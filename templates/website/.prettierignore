@@ -1,0 +1,7 @@
+dist
+coverage
+playwright-report
+test-results
+pnpm-lock.yaml
+# Docs are filled by scripts/new-project.mjs and by hand; their tables are not kept aligned.
+*.md

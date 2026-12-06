@@ -8,8 +8,11 @@ argument-hint: <decision title>
 
 Decision: **$ARGUMENTS**
 
-1. List `docs/adr/` and take the next number (4 digits: `0002`, `0003`...).
-2. Copy `docs/adr/_template.md` to `docs/adr/NNNN-<kebab-case-title>.md`.
+1. Pick the place:
+   - Changes a template, a rule or the factory → `docs/adr/` at the repo root.
+   - Concerns one client project only (its hosting, an extra library, a deviation) → that project's `docs/adr/`, numbered from `0001`.
+   List the folder and take the next number (4 digits).
+2. Copy `/docs/adr/_template.md` to `<folder>/NNNN-<kebab-case-title>.md`.
 3. Fill it in simple English:
    - **Context:** the problem and constraints.
    - **Options considered:** at least two, with pros/cons.
@@ -18,4 +21,4 @@ Decision: **$ARGUMENTS**
 4. Status `Proposed` until the user approves, then `Accepted`.
 5. If it replaces an older ADR, set the old one's status to `Superseded by NNNN` (only the status line changes).
 6. If the decision changes a rule, update the matching `.claude/rules/*.md` file in the same change.
-7. Add it to the list in `docs/adr/README.md`.
+7. Add it to the list in that folder's `README.md`.

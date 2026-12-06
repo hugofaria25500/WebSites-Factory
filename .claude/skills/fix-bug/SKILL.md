@@ -6,6 +6,10 @@ argument-hint: <bug description or issue link>
 
 # Bugfix workflow
 
+> **Project:** the client project or template where the bug happens. Find it from the user's request or ask; paths below are relative to that project folder. Read its `CLAUDE.md` first.
+
+If the bug is in template code, fix it in `templates/<type>/` too (or first), and tell the user which client projects were created from that template and may have it.
+
 Bug: **$ARGUMENTS**
 
 ## 1. Reproduce
@@ -13,7 +17,7 @@ Bug: **$ARGUMENTS**
 - Reproduce it (test, curl, browser, logs). If you can't, ask for more information — don't guess-fix.
 
 ## 2. Branch
-`git switch -c fix/<short-description>`
+`git switch -c fix/<company>-<short-description>` (or `fix/<template>-template-...`)
 
 ## 3. Failing test first
 - Write a test at the lowest layer that shows the bug (unit > integration > E2E).
@@ -28,7 +32,7 @@ Bug: **$ARGUMENTS**
 
 ## 6. Verify
 - The new test passes.
-- The full suite of the affected area passes (`./mvnw verify` / `pnpm test`), plus lint/typecheck.
+- The full suite of the affected project passes (see its `CLAUDE.md` → Commands), plus lint/typecheck.
 - Check whether the same pattern exists elsewhere and report it.
 
 ## 7. Commit & hand over

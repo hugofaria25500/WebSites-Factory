@@ -1,9 +1,11 @@
 ---
 paths:
-  - "frontend/**"
+  - "**/frontend/**"
 ---
 
-# Frontend rules — React + TypeScript
+# Frontend rules — React + TypeScript (webapp)
+
+For the webapp template's `frontend/`. Websites follow [website.md](website.md) instead.
 
 ## Folder structure
 ```

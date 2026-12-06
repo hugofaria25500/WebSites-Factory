@@ -1,11 +1,16 @@
 ---
 paths:
-  - "frontend/**"
+  - "**/frontend/**"
+  - "templates/website/src/**"
+  - "projects/*/*/src/**"
 ---
 
 # Styling & design system rules
 
-The design system lives in **tokens** (CSS variables in `frontend/src/styles/globals.css`, exposed to Tailwind via `@theme`).
+Applies to both templates: the webapp's `frontend/` and websites (`src/` at the project root).
+Where they differ, the difference is marked **webapp** / **website**.
+
+The design system lives in **tokens** (CSS variables in `src/styles/globals.css`, exposed to Tailwind via `@theme`).
 To rebrand a project, change the tokens — never hunt for hardcoded values in components.
 
 ## Golden rule
@@ -30,17 +35,17 @@ Base palette: **zinc** neutrals + one brand color. Every token has a light and a
 Status badges: `<Badge variant="success" | "warning" | "secondary" | "destructive">`.
 
 ## Typography
-- **UI font:** Inter (variable). **Code/numbers in tables:** JetBrains Mono. Both self-hosted via `@fontsource-variable` (no external font requests).
-- Use only this scale (Tailwind defaults):
+- **UI font:** Inter (variable). **Code/numbers in tables (webapp):** JetBrains Mono. Self-hosted via `@fontsource-variable` (no external font requests). A website may swap Inter for the client's brand font — also self-hosted.
+- Use only this scale (Tailwind defaults). Websites are read, not operated: larger type.
 
-| Use | Class |
-|---|---|
-| Page title (h1) | `text-2xl font-semibold tracking-tight` (mobile) → `md:text-3xl` |
-| Section title (h2) | `text-xl font-semibold tracking-tight` |
-| Card title (h3) | `text-lg font-medium` |
-| Body | `text-sm` (app UI default) / `text-base` (long reading) |
-| Secondary / helper | `text-sm text-muted-foreground` |
-| Caption / labels | `text-xs font-medium` |
+| Use | Webapp | Website |
+|---|---|---|
+| Page title (h1) | `text-2xl font-semibold tracking-tight` → `md:text-3xl` | `text-4xl font-semibold tracking-tight` → `md:text-5xl` (hero: `md:text-6xl`) |
+| Section title (h2) | `text-xl font-semibold tracking-tight` | `text-3xl font-semibold tracking-tight` → `md:text-4xl` |
+| Card title (h3) | `text-lg font-medium` | `text-lg font-medium` |
+| Body | `text-sm` (UI) / `text-base` (long reading) | `text-base`; lead paragraphs `text-lg` |
+| Secondary / helper | `text-sm text-muted-foreground` | `text-muted-foreground` |
+| Caption / labels | `text-xs font-medium` | `text-sm font-medium` |
 
 - Weights: 400 (normal), 500 (medium), 600 (semibold). Avoid 700+ in UI.
 - One `h1` per page. Heading levels never skip (h1 → h2 → h3).
@@ -49,7 +54,8 @@ Status badges: `<Badge variant="success" | "warning" | "secondary" | "destructiv
 ## Spacing & layout
 - **4px grid** — Tailwind spacing scale only (`p-4` = 16px). Common steps: `1, 2, 3, 4, 6, 8, 12, 16`.
 - Prefer `gap-*` on flex/grid over margins between siblings.
-- Page container: `mx-auto max-w-7xl px-4 md:px-6 lg:px-8`. Vertical page rhythm: `space-y-6`.
+- **Webapp** page container: `mx-auto max-w-7xl px-4 md:px-6 lg:px-8`. Vertical page rhythm: `space-y-6`.
+- **Website** sections use the `<Section>` component (full-width band, `max-w-6xl` container, `py-16 md:py-24`). Alternate `isTinted` to separate consecutive sections.
 - Mobile-first: base classes for mobile, then `sm: md: lg: xl:`.
 
 ## Shape & depth
@@ -61,14 +67,15 @@ Status badges: `<Badge variant="success" | "warning" | "secondary" | "destructiv
 - Use **shadcn/ui** primitives from `components/ui/`. Add new ones with `pnpm dlx shadcn@latest add <name>`.
 - Need a variant? Extend the component's `cva` variants — don't fork the component or override with one-off classes everywhere.
 - Icons: **lucide-react**, sized `size-4` (inline) or `size-5` (standalone). Decorative icons get `aria-hidden`.
-- Feedback: toasts (sonner) for async results; inline messages for form errors; dialogs only for confirmation of destructive actions.
+- Feedback (webapp): toasts (sonner) for async results; inline messages for form errors; dialogs only for confirmation of destructive actions.
 
 ## Motion
 - Short and purposeful: `transition-colors` / `duration-150`–`200`. No animation longer than 300ms in UI.
 - Respect `prefers-reduced-motion` (`motion-safe:` / `motion-reduce:`).
 
 ## Dark mode
-- Class strategy (`.dark` on `<html>`), stored in the Zustand theme store, default follows the system.
+- **Website:** none — light theme only ([ADR 0007](../../docs/adr/0007-website-template.md)). Don't add `dark:` classes.
+- **Webapp:** class strategy (`.dark` on `<html>`), stored in the Zustand theme store, default follows the system.
 - Never use `dark:` with raw colors — semantic tokens already switch. `dark:` only for rare exceptions.
 
 ## Accessibility (WCAG 2.2 AA — mandatory)

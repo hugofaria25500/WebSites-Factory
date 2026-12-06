@@ -1,16 +1,18 @@
-# Weekly dependency update PRs. Minor/patch updates are grouped to keep the noise low;
-# majors come one by one (they may need code changes or an ADR).
+# Weekly dependency update PRs — for the TEMPLATES only (ADR 0006). Client projects are updated
+# on purpose, when there is work on them; security alerts (Dependabot alerts, turned on in the
+# repo settings) still cover every project. Minor/patch updates are grouped to keep the noise
+# low; majors come one by one (they may need code changes or an ADR).
 version: 2
 updates:
   - package-ecosystem: maven
-    directory: /backend
+    directory: /templates/webapp/backend
     schedule: { interval: weekly }
     groups:
-      backend-minor:
+      webapp-backend-minor:
         update-types: [minor, patch]
 
   - package-ecosystem: npm # works with pnpm-lock.yaml
-    directory: /frontend
+    directories: [/templates/webapp/frontend, /templates/website]
     schedule: { interval: weekly }
     groups:
       frontend-minor:
@@ -28,7 +30,7 @@ updates:
   # - Node and Java: stay on LTS releases (Node 24, Java 25), not every new major.
   # - PostgreSQL: a major upgrade needs a data migration (pg_upgrade or dump/restore).
   - package-ecosystem: docker
-    directories: [/infra/backend, /infra/frontend]
+    directories: [/templates/webapp/infra/backend, /templates/webapp/infra/frontend]
     schedule: { interval: weekly }
     ignore:
       - dependency-name: node
@@ -37,7 +39,7 @@ updates:
         update-types: [version-update:semver-major]
 
   - package-ecosystem: docker-compose
-    directory: /
+    directory: /templates/webapp
     schedule: { interval: weekly }
     ignore:
       - dependency-name: postgres
