@@ -9,12 +9,28 @@
   "licenseWithBody": "Cédula profissional n.º {{number}} ({{body}})",
   "members": {
     "first": {
-      "role": "[PLACEHOLDER: função, ex. Médico(a) dentista]",
+      "role": "[PLACEHOLDER: função]",
       "qualifications": "[PLACEHOLDER: habilitações reais; especialidade só se atribuída pela Ordem]"
     },
     "second": {
       "role": "[PLACEHOLDER: função]",
-      "qualifications": "[PLACEHOLDER: habilitações reais]"
+      "qualifications": "[PLACEHOLDER: habilitações reais; especialidade só se atribuída pela Ordem]"
+    },
+    "third": {
+      "role": "[PLACEHOLDER: função]",
+      "qualifications": "[PLACEHOLDER: habilitações reais; especialidade só se atribuída pela Ordem]"
+    },
+    "fourth": {
+      "role": "[PLACEHOLDER: função]",
+      "qualifications": "[PLACEHOLDER: habilitações reais; especialidade só se atribuída pela Ordem]"
+    },
+    "fifth": {
+      "role": "[PLACEHOLDER: função]",
+      "qualifications": "[PLACEHOLDER: habilitações reais; especialidade só se atribuída pela Ordem]"
+    },
+    "sixth": {
+      "role": "[PLACEHOLDER: função]",
+      "qualifications": "[PLACEHOLDER: habilitações reais; especialidade só se atribuída pela Ordem]"
     }
   }
 }

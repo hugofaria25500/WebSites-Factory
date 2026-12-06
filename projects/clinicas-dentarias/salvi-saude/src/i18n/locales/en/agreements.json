@@ -7,13 +7,38 @@
   "subtitle": "Agreements in force and their conditions.",
   "whereToConsult": "[PLACEHOLDER: where the full terms of each agreement can be consulted — at reception, or the page address]",
   "items": {
-    "first": {
-      "name": "[PLACEHOLDER: insurer or subsystem name]",
-      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered procedures, limits, prior authorisation]"
+    "medis": {
+      "name": "Médis",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
     },
-    "second": {
-      "name": "[PLACEHOLDER: insurer or subsystem name]",
-      "conditions": "[PLACEHOLDER: restrictions and exceptions]"
+    "advanceCare": {
+      "name": "Advance Care",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
+    },
+    "allianz": {
+      "name": "Allianz",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
+    },
+    "saudePrime": {
+      "name": "Saúde Prime",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
+    },
+    "adse": {
+      "name": "ADSE",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
+    },
+    "liberty": {
+      "name": "Liberty",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
+    },
+    "zurich": {
+      "name": "Zurich",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
+    },
+    "interPasse": {
+      "name": "Inter-Passe",
+      "conditions": "[PLACEHOLDER: restrictions and exceptions, e.g. covered acts, limits, prior authorisation]"
     }
-  }
+  },
+  "seeConditions": "See conditions"
 }

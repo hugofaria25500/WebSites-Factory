@@ -1,41 +1,84 @@
 import { ArrowRightIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { servicePath } from '@/config/services';
-import { services } from '@/content/services';
+import {
+  type ServiceCategory,
+  type ServiceId,
+  serviceConfigs,
+  servicePath,
+} from '@/config/services';
+import { serviceIcons } from '@/content/services';
+import { cn } from '@/lib/utils';
+
+type ServicesGridProps = {
+  /** Only the services of one category. Default: all. */
+  category?: ServiceCategory;
+  /** Short tiles (icon + name) for overviews; full cards also show the description. */
+  isCompact?: boolean;
+};
 
 /** Grid of service cards, each linking to its own page. Used on the home and services pages. */
-export function ServicesGrid() {
-  const { t } = useTranslation('services');
+export function ServicesGrid({ category, isCompact = false }: ServicesGridProps) {
+  const ids = serviceConfigs
+    .filter((service) => !category || service.category === category)
+    .map((service) => service.id);
   return (
-    <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {services.map(({ id, icon: Icon }) => (
+    <ul
+      className={cn(
+        'grid gap-4 sm:grid-cols-2',
+        isCompact ? 'lg:grid-cols-4' : 'gap-6 lg:grid-cols-3',
+      )}
+    >
+      {ids.map((id) => (
         <li key={id}>
-          <Link to={servicePath(id)} className="group block h-full rounded-lg">
-            <Card className="h-full transition-shadow group-hover:shadow-lg">
-              <CardHeader>
-                <span className="flex size-12 items-center justify-center rounded-md bg-accent text-primary">
-                  <Icon className="size-6" aria-hidden />
-                </span>
-                <CardTitle className="pt-2 text-lg">
-                  <h3>{t(`items.${id}.title`)}</h3>
-                </CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-4 text-base text-muted-foreground">
-                <p>{t(`items.${id}.description`)}</p>
-                <span className="inline-flex items-center gap-2 text-sm font-medium text-primary">
-                  {t('learnMore')}
-                  <ArrowRightIcon
-                    className="size-4 transition-transform group-hover:translate-x-1"
-                    aria-hidden
-                  />
-                </span>
-              </CardContent>
-            </Card>
-          </Link>
+          <ServiceCard id={id} isCompact={isCompact} />
         </li>
       ))}
     </ul>
+  );
+}
+
+function ServiceCard({ id, isCompact }: { id: ServiceId; isCompact: boolean }) {
+  const { t } = useTranslation('services');
+  const Icon = serviceIcons[id];
+  return (
+    <Link
+      to={servicePath(id)}
+      className={cn(
+        'group relative flex h-full flex-col overflow-hidden rounded-xl border bg-card',
+        'transition-all duration-300 hover:border-primary hover:bg-primary hover:text-primary-foreground',
+        'hover:shadow-xl motion-safe:hover:-translate-y-1',
+        isCompact ? 'gap-3 p-5' : 'gap-4 p-6',
+      )}
+    >
+      <span
+        aria-hidden
+        className="absolute -top-10 -right-10 size-32 rounded-full bg-accent transition-all duration-500 group-hover:bg-primary-foreground/10 motion-safe:group-hover:scale-150"
+      />
+      <span
+        className={cn(
+          'relative flex items-center justify-center rounded-lg bg-accent text-primary transition-all duration-300',
+          'group-hover:bg-primary-foreground group-hover:text-primary motion-safe:group-hover:scale-110 motion-safe:group-hover:-rotate-6',
+          isCompact ? 'size-11' : 'size-14',
+        )}
+      >
+        <Icon className={isCompact ? 'size-5' : 'size-7'} aria-hidden />
+      </span>
+      <h3 className={cn('relative font-medium', isCompact ? 'text-base' : 'text-xl')}>
+        {t(`items.${id}.title`)}
+      </h3>
+      {!isCompact && (
+        <p className="relative text-base text-muted-foreground transition-colors group-hover:text-primary-foreground/85">
+          {t(`items.${id}.description`)}
+        </p>
+      )}
+      <span className="relative mt-auto inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors group-hover:text-primary-foreground">
+        {t('learnMore')}
+        <ArrowRightIcon
+          className="size-4 transition-transform motion-safe:group-hover:translate-x-1"
+          aria-hidden
+        />
+      </span>
+    </Link>
   );
 }

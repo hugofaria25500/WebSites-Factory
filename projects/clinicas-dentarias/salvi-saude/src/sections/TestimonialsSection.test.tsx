@@ -17,10 +17,12 @@ describe('TestimonialsSection', () => {
   });
 
   it('lists the testimonials when there are some', async () => {
+    vi.resetModules();
+    vi.doMock('@/content/testimonials', () => ({ testimonialIds: ['first', 'second'] }));
     const { TestimonialsSection } = await import('./TestimonialsSection');
 
     render(<TestimonialsSection />);
 
-    expect(screen.getAllByRole('listitem').length).toBeGreaterThan(0);
+    expect(screen.getAllByRole('listitem')).toHaveLength(2);
   });
 });

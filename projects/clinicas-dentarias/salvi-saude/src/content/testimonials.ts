@@ -1,9 +1,8 @@
 // Real testimonials only, published with the client's permission. Never invent them.
 // Text lives in i18n: home:testimonials.items.<id>.
-// No testimonials (or not allowed in the niche, e.g. dentists: see the niche playbook)? Make the
-// list empty — `[]` — and the section disappears from the home page.
-const ids = ['first', 'second', 'third'] as const;
+// EMPTY on purpose: health advertising rules restrict patient testimonials (see the niche
+// playbook, Legal). Add ids here only after the rules are checked and real texts are in i18n;
+// an empty list hides the section.
+export type TestimonialId = 'first' | 'second' | 'third';
 
-export type TestimonialId = (typeof ids)[number];
-
-export const testimonialIds: readonly TestimonialId[] = ids;
+export const testimonialIds: readonly TestimonialId[] = [];

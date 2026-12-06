@@ -9,12 +9,28 @@
   "licenseWithBody": "Professional licence no. {{number}} ({{body}})",
   "members": {
     "first": {
-      "role": "[PLACEHOLDER: role, e.g. Dentist]",
+      "role": "[PLACEHOLDER: role]",
       "qualifications": "[PLACEHOLDER: real qualifications; a specialty only if granted by the professional body]"
     },
     "second": {
       "role": "[PLACEHOLDER: role]",
-      "qualifications": "[PLACEHOLDER: real qualifications]"
+      "qualifications": "[PLACEHOLDER: real qualifications; a specialty only if granted by the professional body]"
+    },
+    "third": {
+      "role": "[PLACEHOLDER: role]",
+      "qualifications": "[PLACEHOLDER: real qualifications; a specialty only if granted by the professional body]"
+    },
+    "fourth": {
+      "role": "[PLACEHOLDER: role]",
+      "qualifications": "[PLACEHOLDER: real qualifications; a specialty only if granted by the professional body]"
+    },
+    "fifth": {
+      "role": "[PLACEHOLDER: role]",
+      "qualifications": "[PLACEHOLDER: real qualifications; a specialty only if granted by the professional body]"
+    },
+    "sixth": {
+      "role": "[PLACEHOLDER: role]",
+      "qualifications": "[PLACEHOLDER: real qualifications; a specialty only if granted by the professional body]"
     }
   }
 }

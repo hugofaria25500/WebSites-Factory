@@ -57,5 +57,8 @@
     "title": "Page not found",
     "description": "The page you are looking for doesn't exist or has moved.",
     "home": "Go to the home page"
+  },
+  "brand": {
+    "tagline": "Medical and dental clinic"
   }
 }

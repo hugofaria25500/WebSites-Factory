@@ -31,9 +31,20 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 
 ## Services
 
-| Service       | Short description | Price shown? |
-| ------------- | ----------------- | ------------ |
-| [PLACEHOLDER] |                   |              |
+From the storefront photo (confirm each one with the client; descriptions on the site are neutral definitions):
+
+| Area | Services |
+|---|---|
+| Medicine | Clínica geral, Medicina interna, Geriatria, Pediatria, Ginecologia e obstetrícia, Dermatologia, Psiquiatria |
+| Dental medicine | Medicina dentária, Ortodontia, Implantologia |
+| Wellness and therapies | Psicologia, Preparação para o parto, Terapia da fala, Podologia, Dietética, Massagem |
+| Diagnostics | Análises clínicas (the sign mentions the laboratory Dr. Joaquim Chaves: confirm the partnership) |
+
+Price shown? [PLACEHOLDER]. One more line on the sign was cut off in the photo: ask for the full list.
+
+## Agreements
+
+From the sign "Acordos da clínica": Médis, Advance Care, Allianz, Saúde Prime, ADSE, Liberty, Zurich, Inter-Passe. Conditions and restrictions of each: [PLACEHOLDER].
 
 ## Contacts and location
 
@@ -51,7 +62,7 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 
 |                              |                                                    |
 | ---------------------------- | -------------------------------------------------- |
-| Logo                         | [PLACEHOLDER: file in `src/assets/` or `public/`]  |
+| Logo                         | `src/assets/logo.png` (165×157, low resolution: ask for the original or a vector). Navy blue cross with a red smile |
 | Brand color(s)               | [PLACEHOLDER: hex]                                 |
 | Tone of voice                | [PLACEHOLDER: e.g. warm and close, "você" or "tu"] |
 | Photos available             | [PLACEHOLDER]                                      |
@@ -67,6 +78,8 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 
 ## Open questions
 
+- Google reviews: needs real texts and a check of the advertising rules before showing any (the section is hidden until then)
+- Team: six mock people with illustrated avatars; replace with the real team and photos
 - Does the clinic still have a website or domain? (the owner thinks the old site is down)
 - Legal name, NIF, ERS registration, establishment registry and operating licence numbers
 - Address, phone, WhatsApp, email, opening hours (Google Maps / Google Business Profile)

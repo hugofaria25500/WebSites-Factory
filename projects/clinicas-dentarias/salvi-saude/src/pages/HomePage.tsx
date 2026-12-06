@@ -4,6 +4,7 @@ import { Section } from '@/components/Section';
 import { Button } from '@/components/ui/button';
 import { pathOf } from '@/config/pages';
 import { usePageSeo } from '@/hooks/usePageSeo';
+import { AgreementsStrip } from '@/sections/AgreementsStrip';
 import { CtaSection } from '@/sections/CtaSection';
 import { FaqSection } from '@/sections/FaqSection';
 import { HeroSection } from '@/sections/HeroSection';
@@ -22,7 +23,7 @@ export function HomePage() {
       <HeroSection />
       <TrustBand />
       <Section id="services" title={t('services.title')} subtitle={t('services.subtitle')}>
-        <ServicesGrid />
+        <ServicesGrid isCompact />
         <div className="text-center">
           <Button asChild variant="outline" size="lg">
             <Link to={pathOf('services')}>{t('services.seeAll')}</Link>
@@ -38,6 +39,7 @@ export function HomePage() {
           </Button>
         </div>
       </Section>
+      <AgreementsStrip />
       <TestimonialsSection />
       <FaqSection />
       <CtaSection />

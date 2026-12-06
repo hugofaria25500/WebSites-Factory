@@ -2,6 +2,7 @@ import { MenuIcon, PhoneIcon, XIcon } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, NavLink } from 'react-router';
+import { BrandLogo } from '@/components/layout/BrandLogo';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { Button } from '@/components/ui/button';
 import { pages, pathOf } from '@/config/pages';
@@ -57,12 +58,10 @@ export function SiteHeader() {
       <div
         className={cn(
           'mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 transition-[height] duration-200 md:px-6',
-          isScrolled ? 'h-14' : 'h-20',
+          isScrolled ? 'h-16' : 'h-20',
         )}
       >
-        <Link to="/" className="text-lg font-semibold tracking-tight" onClick={closeMenu}>
-          {site.name}
-        </Link>
+        <BrandLogo onClick={closeMenu} />
 
         <nav aria-label={t('nav.main')} className="hidden md:block">
           <ul className="flex items-center gap-1">{navLinks}</ul>

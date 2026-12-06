@@ -4,24 +4,100 @@
     "description": "Todos os serviços da Salvi-Saúde na Amora. Peça informações pelo telefone ou WhatsApp."
   },
   "title": "Serviços",
-  "subtitle": "Tudo o que podemos fazer por si.",
+  "subtitle": "Medicina, medicina dentária, terapias e análises num só lugar.",
   "items": {
-    "consultation": {
-      "title": "Consulta",
-      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]",
+    "generalPractice": {
+      "title": "Clínica geral",
+      "description": "Consultas de clínica geral: avaliação, acompanhamento e encaminhamento para outras especialidades.",
       "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
     },
-    "treatment": {
-      "title": "Tratamento",
-      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]",
+    "internalMedicine": {
+      "title": "Medicina interna",
+      "description": "Consultas de medicina interna para a avaliação e o acompanhamento de doenças do adulto.",
       "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
     },
-    "followUp": {
-      "title": "Acompanhamento",
-      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]",
+    "geriatrics": {
+      "title": "Geriatria",
+      "description": "Acompanhamento da saúde da pessoa idosa, com atenção ao bem-estar e à autonomia.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "pediatrics": {
+      "title": "Pediatria",
+      "description": "Consultas de pediatria para acompanhar a saúde de bebés, crianças e adolescentes.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "gynecology": {
+      "title": "Ginecologia e obstetrícia",
+      "description": "Consultas de ginecologia e obstetrícia: saúde da mulher e acompanhamento da gravidez.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "dermatology": {
+      "title": "Dermatologia",
+      "description": "Consultas de dermatologia para a saúde da pele, do cabelo e das unhas.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "psychiatry": {
+      "title": "Psiquiatria",
+      "description": "Consultas de psiquiatria para a avaliação e o acompanhamento da saúde mental.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "dentalMedicine": {
+      "title": "Medicina dentária",
+      "description": "Consultas de medicina dentária: avaliação, prevenção e tratamento da saúde oral.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "orthodontics": {
+      "title": "Ortodontia",
+      "description": "Ortodontia: avaliação e tratamento do alinhamento dos dentes e da mordida.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "implantology": {
+      "title": "Implantologia",
+      "description": "Implantologia: reabilitação oral com implantes dentários, após avaliação individual.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "psychology": {
+      "title": "Psicologia",
+      "description": "Consultas de psicologia para apoio emocional e bem-estar psicológico.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "childbirthPrep": {
+      "title": "Preparação para o parto",
+      "description": "Preparação para o parto: informação e apoio para viver a gravidez e o nascimento.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "speechTherapy": {
+      "title": "Terapia da fala",
+      "description": "Terapia da fala: avaliação e intervenção em dificuldades de comunicação e linguagem.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "podiatry": {
+      "title": "Podologia",
+      "description": "Podologia: cuidados de saúde do pé, com avaliação e tratamento.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "dietetics": {
+      "title": "Dietética",
+      "description": "Consultas de dietética para uma alimentação equilibrada e adaptada a cada pessoa.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "massage": {
+      "title": "Massagem",
+      "description": "Massagem terapêutica e de relaxamento para o bem-estar do corpo.",
+      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+    },
+    "clinicalAnalyses": {
+      "title": "Análises clínicas",
+      "description": "Análises clínicas: colheita de amostras e exames laboratoriais.",
       "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
     }
   },
   "backToServices": "Ver todos os serviços",
-  "learnMore": "Saber mais"
+  "learnMore": "Saber mais",
+  "categories": {
+    "medicine": "Medicina",
+    "dental": "Medicina dentária",
+    "wellness": "Bem-estar e terapias",
+    "diagnostics": "Diagnóstico"
+  }
 }

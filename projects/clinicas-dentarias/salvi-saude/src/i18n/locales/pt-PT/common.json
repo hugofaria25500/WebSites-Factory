@@ -57,5 +57,8 @@
     "title": "Página não encontrada",
     "description": "A página que procura não existe ou foi movida.",
     "home": "Ir para o início"
+  },
+  "brand": {
+    "tagline": "Clínica médica e dentária"
   }
 }

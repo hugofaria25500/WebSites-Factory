@@ -5,16 +5,11 @@
   "hero": {
     "eyebrow": "Amora · Medical and dental clinic",
     "title": "Care for you, with time and attention",
-    "subtitle": "Medical and dental appointments in one place. Get in touch and book your appointment.",
-    "areas": {
-      "areasTitle": "Two areas, one clinic",
-      "medical": "Medicine",
-      "dental": "Dental medicine"
-    }
+    "subtitle": "Medical and dental appointments in one place. Get in touch and book your appointment."
   },
   "services": {
-    "title": "What we do",
-    "subtitle": "Discover our main services.",
+    "title": "Specialties and services",
+    "subtitle": "Medicine, dental medicine, therapies and analyses in one place.",
     "seeAll": "See all services"
   },
   "testimonials": {
@@ -58,9 +53,10 @@
   "trust": {
     "label": "At a glance",
     "location": "In {{city}}",
-    "areas": "Medicine and dental medicine",
     "booking": "Book by phone or WhatsApp",
-    "ers": "ERS registration no. {{number}}"
+    "ers": "ERS registration no. {{number}}",
+    "services": "{{count}} specialties and services",
+    "agreements": "{{count}} agreements with insurers and health schemes"
   },
   "why": {
     "title": "Why Salvi-Saúde",

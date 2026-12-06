@@ -7,13 +7,38 @@
   "subtitle": "Acordos em vigor e as suas condições.",
   "whereToConsult": "[PLACEHOLDER: onde se podem consultar as condições completas de cada convenção — na receção, ou endereço da página]",
   "items": {
-    "first": {
-      "name": "[PLACEHOLDER: nome da seguradora ou subsistema]",
-      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, necessidade de autorização prévia]"
+    "medis": {
+      "name": "Médis",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
     },
-    "second": {
-      "name": "[PLACEHOLDER: nome da seguradora ou subsistema]",
-      "conditions": "[PLACEHOLDER: restrições e exceções]"
+    "advanceCare": {
+      "name": "Advance Care",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
+    },
+    "allianz": {
+      "name": "Allianz",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
+    },
+    "saudePrime": {
+      "name": "Saúde Prime",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
+    },
+    "adse": {
+      "name": "ADSE",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
+    },
+    "liberty": {
+      "name": "Liberty",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
+    },
+    "zurich": {
+      "name": "Zurich",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
+    },
+    "interPasse": {
+      "name": "Inter-Passe",
+      "conditions": "[PLACEHOLDER: restrições e exceções, ex. atos abrangidos, limites, autorização prévia]"
     }
-  }
+  },
+  "seeConditions": "Ver condições"
 }

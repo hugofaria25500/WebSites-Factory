@@ -5,16 +5,11 @@
   "hero": {
     "eyebrow": "Amora · Clínica médica e dentária",
     "title": "Cuidamos de si, com tempo e atenção",
-    "subtitle": "Consultas de medicina e de medicina dentária num só lugar. Fale connosco e marque a sua consulta.",
-    "areas": {
-      "areasTitle": "Duas áreas, uma clínica",
-      "medical": "Medicina",
-      "dental": "Medicina dentária"
-    }
+    "subtitle": "Consultas de medicina e de medicina dentária num só lugar. Fale connosco e marque a sua consulta."
   },
   "services": {
-    "title": "O que fazemos",
-    "subtitle": "Conheça os nossos principais serviços.",
+    "title": "Especialidades e serviços",
+    "subtitle": "Medicina, medicina dentária, terapias e análises num só lugar.",
     "seeAll": "Ver todos os serviços"
   },
   "testimonials": {
@@ -58,9 +53,10 @@
   "trust": {
     "label": "Em resumo",
     "location": "Na {{city}}",
-    "areas": "Medicina e medicina dentária",
     "booking": "Marcação por telefone ou WhatsApp",
-    "ers": "Registo ERS n.º {{number}}"
+    "ers": "Registo ERS n.º {{number}}",
+    "services": "{{count}} especialidades e serviços",
+    "agreements": "{{count}} acordos com seguradoras e subsistemas"
   },
   "why": {
     "title": "Porquê a Salvi-Saúde",

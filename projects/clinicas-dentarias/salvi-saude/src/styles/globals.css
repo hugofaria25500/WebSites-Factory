@@ -33,6 +33,7 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
@@ -55,7 +56,7 @@
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.141 0.005 285.823);
 
-  --primary: oklch(0.52 0.2 262); /* clinic blue */
+  --primary: oklch(0.45 0.19 264); /* logo blue */
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.965 0.012 250); /* cool grey */
   --secondary-foreground: oklch(0.21 0.006 285.885); /* zinc-900 */
@@ -64,12 +65,39 @@
   --accent: oklch(0.955 0.025 245); /* sky tint */
   --accent-foreground: oklch(0.24 0.06 262);
 
+  --highlight: oklch(0.58 0.2 25); /* the red of the logo's smile: small accents only */
   --destructive: oklch(0.577 0.245 27.325); /* red-600 */
   --destructive-foreground: oklch(0.985 0 0);
 
   --border: oklch(0.92 0.012 250);
   --input: oklch(0.92 0.012 250);
   --ring: oklch(0.62 0.18 262); /* blue */
+}
+
+/* Slow, decorative motion. Every use is wrapped in motion-safe: so it stops for visitors who ask for less motion. */
+@theme {
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 11s ease-in-out infinite reverse;
+  --animate-drift: drift 18s ease-in-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-0.75rem);
+    }
+  }
+  @keyframes drift {
+    0%,
+    100% {
+      transform: translate(0, 0) scale(1);
+    }
+    50% {
+      transform: translate(2rem, -1.5rem) scale(1.08);
+    }
+  }
 }
 
 @layer base {

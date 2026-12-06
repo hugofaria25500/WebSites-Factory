@@ -4,24 +4,100 @@
     "description": "All services from Salvi-Saúde in Amora. Ask for information by phone or WhatsApp."
   },
   "title": "Services",
-  "subtitle": "Everything we can do for you.",
+  "subtitle": "Medicine, dental medicine, therapies and analyses in one place.",
   "items": {
-    "consultation": {
-      "title": "Consultation",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]",
+    "generalPractice": {
+      "title": "General practice",
+      "description": "General practice appointments: assessment, follow-up and referral to other specialties.",
       "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
     },
-    "treatment": {
-      "title": "Treatment",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]",
+    "internalMedicine": {
+      "title": "Internal medicine",
+      "description": "Internal medicine appointments for the assessment and follow-up of adult conditions.",
       "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
     },
-    "followUp": {
-      "title": "Follow-up",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]",
+    "geriatrics": {
+      "title": "Geriatrics",
+      "description": "Health follow-up for older adults, with attention to well-being and independence.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "pediatrics": {
+      "title": "Paediatrics",
+      "description": "Paediatric appointments to follow the health of babies, children and teenagers.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "gynecology": {
+      "title": "Gynaecology and obstetrics",
+      "description": "Gynaecology and obstetrics appointments: women’s health and pregnancy follow-up.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "dermatology": {
+      "title": "Dermatology",
+      "description": "Dermatology appointments for the health of skin, hair and nails.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "psychiatry": {
+      "title": "Psychiatry",
+      "description": "Psychiatry appointments for the assessment and follow-up of mental health.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "dentalMedicine": {
+      "title": "Dental medicine",
+      "description": "Dental appointments: assessment, prevention and treatment of oral health.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Orthodontics: assessment and treatment of tooth alignment and bite.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "implantology": {
+      "title": "Implantology",
+      "description": "Implantology: oral rehabilitation with dental implants, after an individual assessment.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "psychology": {
+      "title": "Psychology",
+      "description": "Psychology appointments for emotional support and psychological well-being.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "childbirthPrep": {
+      "title": "Childbirth preparation",
+      "description": "Childbirth preparation: information and support for pregnancy and birth.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "speechTherapy": {
+      "title": "Speech therapy",
+      "description": "Speech therapy: assessment and intervention for communication and language difficulties.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "podiatry": {
+      "title": "Podiatry",
+      "description": "Podiatry: foot health care, with assessment and treatment.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "dietetics": {
+      "title": "Dietetics",
+      "description": "Dietetics appointments for a balanced diet adapted to each person.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "massage": {
+      "title": "Massage",
+      "description": "Therapeutic and relaxation massage for the well-being of the body.",
+      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+    },
+    "clinicalAnalyses": {
+      "title": "Clinical analyses",
+      "description": "Clinical analyses: sample collection and laboratory tests.",
       "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
     }
   },
   "backToServices": "See all services",
-  "learnMore": "Learn more"
+  "learnMore": "Learn more",
+  "categories": {
+    "medicine": "Medicine",
+    "dental": "Dental medicine",
+    "wellness": "Wellness and therapies",
+    "diagnostics": "Diagnostics"
+  }
 }
