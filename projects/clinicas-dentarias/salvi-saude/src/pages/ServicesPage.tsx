@@ -4,7 +4,7 @@ import { Section } from '@/components/Section';
 import { pathOf } from '@/config/pages';
 import { serviceCategories } from '@/config/services';
 import { usePageSeo } from '@/hooks/usePageSeo';
-import { CtaSection } from '@/sections/CtaSection';
+import { ContactSection } from '@/sections/ContactSection';
 import { ServicesGrid } from '@/sections/ServicesGrid';
 
 export function ServicesPage() {
@@ -28,7 +28,7 @@ export function ServicesPage() {
           <ServicesGrid category={category} />
         </Section>
       ))}
-      <CtaSection />
+      <ContactSection />
     </>
   );
 }

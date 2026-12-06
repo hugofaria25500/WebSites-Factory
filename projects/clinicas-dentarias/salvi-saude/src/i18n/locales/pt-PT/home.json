@@ -4,8 +4,11 @@
   },
   "hero": {
     "eyebrow": "Amora · Clínica médica e dentária",
-    "title": "Cuidamos de si, com tempo e atenção",
-    "subtitle": "Consultas de medicina e de medicina dentária num só lugar. Fale connosco e marque a sua consulta."
+    "title": "Cuidamos de si, com",
+    "titleHighlight": "tempo e atenção.",
+    "subtitle": "Medicina, medicina dentária, terapias e análises clínicas num só lugar. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
   },
   "services": {
     "title": "Especialidades e serviços",
@@ -29,55 +32,30 @@
       }
     }
   },
-  "faq": {
-    "title": "Perguntas frequentes",
-    "items": {
-      "booking": {
-        "question": "Como posso marcar?",
-        "answer": "Ligue-nos ou envie mensagem por WhatsApp. Respondemos no próprio dia útil."
-      },
-      "payment": {
-        "question": "Que formas de pagamento aceitam?",
-        "answer": "[PLACEHOLDER: formas de pagamento aceites]"
-      },
-      "parking": {
-        "question": "Há estacionamento perto?",
-        "answer": "[PLACEHOLDER: informação sobre estacionamento e transportes]"
-      }
-    }
-  },
-  "finalCta": {
-    "title": "Pronto para começar?",
-    "subtitle": "Fale connosco hoje. Respondemos rapidamente."
-  },
   "trust": {
     "label": "Em resumo",
-    "location": "Na {{city}}",
-    "booking": "Marcação por telefone ou WhatsApp",
-    "ers": "Registo ERS n.º {{number}}",
-    "services": "{{count}} especialidades e serviços",
-    "agreements": "{{count}} acordos com seguradoras e subsistemas"
+    "services": "especialidades e serviços",
+    "areas": "áreas de cuidado num só lugar",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marcação simples",
+    "booking": "Por telefone ou WhatsApp"
   },
   "why": {
     "title": "Porquê a Salvi-Saúde",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
     "items": {
       "first": {
-        "title": "[PLACEHOLDER: razão 1]",
-        "text": "[PLACEHOLDER: facto verificável do briefing]"
+        "title": "Tudo num só lugar",
+        "text": "Medicina geral e especializada, medicina dentária, terapias e análises clínicas na mesma clínica, na Amora."
       },
       "second": {
-        "title": "[PLACEHOLDER: razão 2]",
-        "text": "[PLACEHOLDER: facto verificável do briefing]"
+        "title": "Atenção a cada pessoa",
+        "text": "Ouvimos com calma, explicamos com clareza e acompanhamos cada caso com proximidade."
       },
       "third": {
-        "title": "[PLACEHOLDER: razão 3]",
-        "text": "[PLACEHOLDER: facto verificável do briefing]"
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email e fale diretamente com a nossa equipa."
       }
     }
-  },
-  "team": {
-    "title": "A nossa equipa",
-    "subtitle": "Profissionais que cuidam de si.",
-    "seeAll": "Conhecer a equipa"
   }
 }

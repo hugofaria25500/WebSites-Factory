@@ -15,10 +15,12 @@ type ServicesGridProps = {
   category?: ServiceCategory;
   /** Short tiles (icon + name) for overviews; full cards also show the description. */
   isCompact?: boolean;
+  /** Heading level of each card title, to keep the page outline in order. */
+  headingAs?: 'h3' | 'h4';
 };
 
 /** Grid of service cards, each linking to its own page. Used on the home and services pages. */
-export function ServicesGrid({ category, isCompact = false }: ServicesGridProps) {
+export function ServicesGrid({ category, isCompact = false, headingAs = 'h3' }: ServicesGridProps) {
   const ids = serviceConfigs
     .filter((service) => !category || service.category === category)
     .map((service) => service.id);
@@ -31,14 +33,22 @@ export function ServicesGrid({ category, isCompact = false }: ServicesGridProps)
     >
       {ids.map((id) => (
         <li key={id}>
-          <ServiceCard id={id} isCompact={isCompact} />
+          <ServiceCard id={id} isCompact={isCompact} headingAs={headingAs} />
         </li>
       ))}
     </ul>
   );
 }
 
-function ServiceCard({ id, isCompact }: { id: ServiceId; isCompact: boolean }) {
+function ServiceCard({
+  id,
+  isCompact,
+  headingAs: Heading,
+}: {
+  id: ServiceId;
+  isCompact: boolean;
+  headingAs: 'h3' | 'h4';
+}) {
   const { t } = useTranslation('services');
   const Icon = serviceIcons[id];
   return (
@@ -64,9 +74,9 @@ function ServiceCard({ id, isCompact }: { id: ServiceId; isCompact: boolean }) {
       >
         <Icon className={isCompact ? 'size-5' : 'size-7'} aria-hidden />
       </span>
-      <h3 className={cn('relative font-medium', isCompact ? 'text-base' : 'text-xl')}>
+      <Heading className={cn('relative font-medium', isCompact ? 'text-base' : 'text-xl')}>
         {t(`items.${id}.title`)}
-      </h3>
+      </Heading>
       {!isCompact && (
         <p className="relative text-base text-muted-foreground transition-colors group-hover:text-primary-foreground/85">
           {t(`items.${id}.description`)}

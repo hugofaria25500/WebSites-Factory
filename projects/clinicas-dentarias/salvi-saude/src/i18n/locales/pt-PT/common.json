@@ -9,8 +9,6 @@
     "about": "Sobre nós",
     "contact": "Contactos",
     "privacy": "Política de privacidade",
-    "team": "Equipa",
-    "agreements": "Convénios e seguros",
     "book": "Marcar consulta"
   },
   "health": {
@@ -60,5 +58,11 @@
   },
   "brand": {
     "tagline": "Clínica médica e dentária"
+  },
+  "contactSection": {
+    "eyebrow": "Fale connosco",
+    "title": "Marque a sua consulta.",
+    "text": "Se tiver dúvidas sobre qualquer especialidade ou serviço, estamos disponíveis para ajudar.",
+    "mapTitle": "Onde estamos"
   }
 }

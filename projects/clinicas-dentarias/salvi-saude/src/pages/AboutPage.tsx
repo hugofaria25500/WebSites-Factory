@@ -4,7 +4,7 @@ import { Section } from '@/components/Section';
 import { pathOf } from '@/config/pages';
 import { values } from '@/content/values';
 import { usePageSeo } from '@/hooks/usePageSeo';
-import { CtaSection } from '@/sections/CtaSection';
+import { ContactSection } from '@/sections/ContactSection';
 
 export function AboutPage() {
   const { t } = useTranslation('about');
@@ -30,7 +30,7 @@ export function AboutPage() {
           ))}
         </ul>
       </Section>
-      <CtaSection />
+      <ContactSection />
     </>
   );
 }

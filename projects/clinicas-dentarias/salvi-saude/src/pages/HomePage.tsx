@@ -3,19 +3,18 @@ import { Link } from 'react-router';
 import { Section } from '@/components/Section';
 import { Button } from '@/components/ui/button';
 import { pathOf } from '@/config/pages';
+import { serviceCategories } from '@/config/services';
 import { usePageSeo } from '@/hooks/usePageSeo';
-import { AgreementsStrip } from '@/sections/AgreementsStrip';
-import { CtaSection } from '@/sections/CtaSection';
-import { FaqSection } from '@/sections/FaqSection';
+import { ContactSection } from '@/sections/ContactSection';
 import { HeroSection } from '@/sections/HeroSection';
 import { ServicesGrid } from '@/sections/ServicesGrid';
+import { TestimonialsSection } from '@/sections/TestimonialsSection';
 import { TrustBand } from '@/sections/TrustBand';
 import { WhyUsSection } from '@/sections/WhyUsSection';
-import { TeamGrid } from '@/sections/TeamGrid';
-import { TestimonialsSection } from '@/sections/TestimonialsSection';
 
 export function HomePage() {
   const { t } = useTranslation('home');
+  const { t: tServices } = useTranslation('services');
   usePageSeo({ description: t('seo.description'), path: pathOf('home') });
 
   return (
@@ -23,7 +22,16 @@ export function HomePage() {
       <HeroSection />
       <TrustBand />
       <Section id="services" title={t('services.title')} subtitle={t('services.subtitle')}>
-        <ServicesGrid isCompact />
+        <div className="space-y-12">
+          {serviceCategories.map((category) => (
+            <div key={category} className="space-y-4">
+              <h3 className="text-sm font-semibold tracking-widest text-primary uppercase">
+                {tServices(`categories.${category}`)}
+              </h3>
+              <ServicesGrid category={category} isCompact headingAs="h4" />
+            </div>
+          ))}
+        </div>
         <div className="text-center">
           <Button asChild variant="outline" size="lg">
             <Link to={pathOf('services')}>{t('services.seeAll')}</Link>
@@ -31,18 +39,8 @@ export function HomePage() {
         </div>
       </Section>
       <WhyUsSection />
-      <Section id="team" title={t('team.title')} subtitle={t('team.subtitle')}>
-        <TeamGrid />
-        <div className="text-center">
-          <Button asChild variant="outline" size="lg">
-            <Link to={pathOf('team')}>{t('team.seeAll')}</Link>
-          </Button>
-        </div>
-      </Section>
-      <AgreementsStrip />
       <TestimonialsSection />
-      <FaqSection />
-      <CtaSection />
+      <ContactSection />
     </>
   );
 }

@@ -4,8 +4,11 @@
   },
   "hero": {
     "eyebrow": "Amora · Medical and dental clinic",
-    "title": "Care for you, with time and attention",
-    "subtitle": "Medical and dental appointments in one place. Get in touch and book your appointment."
+    "title": "We care for you, with",
+    "titleHighlight": "time and attention.",
+    "subtitle": "Medicine, dental medicine, therapies and clinical analyses in one place. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
   },
   "services": {
     "title": "Specialties and services",
@@ -29,55 +32,30 @@
       }
     }
   },
-  "faq": {
-    "title": "Frequently asked questions",
-    "items": {
-      "booking": {
-        "question": "How can I book?",
-        "answer": "Call us or send a WhatsApp message. We reply on the same business day."
-      },
-      "payment": {
-        "question": "Which payment methods do you accept?",
-        "answer": "[PLACEHOLDER: accepted payment methods]"
-      },
-      "parking": {
-        "question": "Is there parking nearby?",
-        "answer": "[PLACEHOLDER: parking and public transport information]"
-      }
-    }
-  },
-  "finalCta": {
-    "title": "Ready to start?",
-    "subtitle": "Get in touch today. We reply quickly."
-  },
   "trust": {
     "label": "At a glance",
-    "location": "In {{city}}",
-    "booking": "Book by phone or WhatsApp",
-    "ers": "ERS registration no. {{number}}",
-    "services": "{{count}} specialties and services",
-    "agreements": "{{count}} agreements with insurers and health schemes"
+    "services": "specialties and services",
+    "areas": "areas of care in one place",
+    "place": "Come and visit us",
+    "bookingValue": "Easy booking",
+    "booking": "By phone or WhatsApp"
   },
   "why": {
     "title": "Why Salvi-Saúde",
+    "subtitle": "Our way of caring, in three ideas.",
     "items": {
       "first": {
-        "title": "[PLACEHOLDER: reason 1]",
-        "text": "[PLACEHOLDER: verifiable fact from the brief]"
+        "title": "Everything in one place",
+        "text": "General and specialised medicine, dental medicine, therapies and clinical analyses in the same clinic, in Amora."
       },
       "second": {
-        "title": "[PLACEHOLDER: reason 2]",
-        "text": "[PLACEHOLDER: verifiable fact from the brief]"
+        "title": "Attention to each person",
+        "text": "We listen calmly, explain clearly and follow each case closely."
       },
       "third": {
-        "title": "[PLACEHOLDER: reason 3]",
-        "text": "[PLACEHOLDER: verifiable fact from the brief]"
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email and speak directly with our team."
       }
     }
-  },
-  "team": {
-    "title": "Our team",
-    "subtitle": "Professionals who take care of you.",
-    "seeAll": "Meet the team"
   }
 }

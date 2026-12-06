@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import { pathOf } from '@/config/pages';
 import { type ServiceId, servicePath } from '@/config/services';
 import { usePageSeo } from '@/hooks/usePageSeo';
-import { CtaSection } from '@/sections/CtaSection';
+import { ContactSection } from '@/sections/ContactSection';
 
 type ServicePageProps = { id: ServiceId };
 
@@ -30,7 +30,7 @@ export function ServicePage({ id }: ServicePageProps) {
           </Button>
         </div>
       </Section>
-      <CtaSection />
+      <ContactSection />
     </>
   );
 }

@@ -1,31 +1,50 @@
-import { HeartPulseIcon, MapPinIcon, MessageCircleIcon, ShieldCheckIcon } from 'lucide-react';
+import { LayersIcon, MapPinIcon, MessageCircleIcon, StethoscopeIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { serviceConfigs } from '@/config/services';
+import { CountUp } from '@/components/CountUp';
+import { Reveal } from '@/components/Reveal';
+import { serviceCategories, serviceConfigs } from '@/config/services';
 import { site } from '@/config/site';
-import { agreementIds } from '@/content/agreements';
 
-/** Dark band under the hero with facts that are true by construction (from site.ts). */
+/**
+ * Card that overlaps the bottom of the hero with facts that are true by construction: the
+ * numbers are counted from the config, never typed.
+ */
 export function TrustBand() {
   const { t } = useTranslation('home');
   const items = [
-    { icon: MapPinIcon, text: t('trust.location', { city: site.address.city }) },
-    { icon: HeartPulseIcon, text: t('trust.services', { count: serviceConfigs.length }) },
-    { icon: ShieldCheckIcon, text: t('trust.agreements', { count: agreementIds.length }) },
-    { icon: MessageCircleIcon, text: t('trust.booking') },
-    ...(site.health?.ersRegistration
-      ? [{ icon: ShieldCheckIcon, text: t('trust.ers', { number: site.health.ersRegistration }) }]
-      : []),
+    {
+      icon: StethoscopeIcon,
+      value: <CountUp value={serviceConfigs.length} />,
+      caption: t('trust.services'),
+    },
+    {
+      icon: LayersIcon,
+      value: <CountUp value={serviceCategories.length} />,
+      caption: t('trust.areas'),
+    },
+    { icon: MapPinIcon, value: site.address.city, caption: t('trust.place') },
+    { icon: MessageCircleIcon, value: t('trust.bookingValue'), caption: t('trust.booking') },
   ];
   return (
-    <section aria-label={t('trust.label')} className="bg-foreground text-background">
-      <ul className="mx-auto grid max-w-6xl gap-4 px-4 py-6 sm:grid-cols-2 md:px-6 lg:grid-cols-4">
-        {items.map(({ icon: Icon, text }) => (
-          <li key={text} className="flex items-center gap-3 text-sm font-medium">
-            <Icon className="size-5 shrink-0 text-accent" aria-hidden />
-            {text}
-          </li>
-        ))}
-      </ul>
+    <section aria-label={t('trust.label')} className="relative z-10 -mt-16 px-4 md:px-6">
+      <Reveal className="mx-auto max-w-6xl">
+        <ul className="grid divide-y overflow-hidden rounded-2xl border bg-card shadow-xl sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+          {items.map(({ icon: Icon, value, caption }) => (
+            <li
+              key={caption}
+              className="group flex items-center gap-4 p-6 transition-colors hover:bg-accent sm:border-b lg:border-b-0"
+            >
+              <span className="flex size-14 shrink-0 items-center justify-center rounded-full bg-accent text-primary transition-all duration-300 group-hover:bg-primary group-hover:text-primary-foreground motion-safe:group-hover:scale-110">
+                <Icon className="size-6" aria-hidden />
+              </span>
+              <div>
+                <p className="text-3xl font-semibold tracking-tight text-primary">{value}</p>
+                <p className="text-sm text-muted-foreground">{caption}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Reveal>
     </section>
   );
 }

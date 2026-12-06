@@ -6,10 +6,7 @@ test('home page shows the business and a way to call', async ({ page }) => {
   await page.goto('/');
 
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Ligar' }).first()).toHaveAttribute(
-    'href',
-    /^tel:\+\d+$/,
-  );
+  await expect(page.locator('a[href^="tel:"]').first()).toHaveAttribute('href', /^tel:\+\d+$/);
 });
 
 test('every page in the sitemap loads', async ({ page, request }) => {

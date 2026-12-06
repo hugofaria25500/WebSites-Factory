@@ -9,8 +9,6 @@
     "about": "About us",
     "contact": "Contact",
     "privacy": "Privacy policy",
-    "team": "Team",
-    "agreements": "Agreements and insurance",
     "book": "Book an appointment"
   },
   "health": {
@@ -60,5 +58,11 @@
   },
   "brand": {
     "tagline": "Medical and dental clinic"
+  },
+  "contactSection": {
+    "eyebrow": "Get in touch",
+    "title": "Book your appointment.",
+    "text": "If you have questions about any specialty or service, we are happy to help.",
+    "mapTitle": "Where we are"
   }
 }

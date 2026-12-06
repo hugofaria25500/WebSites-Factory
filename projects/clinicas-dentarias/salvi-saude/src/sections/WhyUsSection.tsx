@@ -7,7 +7,7 @@ const reasons = ['first', 'second', 'third'] as const;
 export function WhyUsSection() {
   const { t } = useTranslation('home');
   return (
-    <Section id="why-us" title={t('why.title')} isTinted>
+    <Section id="why-us" title={t('why.title')} subtitle={t('why.subtitle')} isTinted>
       <ol className="grid gap-8 md:grid-cols-3">
         {reasons.map((id, index) => (
           <li key={id} className="space-y-3">

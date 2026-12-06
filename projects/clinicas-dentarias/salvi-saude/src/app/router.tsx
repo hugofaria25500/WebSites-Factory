@@ -4,14 +4,12 @@ import { SiteLayout } from '@/components/layout/SiteLayout';
 import { type PageId, pages } from '@/config/pages';
 import { serviceConfigs, servicePath } from '@/config/services';
 import { AboutPage } from '@/pages/AboutPage';
-import { AgreementsPage } from '@/pages/AgreementsPage';
 import { ContactPage } from '@/pages/ContactPage';
 import { HomePage } from '@/pages/HomePage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { PrivacyPage } from '@/pages/PrivacyPage';
 import { ServicePage } from '@/pages/ServicePage';
 import { ServicesPage } from '@/pages/ServicesPage';
-import { TeamPage } from '@/pages/TeamPage';
 import { RouteErrorBoundary } from './RouteErrorBoundary';
 
 // Pages are not lazy-loaded: a small site is faster as one bundle than with a loading
@@ -20,9 +18,7 @@ import { RouteErrorBoundary } from './RouteErrorBoundary';
 const pageElements: Record<PageId, ReactNode> = {
   home: <HomePage />,
   services: <ServicesPage />,
-  team: <TeamPage />,
   about: <AboutPage />,
-  agreements: <AgreementsPage />,
   contact: <ContactPage />,
   privacy: <PrivacyPage />,
 };
