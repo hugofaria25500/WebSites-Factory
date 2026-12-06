@@ -1,11 +1,16 @@
 {
   "seo": {
-    "description": "Empresa Exemplo in Lisbon: quality services with a personal touch. Book by phone or WhatsApp."
+    "description": "Salvi-Saúde in Amora: medical and dental clinic with a personal touch. Book by phone or WhatsApp."
   },
   "hero": {
-    "eyebrow": "Lisbon · Since 2010",
-    "title": "Quality services, close to you",
-    "subtitle": "Friendly, professional service. Get in touch and book your visit today."
+    "eyebrow": "Amora · Medical and dental clinic",
+    "title": "Care for you, with time and attention",
+    "subtitle": "Medical and dental appointments in one place. Get in touch and book your appointment.",
+    "areas": {
+      "areasTitle": "Two areas, one clinic",
+      "medical": "Medicine",
+      "dental": "Dental medicine"
+    }
   },
   "services": {
     "title": "What we do",

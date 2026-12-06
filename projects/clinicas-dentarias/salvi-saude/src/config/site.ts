@@ -6,13 +6,13 @@ import type { SiteConfig } from './types';
  * (Google) all read from here. Fill it from docs/brief.md; never invent data.
  */
 export const site: SiteConfig = {
-  name: 'Empresa Exemplo',
-  legalName: 'Empresa Exemplo, Lda.',
-  taxId: '500000000',
-  url: 'https://www.example.pt',
+  name: 'Salvi-Saúde',
+  legalName: '[PLACEHOLDER: designação legal]',
+  taxId: '[PLACEHOLDER: NIF]',
+  url: 'https://www.example.pt' /* [PLACEHOLDER: domínio] */,
   description:
-    'Empresa Exemplo: serviços de qualidade em Lisboa. Marque já pelo telefone ou WhatsApp.',
-  businessType: 'LocalBusiness',
+    'Salvi-Saúde, clínica médica e dentária na Amora. Marque a sua consulta pelo telefone ou WhatsApp.',
+  businessType: 'MedicalClinic',
   ogImage: '',
   contact: {
     phone: '+351 210 000 000',
@@ -22,10 +22,10 @@ export const site: SiteConfig = {
   address: {
     street: 'Rua Exemplo, 1',
     postalCode: '1000-001',
-    city: 'Lisboa',
-    region: 'Lisboa',
+    city: 'Amora',
+    region: 'Setúbal',
     country: 'PT',
-    mapsUrl: 'https://maps.google.com/?q=Lisboa',
+    mapsUrl: 'https://maps.google.com/?q=Salvi-Saúde+Clínica+Médica+e+Dentária+Amora',
   },
   openingHours: [
     {
@@ -36,7 +36,6 @@ export const site: SiteConfig = {
     { days: ['Saturday'], opens: '09:00', closes: '13:00' },
   ],
   social: {
-    instagram: 'https://www.instagram.com/example',
-    facebook: 'https://www.facebook.com/example',
+    facebook: 'https://www.facebook.com/salvisaudecmd/',
   },
 };

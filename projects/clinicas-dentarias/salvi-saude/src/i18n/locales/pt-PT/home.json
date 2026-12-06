@@ -1,11 +1,16 @@
 {
   "seo": {
-    "description": "Empresa Exemplo em Lisboa: serviços de qualidade com atendimento próximo. Marque pelo telefone ou WhatsApp."
+    "description": "Salvi-Saúde na Amora: clínica médica e dentária com atendimento próximo. Marque pelo telefone ou WhatsApp."
   },
   "hero": {
-    "eyebrow": "Lisboa · Desde 2010",
-    "title": "Serviços de qualidade, perto de si",
-    "subtitle": "Atendimento próximo e profissional. Fale connosco e marque já a sua visita."
+    "eyebrow": "Amora · Clínica médica e dentária",
+    "title": "Cuidamos de si, com tempo e atenção",
+    "subtitle": "Consultas de medicina e de medicina dentária num só lugar. Fale connosco e marque a sua consulta.",
+    "areas": {
+      "areasTitle": "Duas áreas, uma clínica",
+      "medical": "Medicina",
+      "dental": "Medicina dentária"
+    }
   },
   "services": {
     "title": "O que fazemos",

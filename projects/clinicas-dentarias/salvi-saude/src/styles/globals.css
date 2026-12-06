@@ -3,7 +3,7 @@
  * Rebrand the site by changing the values below (see .claude/rules/frontend-styling.md).
  * Components use semantic names (bg-primary, text-muted-foreground), never raw colors.
  *
- * Palette: zinc neutrals + one brand color (default indigo). Values are OKLCH; every pair
+ * Palette: warm cream + deep teal brand + soft sage tint. Values are OKLCH; every pair
  * (x / x-foreground) must meet WCAG AA contrast (≥ 4.5:1). Light theme only (ADR 0007).
  */
 @import 'tailwindcss';
@@ -46,30 +46,30 @@
 }
 
 :root {
-  --radius: 0.75rem;
+  --radius: 1.25rem;
 
-  --background: oklch(1 0 0); /* white */
-  --foreground: oklch(0.141 0.005 285.823); /* zinc-950 */
-  --card: oklch(1 0 0);
+  --background: oklch(0.99 0.006 85); /* warm cream */
+  --foreground: oklch(0.22 0.03 200); /* deep ink-teal */
+  --card: oklch(1 0.003 85);
   --card-foreground: oklch(0.141 0.005 285.823);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.141 0.005 285.823);
 
-  --primary: oklch(0.511 0.262 276.966); /* indigo-600 — brand */
+  --primary: oklch(0.42 0.075 195); /* deep teal — brand */
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.967 0.001 286.375); /* zinc-100 */
   --secondary-foreground: oklch(0.21 0.006 285.885); /* zinc-900 */
   --muted: oklch(0.967 0.001 286.375);
   --muted-foreground: oklch(0.442 0.017 285.786); /* zinc-600: body-size text on muted */
-  --accent: oklch(0.962 0.018 272.314); /* indigo-50 — tinted section backgrounds */
-  --accent-foreground: oklch(0.21 0.006 285.885);
+  --accent: oklch(0.955 0.025 175); /* soft sage */
+  --accent-foreground: oklch(0.22 0.03 200);
 
   --destructive: oklch(0.577 0.245 27.325); /* red-600 */
   --destructive-foreground: oklch(0.985 0 0);
 
   --border: oklch(0.92 0.004 286.32); /* zinc-200 */
   --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.585 0.233 277.117); /* indigo-500 */
+  --ring: oklch(0.58 0.09 190); /* teal */
 }
 
 @layer base {

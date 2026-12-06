@@ -40,10 +40,10 @@ describe('seo', () => {
     const jsonLd = buildLocalBusinessJsonLd({ ...site, ogImage: '', social: {} });
 
     expect(jsonLd).toMatchObject({
-      '@type': 'LocalBusiness',
-      name: 'Empresa Exemplo',
+      '@type': site.businessType,
+      name: site.name,
       telephone: '+351210000000',
-      address: { addressLocality: 'Lisboa', addressCountry: 'PT' },
+      address: { addressLocality: site.address.city, addressCountry: 'PT' },
     });
     expect(jsonLd).not.toHaveProperty('image');
     expect(jsonLd).not.toHaveProperty('sameAs');
