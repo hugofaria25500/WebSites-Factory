@@ -2,6 +2,7 @@ import { CalendarCheckIcon, HeartHandshakeIcon, LayoutGridIcon } from 'lucide-re
 import { useTranslation } from 'react-i18next';
 import { Reveal } from '@/components/Reveal';
 import { Section } from '@/components/Section';
+import { cn } from '@/lib/utils';
 
 const reasons = [
   { id: 'first', icon: LayoutGridIcon, delay: '' },
@@ -17,7 +18,7 @@ export function WhyUsSection() {
       <ol className="grid gap-6 md:grid-cols-3">
         {reasons.map(({ id, icon: Icon, delay }, index) => (
           <li key={id}>
-            <Reveal className={delay}>
+            <Reveal className={cn('h-full', delay)}>
               <article className="group relative h-full overflow-hidden rounded-2xl border bg-card p-8 transition-all duration-300 hover:border-primary hover:shadow-xl motion-safe:hover:-translate-y-2">
                 <span
                   aria-hidden
