@@ -21,7 +21,7 @@ describe('seo', () => {
   });
 
   it('adds the site name to page titles, except on the home page', () => {
-    expect(pageTitle('Clínica', 'Serviços')).toBe('Serviços | Clínica');
+    expect(pageTitle('Clínica', 'Serviços')).toBe('Clínica | Serviços');
     expect(pageTitle('Clínica')).toBe('Clínica');
   });
 
@@ -72,7 +72,7 @@ describe('seo', () => {
 
 describe('seo of a single page', () => {
   const page = {
-    title: 'Ortodontia em Azeitão | D & L Clínica Dentária',
+    title: 'D & L Clínica Dentária | Ortodontia em Azeitão',
     description: 'Consultas de ortodontia.',
     path: '/servicos/ortodontia',
   };
@@ -83,7 +83,7 @@ describe('seo of a single page', () => {
       jsonLd: [buildBreadcrumbJsonLd(site, [{ name: 'Início', path: '/' }])],
     });
 
-    expect(tags).toContain('<title>Ortodontia em Azeitão | D &amp; L Clínica Dentária</title>');
+    expect(tags).toContain('<title>D &amp; L Clínica Dentária | Ortodontia em Azeitão</title>');
     expect(tags).toContain(
       '<link rel="canonical" href="https://www.example.pt/servicos/ortodontia" />',
     );
