@@ -9,7 +9,7 @@ import { ContactSection } from '@/sections/ContactSection';
 import { HeroSection } from '@/sections/HeroSection';
 import { IntroSection } from '@/sections/IntroSection';
 import { ServicesGrid } from '@/sections/ServicesGrid';
-import { TestimonialsSection } from '@/sections/TestimonialsSection';
+import { ReviewsSection } from '@/sections/ReviewsSection';
 import { TrustBand } from '@/sections/TrustBand';
 import { WhyUsSection } from '@/sections/WhyUsSection';
 
@@ -41,8 +41,8 @@ export function HomePage() {
         </div>
       </Section>
       <WhyUsSection />
-      <TestimonialsSection />
       <ContactSection />
+      <ReviewsSection />
     </>
   );
 }

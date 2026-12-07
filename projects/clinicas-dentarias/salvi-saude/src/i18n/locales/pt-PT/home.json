@@ -15,23 +15,6 @@
     "subtitle": "Medicina, medicina dentária, terapias e análises num só lugar.",
     "seeAll": "Ver todos os serviços"
   },
-  "testimonials": {
-    "title": "O que dizem os nossos clientes",
-    "items": {
-      "first": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
-      },
-      "second": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
-      },
-      "third": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
-      }
-    }
-  },
   "trust": {
     "label": "Em resumo",
     "services": "especialidades e serviços",
@@ -63,5 +46,31 @@
     "text": "Na Amora, no concelho do Seixal, reunimos num só espaço consultas médicas, medicina dentária, terapias e análises clínicas. O nosso objetivo é que cada pessoa se sinta ouvida, esclarecida e acompanhada.",
     "imageAlt": "Entrada da clínica Salvi-Saúde, na Amora",
     "cta": "Conhecer os serviços"
+  },
+  "reviews": {
+    "title": "Avaliações no Google",
+    "subtitle": "O que dizem as pessoas que nos visitaram.",
+    "seeAll": "Ver no Google",
+    "rating": "Avaliação: {{rating}} em 5",
+    "count_one": "{{count}} avaliação",
+    "count_other": "{{count}} avaliações",
+    "source": "Google",
+    "items": {
+      "first": {
+        "quote": "[PLACEHOLDER: avaliação real do Google, copiada tal como foi escrita]",
+        "author": "[PLACEHOLDER: nome do autor]",
+        "when": "[PLACEHOLDER: quando, como no Google]"
+      },
+      "second": {
+        "quote": "[PLACEHOLDER: avaliação real do Google, copiada tal como foi escrita]",
+        "author": "[PLACEHOLDER: nome do autor]",
+        "when": "[PLACEHOLDER: quando, como no Google]"
+      },
+      "third": {
+        "quote": "[PLACEHOLDER: avaliação real do Google, copiada tal como foi escrita]",
+        "author": "[PLACEHOLDER: nome do autor]",
+        "when": "[PLACEHOLDER: quando, como no Google]"
+      }
+    }
   }
 }

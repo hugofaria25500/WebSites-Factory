@@ -15,23 +15,6 @@
     "subtitle": "Medicine, dental medicine, therapies and analyses in one place.",
     "seeAll": "See all services"
   },
-  "testimonials": {
-    "title": "What our clients say",
-    "items": {
-      "first": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
-      },
-      "second": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
-      },
-      "third": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
-      }
-    }
-  },
   "trust": {
     "label": "At a glance",
     "services": "specialties and services",
@@ -63,5 +46,31 @@
     "text": "In Amora, in the municipality of Seixal, we bring medical appointments, dental medicine, therapies and clinical analyses together in one place. Our aim is for every person to feel heard, informed and looked after.",
     "imageAlt": "Entrance of the Salvi-Saúde clinic, in Amora",
     "cta": "Discover our services"
+  },
+  "reviews": {
+    "title": "Google reviews",
+    "subtitle": "What people who visited us say.",
+    "seeAll": "See on Google",
+    "rating": "Rating: {{rating}} out of 5",
+    "count_one": "{{count}} review",
+    "count_other": "{{count}} reviews",
+    "source": "Google",
+    "items": {
+      "first": {
+        "quote": "[PLACEHOLDER: real Google review, copied as written]",
+        "author": "[PLACEHOLDER: author name]",
+        "when": "[PLACEHOLDER: when, as shown on Google]"
+      },
+      "second": {
+        "quote": "[PLACEHOLDER: real Google review, copied as written]",
+        "author": "[PLACEHOLDER: author name]",
+        "when": "[PLACEHOLDER: when, as shown on Google]"
+      },
+      "third": {
+        "quote": "[PLACEHOLDER: real Google review, copied as written]",
+        "author": "[PLACEHOLDER: author name]",
+        "when": "[PLACEHOLDER: when, as shown on Google]"
+      }
+    }
   }
 }

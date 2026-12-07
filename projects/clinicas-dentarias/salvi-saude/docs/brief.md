@@ -78,7 +78,7 @@ From the sign "Acordos da clínica": Médis, Advance Care, Allianz, Saúde Prime
 
 ## Open questions
 
-- Google reviews: needs real texts and a check of the advertising rules before showing any (the section is hidden until then)
+- Google reviews: the cards are ready (home page, after the contact block) but show placeholders. Needs the real reviews, copied as written, the overall rating, count and profile link (`site.googleReviews`), and a check of the advertising rules first
 - Team, agreements, FAQ: removed from the site by decision of the owner (2026-12-06); the template still has them
 - Does the clinic still have a website or domain? (the owner thinks the old site is down)
 - Legal name, NIF, ERS registration, establishment registry and operating licence numbers
