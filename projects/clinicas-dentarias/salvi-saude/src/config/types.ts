@@ -54,8 +54,11 @@ export type SiteConfig = {
     region: string;
     /** ISO 3166-1 alpha-2: "PT". */
     country: string;
-    /** Google Maps link for the "how to get here" button. */
+    /** Link to the business's Google Maps listing (also used by the "see reviews" button). */
     mapsUrl: string;
+    /** From the Google Maps listing: right-click the pin → first line. */
+    latitude: number;
+    longitude: number;
   };
   openingHours: readonly OpeningHours[];
   /** Health-care sites only: the registration numbers shown in the footer and contact page. */

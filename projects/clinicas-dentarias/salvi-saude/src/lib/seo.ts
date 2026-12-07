@@ -55,6 +55,12 @@ export function buildLocalBusinessJsonLd(site: SiteConfig): Record<string, unkno
       addressRegion: site.address.region,
       addressCountry: site.address.country,
     },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: site.address.latitude,
+      longitude: site.address.longitude,
+    },
+    hasMap: site.address.mapsUrl,
     openingHoursSpecification: site.openingHours.map((hours) => ({
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: hours.days,

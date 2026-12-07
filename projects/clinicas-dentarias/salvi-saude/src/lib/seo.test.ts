@@ -47,6 +47,8 @@ describe('seo', () => {
       name: site.name,
       telephone: '+351210000000',
       address: { addressLocality: site.address.city, addressCountry: 'PT' },
+      geo: { latitude: site.address.latitude, longitude: site.address.longitude },
+      hasMap: site.address.mapsUrl,
     });
     expect(jsonLd).not.toHaveProperty('image');
     expect(jsonLd).not.toHaveProperty('sameAs');

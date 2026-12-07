@@ -1,5 +1,4 @@
 import {
-  ExternalLinkIcon,
   MailIcon,
   MapPinIcon,
   MessageCircleIcon,
@@ -98,18 +97,6 @@ export function ContactSection() {
         <div className="flex flex-col gap-6">
           <div className="relative flex-1 overflow-hidden rounded-2xl border shadow-sm">
             <MapEmbed />
-            <div className="absolute top-4 right-4 left-4 max-w-xs space-y-3 rounded-xl bg-card/95 p-5 shadow-lg ring-1 ring-border backdrop-blur sm:left-auto">
-              <p className="text-lg font-semibold">{t('contactSection.mapTitle')}</p>
-              <p className="text-sm text-muted-foreground">
-                {site.address.street}, {site.address.postalCode} {site.address.city}
-              </p>
-              <Button asChild size="sm">
-                <a href={site.address.mapsUrl} target="_blank" rel="noopener noreferrer">
-                  {t('contact.directions')}
-                  <ExternalLinkIcon aria-hidden />
-                </a>
-              </Button>
-            </div>
           </div>
           <HealthRegistration health={site.health} />
         </div>
