@@ -67,6 +67,8 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 
 ## Open questions
 
+Checklist to send to the clinic (Portuguese): [pedido-cliente.md](pedido-cliente.md).
+
 Needed before going live:
 
 - ERS entity registration, establishment registry and operating licence numbers
