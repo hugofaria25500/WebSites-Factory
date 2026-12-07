@@ -38,6 +38,7 @@ Format: `<type>(<scope>): <summary>`
 - Must pass CI (lint, tests, build, security scans) before merge.
 - Keep PRs small (< ~400 changed lines excluding generated code/lockfiles). Split otherwise.
 - At least one review (human or the `code-reviewer` agent for solo work).
+- When work on a branch is done, offer to close it with `/finish-branch`. It asks before merging or deleting anything.
 
 ## Never
 - `git push --force` to `main`. On your own branch use `--force-with-lease` only.
