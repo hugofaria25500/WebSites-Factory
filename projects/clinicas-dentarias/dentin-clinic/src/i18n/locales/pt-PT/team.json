@@ -1,0 +1,20 @@
+{
+  "seo": {
+    "title": "Equipa",
+    "description": "Conheça a equipa da Empresa Exemplo: profissionais, qualificações e cédulas profissionais."
+  },
+  "title": "A nossa equipa",
+  "subtitle": "Profissionais que cuidam de si.",
+  "license": "Cédula profissional n.º {{number}}",
+  "licenseWithBody": "Cédula profissional n.º {{number}} ({{body}})",
+  "members": {
+    "first": {
+      "role": "[PLACEHOLDER: função, ex. Médico(a) dentista]",
+      "qualifications": "[PLACEHOLDER: habilitações reais; especialidade só se atribuída pela Ordem]"
+    },
+    "second": {
+      "role": "[PLACEHOLDER: função]",
+      "qualifications": "[PLACEHOLDER: habilitações reais]"
+    }
+  }
+}
