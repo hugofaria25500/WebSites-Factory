@@ -11,7 +11,7 @@ export function MapEmbed() {
   // The pin when we have its coordinates, otherwise the postal address.
   const query =
     latitude === undefined
-      ? encodeURIComponent(`${street}, ${postalCode} ${city}`)
+      ? encodeURIComponent(`${site.name}, ${street}, ${postalCode} ${city}`)
       : `${String(latitude)},${String(longitude)}`;
   return (
     <iframe

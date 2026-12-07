@@ -27,8 +27,7 @@
     "emailLabel": "Email",
     "addressLabel": "Address",
     "hoursLabel": "Opening hours",
-    "closedOtherDays": "Closed on other days",
-    "hoursPending": "[PLACEHOLDER: opening hours]"
+    "closedOtherDays": "Closed on other days"
   },
   "cta": {
     "book": "Book now",
@@ -66,7 +65,7 @@
     "home": "Go to the home page"
   },
   "brand": {
-    "tagline": "Dental clinic"
+    "tagline": "Dental Clinic"
   },
   "contactSection": {
     "eyebrow": "Get in touch",

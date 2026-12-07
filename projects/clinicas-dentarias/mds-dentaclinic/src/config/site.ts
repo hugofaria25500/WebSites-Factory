@@ -7,8 +7,9 @@ import type { SiteConfig } from './types';
  */
 export const site: SiteConfig = {
   name: 'MDS Dentaclinic',
-  legalName: '[PLACEHOLDER: designação legal]',
-  taxId: '[PLACEHOLDER: NIF]',
+  legalName: 'MDS Dentaclinic',
+  // [PLACEHOLDER: NIF real — 210 000 000 is a stand-in]
+  taxId: '210 000 000',
   url: 'https://www.example.pt' /* [PLACEHOLDER: domínio] */,
   description:
     'MDS Dentaclinic, clínica médica dentária na Charneca da Caparica. Marque por telefone ou WhatsApp.',
@@ -29,13 +30,21 @@ export const site: SiteConfig = {
     // [PLACEHOLDER: link da ficha no Google Maps e coordenadas (latitude, longitude)]
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=MDS+Dentaclinic+Charneca+da+Caparica',
   },
-  // [PLACEHOLDER: horário]
-  openingHours: [],
-  health: {
-    ersRegistration: '[PLACEHOLDER: registo ERS]',
-    establishmentRegistry: '[PLACEHOLDER: registo do estabelecimento]',
-    operatingLicence: '[PLACEHOLDER: licença de funcionamento]',
-  },
+  // From the clinic's Google listing. Two entries for the same days = a lunch break.
+  openingHours: [
+    {
+      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:00',
+      closes: '13:00',
+    },
+    {
+      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '14:00',
+      closes: '19:00',
+    },
+    { days: ['Saturday'], opens: '09:00', closes: '13:00' },
+  ],
+  // [PLACEHOLDER: números da ERS e licença — add `health` here; required before going live]
   // [PLACEHOLDER: link do Facebook e outras redes]
   social: {},
 };

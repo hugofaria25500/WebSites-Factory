@@ -27,8 +27,7 @@
     "emailLabel": "Email",
     "addressLabel": "Morada",
     "hoursLabel": "Horário",
-    "closedOtherDays": "Encerrado nos restantes dias",
-    "hoursPending": "[PLACEHOLDER: horário]"
+    "closedOtherDays": "Encerrado nos restantes dias"
   },
   "cta": {
     "book": "Marcar agora",
@@ -66,7 +65,7 @@
     "home": "Ir para o início"
   },
   "brand": {
-    "tagline": "Clínica médica dentária"
+    "tagline": "Clínica Dentária"
   },
   "contactSection": {
     "eyebrow": "Fale connosco",

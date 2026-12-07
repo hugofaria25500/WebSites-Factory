@@ -43,7 +43,7 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 | WhatsApp      | 937 328 205 |
 | Email         | mds.dentaclinic@gmail.com |
 | Address       | Rua 25 de Abril, n.º 140, loja 7, 2820-492 Charneca da Caparica |
-| Opening hours | [PLACEHOLDER] |
+| Opening hours | Mon–Fri 09:00–13:00 and 14:00–19:00; Sat 09:00–13:00; Sun closed (Google listing) |
 | Social media  | [PLACEHOLDER] |
 | Domain        | [PLACEHOLDER] |
 
@@ -82,3 +82,5 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 - Facebook text: "Na MDS DENTACLINIC, acreditamos que a saúde oral, o bem estar e a qualidade de vida de cada pessoa deve estar sempre em primeiro lugar. A nossa equipa jovem é empenhada em proporcionar os melhores cuidados de saúde oral." The site drops "os melhores" (health advertising rules)
 - The flyer announces opening promotions: not on the site (health advertising rules); check with the client
 - Logo: extracted from the flyer; ask for the original file
+- Legal name on the site: MDS Dentaclinic (owner). NIF 210 000 000 is a stand-in: [PLACEHOLDER: NIF]
+- ERS registration and licence block removed from the site at the owner's request until the numbers arrive: [PLACEHOLDER: ERS numbers] (required by ERS Regulamento 1058/2016 before going live)
