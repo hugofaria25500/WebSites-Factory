@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" width="200" height="190">
+  <defs>
+    <mask id="cut">
+      <rect width="200" height="190" fill="#fff"/>
+      <!-- the tooth, cut out of the heart -->
+      <path fill="#000" d="M100 52C86 42 70 34 57 40C41 48 40 70 47 90C53 106 58 120 61 138C63 152 66 163 73 163C80 163 81 148 85 130C88 117 93 108 100 108C107 108 112 117 115 130C119 148 120 163 127 163C134 163 137 152 139 138C142 120 147 106 153 90C160 70 159 48 143 40C130 34 114 42 100 52Z"/>
+      <!-- the two openings in the outline -->
+      <path fill="#000" d="M0 88H62V99H0ZM138 88H200V99H138Z"/>
+    </mask>
+  </defs>
+  <path mask="url(#cut)" fill="#b08d52" d="M100 184C92 178 40 142 21 112C-2 76 4 32 37 14C61 1 87 8 100 27C113 8 139 1 163 14C196 32 202 76 179 112C160 142 108 178 100 184Z"/>
+</svg>

@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentist in Amora",
+    "description": "Patyly, dental clinic in Amora. Book your appointment by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Amora · Dental clinic",
+    "title": "Your smile,",
+    "titleHighlight": "cared for gently.",
+    "subtitle": "Dentistry for children and adults. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "From the first appointment to rehabilitation.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "services available",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp",
+    "familyValue": "Children",
+    "family": "and adults, with paediatric dentistry"
+  },
+  "why": {
+    "title": "Why Patyly",
+    "subtitle": "Our way of caring, in three ideas.",
+    "items": {
+      "first": {
+        "title": "Several areas",
+        "text": "Prevention, treatments, implants, prostheses and orthodontics in one clinic."
+      },
+      "second": {
+        "title": "Every step explained",
+        "text": "You know your options before deciding."
+      },
+      "third": {
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email."
+      }
+    }
+  },
+  "intro": {
+    "title": "An appointment with time for you.",
+    "text": "At Patyly we start by listening. We assess your oral health, explain what we found and agree the treatment with you, at your pace.",
+    "imageAlt": "Patyly symbol, a heart with a tooth, surrounded by the areas of care",
+    "cta": "Discover our services"
+  }
+}
