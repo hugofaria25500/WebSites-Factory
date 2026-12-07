@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "description": "Salvi-Saúde na Amora: clínica médica e dentária com atendimento próximo. Marque pelo telefone ou WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Amora · Clínica médica e dentária",
+    "title": "Cuidamos de si, com",
+    "titleHighlight": "tempo e atenção.",
+    "subtitle": "Medicina, medicina dentária, terapias e análises clínicas num só lugar. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
+  },
+  "services": {
+    "title": "Especialidades e serviços",
+    "subtitle": "Medicina, medicina dentária, terapias e análises num só lugar.",
+    "seeAll": "Ver todos os serviços"
+  },
+  "trust": {
+    "label": "Em resumo",
+    "services": "especialidades e serviços",
+    "areas": "áreas de cuidado num só lugar",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp"
+  },
+  "why": {
+    "title": "Porquê a Salvi-Saúde",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
+    "items": {
+      "first": {
+        "title": "Tudo num só lugar",
+        "text": "Medicina geral e especializada, medicina dentária, terapias e análises clínicas na mesma clínica, na Amora."
+      },
+      "second": {
+        "title": "Atenção a cada pessoa",
+        "text": "Ouvimos com calma, explicamos com clareza e acompanhamos cada caso com proximidade."
+      },
+      "third": {
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email e fale diretamente com a nossa equipa."
+      }
+    }
+  },
+  "intro": {
+    "title": "A Salvi-Saúde foi pensada para responder às necessidades de cada pessoa.",
+    "text": "Na Amora, no concelho do Seixal, reunimos num só espaço consultas médicas, medicina dentária, terapias e análises clínicas. O nosso objetivo é que cada pessoa se sinta ouvida, esclarecida e acompanhada.",
+    "imageAlt": "Ilustração de uma clínica médica e dentária",
+    "cta": "Conhecer os serviços"
+  },
+  "reviews": {
+    "title": "Avaliações no Google",
+    "subtitle": "O que dizem as pessoas que nos visitaram.",
+    "seeAll": "Ver no Google",
+    "rating": "Avaliação: {{rating}} em 5",
+    "count_one": "{{count}} avaliação",
+    "count_other": "{{count}} avaliações",
+    "source": "Google"
+  }
+}

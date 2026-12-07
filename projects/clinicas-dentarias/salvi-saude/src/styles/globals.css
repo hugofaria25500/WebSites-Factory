@@ -1,0 +1,145 @@
+/*
+ * Design system tokens — the ONLY place for colors, fonts and radius.
+ * Rebrand the site by changing the values below (see .claude/rules/frontend-styling.md).
+ * Components use semantic names (bg-primary, text-muted-foreground), never raw colors.
+ *
+ * Palette: cool white + clinic blue brand + deep navy text + sky tint. Values are OKLCH; every pair
+ * (x / x-foreground) must meet WCAG AA contrast (≥ 4.5:1). Light theme only (ADR 0007).
+ */
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+@import '@fontsource-variable/inter';
+
+/* No dark theme on websites. The variant is still bound to a `.dark` class (never set) so that
+   the `dark:` classes inside shadcn/ui components don't follow the visitor's OS setting. */
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-star: var(--star);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.5);
+}
+
+:root {
+  --radius: 1rem;
+
+  --background: oklch(0.995 0.003 250); /* cool white */
+  --foreground: oklch(0.24 0.06 262); /* deep navy */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.141 0.005 285.823);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.141 0.005 285.823);
+
+  --primary: oklch(0.45 0.19 264); /* logo blue */
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.965 0.012 250); /* cool grey */
+  --secondary-foreground: oklch(0.21 0.006 285.885); /* zinc-900 */
+  --muted: oklch(0.965 0.012 250);
+  --muted-foreground: oklch(0.45 0.035 258); /* slate: body text on muted */
+  --accent: oklch(0.955 0.025 245); /* sky tint */
+  --accent-foreground: oklch(0.24 0.06 262);
+
+  --highlight: oklch(0.58 0.2 25); /* the red of the logo's smile: small accents only */
+  --star: oklch(0.8 0.16 85); /* review stars: decorative, the rating is also in text */
+  --destructive: oklch(0.577 0.245 27.325); /* red-600 */
+  --destructive-foreground: oklch(0.985 0 0);
+
+  --border: oklch(0.92 0.012 250);
+  --input: oklch(0.92 0.012 250);
+  --ring: oklch(0.62 0.18 262); /* blue */
+}
+
+/* Slow, decorative motion. Every use is wrapped in motion-safe: so it stops for visitors who ask for less motion. */
+@theme {
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 11s ease-in-out infinite reverse;
+  --animate-drift: drift 18s ease-in-out infinite;
+  --animate-drift-b: drift 24s ease-in-out -8s infinite reverse;
+  --animate-drift-c: drift 30s ease-in-out -15s infinite;
+  --animate-rise-a: rise 14s linear infinite;
+  --animate-rise-b: rise 19s linear -6s infinite;
+  --animate-rise-c: rise 24s linear -12s infinite;
+  --animate-ring: ring 6s ease-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-0.75rem);
+    }
+  }
+  @keyframes rise {
+    0% {
+      transform: translateY(2rem) rotate(0deg);
+      opacity: 0;
+    }
+    15%,
+    85% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-34rem) rotate(180deg);
+      opacity: 0;
+    }
+  }
+  @keyframes ring {
+    0% {
+      transform: scale(0.6);
+      opacity: 0.6;
+    }
+    100% {
+      transform: scale(1.6);
+      opacity: 0;
+    }
+  }
+  @keyframes drift {
+    0%,
+    100% {
+      transform: translate(0, 0) scale(1);
+    }
+    50% {
+      transform: translate(2rem, -1.5rem) scale(1.08);
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply scroll-smooth font-sans antialiased motion-reduce:scroll-auto;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

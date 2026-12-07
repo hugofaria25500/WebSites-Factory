@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "description": "Salvi-Saúde in Amora: medical and dental clinic with a personal touch. Book by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Amora · Medical and dental clinic",
+    "title": "We care for you, with",
+    "titleHighlight": "time and attention.",
+    "subtitle": "Medicine, dental medicine, therapies and clinical analyses in one place. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Specialties and services",
+    "subtitle": "Medicine, dental medicine, therapies and analyses in one place.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "specialties and services",
+    "areas": "areas of care in one place",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp"
+  },
+  "why": {
+    "title": "Why Salvi-Saúde",
+    "subtitle": "Our way of caring, in three ideas.",
+    "items": {
+      "first": {
+        "title": "Everything in one place",
+        "text": "General and specialised medicine, dental medicine, therapies and clinical analyses in the same clinic, in Amora."
+      },
+      "second": {
+        "title": "Attention to each person",
+        "text": "We listen calmly, explain clearly and follow each case closely."
+      },
+      "third": {
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email and speak directly with our team."
+      }
+    }
+  },
+  "intro": {
+    "title": "Salvi-Saúde was designed to meet the needs of each person.",
+    "text": "In Amora, in the municipality of Seixal, we bring medical appointments, dental medicine, therapies and clinical analyses together in one place. Our aim is for every person to feel heard, informed and looked after.",
+    "imageAlt": "Illustration of a medical and dental clinic",
+    "cta": "Discover our services"
+  },
+  "reviews": {
+    "title": "Google reviews",
+    "subtitle": "What people who visited us say.",
+    "seeAll": "See on Google",
+    "rating": "Rating: {{rating}} out of 5",
+    "count_one": "{{count}} review",
+    "count_other": "{{count}} reviews",
+    "source": "Google"
+  }
+}
