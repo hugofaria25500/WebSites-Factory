@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentista em Brejos de Azeitão",
+    "description": "D & L Clínica Dentária, em Brejos de Azeitão. Marque por telefone ou WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Brejos de Azeitão · Clínica dentária",
+    "title": "O seu sorriso",
+    "titleHighlight": "em boas mãos.",
+    "subtitle": "Implantes, ortodontia, cirurgia e próteses. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
+  },
+  "services": {
+    "title": "Os nossos serviços",
+    "subtitle": "As nossas especialidades.",
+    "seeAll": "Ver todos os serviços"
+  },
+  "trust": {
+    "label": "Em resumo",
+    "services": "serviços disponíveis",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp",
+    "labValue": "Próteses",
+    "lab": "com laboratório"
+  },
+  "why": {
+    "title": "Porquê a D & L",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
+    "items": {
+      "first": {
+        "title": "Próteses com laboratório",
+        "text": "Trabalho de prótese acompanhado com um laboratório."
+      },
+      "second": {
+        "title": "Explicamos cada passo",
+        "text": "Fica a conhecer as opções antes de decidir."
+      },
+      "third": {
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email."
+      }
+    }
+  },
+  "intro": {
+    "title": "Cada sorriso pede um plano.",
+    "text": "Na D & L começamos por ouvir. Avaliamos a sua saúde oral, explicamos o que encontrámos e combinamos consigo os próximos passos.",
+    "imageAlt": "Um dente a sorrir, rodeado pelas especialidades da clínica",
+    "cta": "Conhecer os serviços"
+  }
+}

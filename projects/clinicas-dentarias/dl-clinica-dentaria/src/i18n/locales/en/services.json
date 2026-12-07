@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Dental services",
+    "description": "Implants, orthodontics, oral surgery and dental prostheses at D & L, in Brejos de Azeitão."
+  },
+  "title": "Services",
+  "subtitle": "Implants, orthodontics, surgery and prostheses.",
+  "items": {
+    "implantology": {
+      "title": "Dental implants",
+      "description": "Replacement of missing teeth with implants, after an individual assessment.",
+      "details": "Implantology replaces missing teeth with implants, small posts placed in the jawbone that support a crown, bridge or denture. Not everyone can have implants: the dentist first assesses oral health and the bone available and explains the alternatives."
+    },
+    "oralSurgery": {
+      "title": "Oral surgery",
+      "description": "Extractions and other minor mouth surgery, after an individual assessment.",
+      "details": "Oral surgery covers situations that need an intervention in the mouth, such as removing teeth, including wisdom teeth. Before any surgery the dentist assesses the case, explains the procedure and the care needed afterwards."
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Correcting tooth position and bite with braces and appliances.",
+      "details": "Orthodontics corrects the position of the teeth and the way the jaws fit together, using fixed or removable appliances. After an individual assessment, the dentist explains the options and the expected length, which varies from person to person."
+    },
+    "dentalProsthesis": {
+      "title": "Dentures and prostheses",
+      "description": "Replacing missing teeth with fixed or removable prostheses.",
+      "details": "Dental prostheses replace missing or badly damaged teeth, to help you chew, speak and smile. They can be fixed or removable. The choice depends on an individual assessment, where the alternatives are explained."
+    }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "surgery": "Implants and surgery",
+    "rehabilitation": "Orthodontics and prostheses"
+  },
+  "seoLocation": "in Azeitão",
+  "seoSuffix": "D & L, Brejos de Azeitão."
+}

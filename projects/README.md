@@ -15,3 +15,4 @@ Status: `Draft` → `In preview` → `Live` (→ `Archived`).
 | clinicas-dentarias | [mds-dentaclinic](clinicas-dentarias/mds-dentaclinic/) | website | Draft | — | — |
 | clinicas-dentarias | [patyly](clinicas-dentarias/patyly/) | website | Draft | — | — |
 | clinicas-dentarias | [clinica-do-campo](clinicas-dentarias/clinica-do-campo/) | website | Draft | — | — |
+| clinicas-dentarias | [dl-clinica-dentaria](clinicas-dentarias/dl-clinica-dentaria/) | website | Draft | — | — |
