@@ -7,8 +7,9 @@ import type { SiteConfig } from './types';
  */
 export const site: SiteConfig = {
   name: 'Salvi-Saúde',
-  legalName: '[PLACEHOLDER: designação legal]',
-  taxId: '[PLACEHOLDER: NIF]',
+  // [PLACEHOLDER: designação legal e NIF reais — stand-ins for the client demo]
+  legalName: 'Salvi-Saúde',
+  taxId: '210 000 000',
   url: 'https://www.example.pt' /* [PLACEHOLDER: domínio] */,
   description:
     'Salvi-Saúde, clínica médica e dentária na Amora. Marque a sua consulta pelo telefone ou WhatsApp.',
@@ -32,6 +33,7 @@ export const site: SiteConfig = {
     latitude: 38.6235595,
     longitude: -9.1287809,
   },
+  // [PLACEHOLDER: horário — these are the template's example hours]
   openingHours: [
     {
       days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
