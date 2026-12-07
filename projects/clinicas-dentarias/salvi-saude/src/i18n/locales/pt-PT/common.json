@@ -6,7 +6,6 @@
     "closeMenu": "Fechar menu",
     "home": "Início",
     "services": "Serviços",
-    "about": "Sobre nós",
     "contact": "Contactos",
     "privacy": "Política de privacidade",
     "book": "Marcar consulta"
@@ -38,7 +37,17 @@
     "social": "Redes sociais",
     "rights": "© {{year}} {{legalName}}. Todos os direitos reservados.",
     "taxId": "NIF {{taxId}}",
-    "complaints": "Livro de Reclamações"
+    "complaints": "Livro de Reclamações",
+    "about": "Clínica médica e dentária na Amora. Medicina, terapias e análises clínicas num só lugar.",
+    "nav": "Navegação",
+    "areas": "Áreas",
+    "contact": "Contactos",
+    "categories": {
+      "medicine": "Medicina",
+      "dental": "Medicina dentária",
+      "wellness": "Bem-estar e terapias",
+      "diagnostics": "Diagnóstico"
+    }
   },
   "language": {
     "label": "Idioma",
@@ -63,6 +72,8 @@
     "eyebrow": "Fale connosco",
     "title": "Marque a sua consulta.",
     "text": "Se tiver dúvidas sobre qualquer especialidade ou serviço, estamos disponíveis para ajudar.",
-    "mapTitle": "Onde estamos"
+    "mapTitle": "Onde estamos",
+    "showMap": "Ver mapa",
+    "mapNotice": "Carrega o Google Maps ao clicar."
   }
 }

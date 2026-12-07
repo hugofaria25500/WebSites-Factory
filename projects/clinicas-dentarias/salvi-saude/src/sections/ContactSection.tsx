@@ -9,6 +9,7 @@ import {
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { HealthRegistration } from '@/components/HealthRegistration';
+import { MapEmbed } from '@/components/MapEmbed';
 import { OpeningHoursList } from '@/components/OpeningHoursList';
 import { Reveal } from '@/components/Reveal';
 import { Button } from '@/components/ui/button';
@@ -86,26 +87,26 @@ export function ContactSection() {
         </div>
 
         <div className="flex flex-col gap-6">
-          <div className="relative flex min-h-80 flex-1 flex-col justify-end gap-4 overflow-hidden rounded-2xl bg-primary p-8 text-primary-foreground md:p-10">
+          <div className="relative flex flex-1 flex-col gap-6 overflow-hidden rounded-2xl bg-primary p-4 text-primary-foreground md:p-6">
             <span
               aria-hidden
               className="absolute -top-16 -right-16 size-64 rounded-full bg-primary-foreground/10"
             />
-            <span
-              aria-hidden
-              className="absolute top-24 -right-4 size-32 rounded-full bg-primary-foreground/10"
-            />
-            <MapPinIcon className="relative size-12" aria-hidden />
-            <p className="relative text-2xl font-semibold">{t('contactSection.mapTitle')}</p>
-            <p className="relative text-lg opacity-90">
-              {site.address.street}, {site.address.postalCode} {site.address.city}
-            </p>
-            <Button asChild variant="secondary" size="lg" className="relative w-fit">
-              <a href={site.address.mapsUrl} target="_blank" rel="noopener noreferrer">
-                {t('contact.directions')}
-                <ExternalLinkIcon aria-hidden />
-              </a>
-            </Button>
+            <div className="relative">
+              <MapEmbed />
+            </div>
+            <div className="relative space-y-3 px-2 pb-2">
+              <p className="text-2xl font-semibold">{t('contactSection.mapTitle')}</p>
+              <p className="text-lg opacity-90">
+                {site.address.street}, {site.address.postalCode} {site.address.city}
+              </p>
+              <Button asChild variant="secondary" size="lg">
+                <a href={site.address.mapsUrl} target="_blank" rel="noopener noreferrer">
+                  {t('contact.directions')}
+                  <ExternalLinkIcon aria-hidden />
+                </a>
+              </Button>
+            </div>
           </div>
           <HealthRegistration health={site.health} />
         </div>

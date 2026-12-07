@@ -3,7 +3,6 @@ import { createBrowserRouter, type RouteObject } from 'react-router';
 import { SiteLayout } from '@/components/layout/SiteLayout';
 import { type PageId, pages } from '@/config/pages';
 import { serviceConfigs, servicePath } from '@/config/services';
-import { AboutPage } from '@/pages/AboutPage';
 import { ContactPage } from '@/pages/ContactPage';
 import { HomePage } from '@/pages/HomePage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
@@ -18,7 +17,6 @@ import { RouteErrorBoundary } from './RouteErrorBoundary';
 const pageElements: Record<PageId, ReactNode> = {
   home: <HomePage />,
   services: <ServicesPage />,
-  about: <AboutPage />,
   contact: <ContactPage />,
   privacy: <PrivacyPage />,
 };

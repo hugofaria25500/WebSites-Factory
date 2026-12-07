@@ -1,10 +1,8 @@
-import aboutEn from './locales/en/about.json';
 import commonEn from './locales/en/common.json';
 import contactEn from './locales/en/contact.json';
 import homeEn from './locales/en/home.json';
 import privacyEn from './locales/en/privacy.json';
 import servicesEn from './locales/en/services.json';
-import aboutPt from './locales/pt-PT/about.json';
 import commonPt from './locales/pt-PT/common.json';
 import contactPt from './locales/pt-PT/contact.json';
 import homePt from './locales/pt-PT/home.json';
@@ -28,7 +26,6 @@ export const resources = {
     common: commonPt,
     home: homePt,
     services: servicesPt,
-    about: aboutPt,
     contact: contactPt,
     privacy: privacyPt,
   },
@@ -36,7 +33,6 @@ export const resources = {
     common: commonEn,
     home: homeEn,
     services: servicesEn,
-    about: aboutEn,
     contact: contactEn,
     privacy: privacyEn,
   },

@@ -79,6 +79,12 @@
   --animate-float: float 7s ease-in-out infinite;
   --animate-float-slow: float 11s ease-in-out infinite reverse;
   --animate-drift: drift 18s ease-in-out infinite;
+  --animate-drift-b: drift 24s ease-in-out -8s infinite reverse;
+  --animate-drift-c: drift 30s ease-in-out -15s infinite;
+  --animate-rise-a: rise 14s linear infinite;
+  --animate-rise-b: rise 19s linear -6s infinite;
+  --animate-rise-c: rise 24s linear -12s infinite;
+  --animate-ring: ring 6s ease-out infinite;
 
   @keyframes float {
     0%,
@@ -87,6 +93,30 @@
     }
     50% {
       transform: translateY(-0.75rem);
+    }
+  }
+  @keyframes rise {
+    0% {
+      transform: translateY(2rem) rotate(0deg);
+      opacity: 0;
+    }
+    15%,
+    85% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-34rem) rotate(180deg);
+      opacity: 0;
+    }
+  }
+  @keyframes ring {
+    0% {
+      transform: scale(0.6);
+      opacity: 0.6;
+    }
+    100% {
+      transform: scale(1.6);
+      opacity: 0;
     }
   }
   @keyframes drift {

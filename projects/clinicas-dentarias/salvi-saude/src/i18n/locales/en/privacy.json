@@ -30,6 +30,10 @@
       "title": "Your rights",
       "body": "You can ask to access, correct, erase, restrict or port your data, and object to its processing, by writing to {{email}}. You also have the right to complain to the Portuguese data protection authority, CNPD (www.cnpd.pt)."
     },
+    "map": {
+      "title": "Map",
+      "body": "The map only loads if you click \"Show map\". At that moment, your browser connects to Google servers, which may process your IP address and set cookies under Google's privacy policy. If you do not click, no Google service is contacted."
+    },
     "cookies": {
       "title": "Cookies",
       "body": "This site uses no advertising or analytics cookies. It only stores, in your browser, the language you choose, to keep it on your next visits."

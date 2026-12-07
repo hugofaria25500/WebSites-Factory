@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
+import { HeroBackground } from '@/components/HeroBackground';
 import { Button } from '@/components/ui/button';
 import { pathOf } from '@/config/pages';
 
@@ -8,10 +9,7 @@ export function HeroSection() {
   const { t } = useTranslation('home');
   return (
     <section className="relative overflow-hidden bg-linear-to-b from-accent via-background to-background">
-      <div
-        aria-hidden
-        className="absolute -top-32 left-1/2 size-96 -translate-x-1/2 rounded-full bg-primary/15 blur-3xl motion-safe:animate-drift"
-      />
+      <HeroBackground />
       <div className="relative mx-auto flex max-w-4xl flex-col items-center gap-8 px-4 pt-24 pb-36 text-center md:px-6 md:pt-36 md:pb-48">
         <p className="flex items-center gap-4 text-sm font-medium tracking-widest text-primary uppercase">
           <span aria-hidden className="h-px w-8 bg-primary/40" />

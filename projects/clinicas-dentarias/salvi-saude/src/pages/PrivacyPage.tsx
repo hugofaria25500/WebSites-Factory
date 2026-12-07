@@ -14,6 +14,7 @@ const SECTIONS = [
   'retention',
   'sharing',
   'rights',
+  'map',
   'cookies',
 ] as const;
 

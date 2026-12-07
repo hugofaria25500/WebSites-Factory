@@ -6,7 +6,6 @@
     "closeMenu": "Close menu",
     "home": "Home",
     "services": "Services",
-    "about": "About us",
     "contact": "Contact",
     "privacy": "Privacy policy",
     "book": "Book an appointment"
@@ -38,7 +37,17 @@
     "social": "Social media",
     "rights": "© {{year}} {{legalName}}. All rights reserved.",
     "taxId": "VAT {{taxId}}",
-    "complaints": "Complaints Book"
+    "complaints": "Complaints Book",
+    "about": "Medical and dental clinic in Amora. Medicine, therapies and clinical analyses in one place.",
+    "nav": "Navigation",
+    "areas": "Areas",
+    "contact": "Contact",
+    "categories": {
+      "medicine": "Medicine",
+      "dental": "Dental medicine",
+      "wellness": "Wellness and therapies",
+      "diagnostics": "Diagnostics"
+    }
   },
   "language": {
     "label": "Language",
@@ -63,6 +72,8 @@
     "eyebrow": "Get in touch",
     "title": "Book your appointment.",
     "text": "If you have questions about any specialty or service, we are happy to help.",
-    "mapTitle": "Where we are"
+    "mapTitle": "Where we are",
+    "showMap": "Show map",
+    "mapNotice": "Loads Google Maps when you click."
   }
 }
