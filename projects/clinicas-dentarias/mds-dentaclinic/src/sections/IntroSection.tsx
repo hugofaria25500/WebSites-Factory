@@ -39,6 +39,7 @@ export function IntroSection() {
             {t('intro.title')}
           </h2>
           <p className="text-lg text-muted-foreground">{t('intro.text')}</p>
+          {/* [PLACEHOLDER: OMD licence number of the clinical director, required before going live] */}
           <p className="text-sm font-medium">{t('intro.director')}</p>
           <Button asChild size="lg">
             <Link to={pathOf('services')}>

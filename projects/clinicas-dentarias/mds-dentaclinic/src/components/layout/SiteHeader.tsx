@@ -1,4 +1,4 @@
-import { MenuIcon, XIcon } from 'lucide-react';
+import { MenuIcon, PhoneIcon, XIcon } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, NavLink } from 'react-router';
@@ -7,6 +7,8 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { PhoneLinks } from '@/components/PhoneLinks';
 import { Button } from '@/components/ui/button';
 import { pages, pathOf } from '@/config/pages';
+import { site } from '@/config/site';
+import { telUrl } from '@/lib/contact-links';
 import { cn } from '@/lib/utils';
 
 const navPages = pages.filter((page) => page.isInNav);
@@ -73,6 +75,11 @@ export function SiteHeader() {
             className="hidden px-2 text-sm leading-tight font-medium lg:flex"
             linkClassName="py-0.5 transition-colors hover:text-primary"
           />
+          <Button asChild variant="outline" size="icon" className="lg:hidden">
+            <a href={telUrl(site.contact.phone)} aria-label={t('contact.call')}>
+              <PhoneIcon aria-hidden />
+            </a>
+          </Button>
           <Button asChild className="hidden sm:inline-flex">
             <Link to={pathOf('contact')}>{t('nav.book')}</Link>
           </Button>
