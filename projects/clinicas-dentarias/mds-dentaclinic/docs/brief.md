@@ -26,7 +26,7 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 | ----------------------------------------------------- | ------------------------------- |
 | Who the clients are                                   | [PLACEHOLDER]                   |
 | Main action we want from visitors                     | Call / WhatsApp / email / visit |
-| Area served (city, region)                            | [PLACEHOLDER]                   |
+| Area served (city, region)                            | Charneca da Caparica (Almada)                   |
 | Main search terms (what clients would type in Google) | [PLACEHOLDER]                   |
 
 ## Services
@@ -39,10 +39,10 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 
 |               |               |
 | ------------- | ------------- |
-| Phone         | [PLACEHOLDER] |
-| WhatsApp      | [PLACEHOLDER] |
-| Email         | [PLACEHOLDER] |
-| Address       | [PLACEHOLDER] |
+| Phone         | 218 015 968 |
+| WhatsApp      | 937 328 205 |
+| Email         | mds.dentaclinic@gmail.com |
+| Address       | Rua 25 de Abril, n.º 140, loja 7, 2820-492 Charneca da Caparica |
 | Opening hours | [PLACEHOLDER] |
 | Social media  | [PLACEHOLDER] |
 | Domain        | [PLACEHOLDER] |
@@ -74,3 +74,11 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 | Date        | What happened   |
 | ----------- | --------------- |
 | 2026-12-07 | Project created |
+
+## From the opening flyer and Facebook (given by the owner)
+
+- Clinical director: Dra. Sandra Neves Coelho (OMD licence number: [PLACEHOLDER])
+- Services: implantology, oral rehabilitation, preventive dentistry, restorative dentistry, periodontics, endodontics, occlusion, aesthetics, orthodontics, sports dentistry, paediatric dentistry
+- Facebook text: "Na MDS DENTACLINIC, acreditamos que a saúde oral, o bem estar e a qualidade de vida de cada pessoa deve estar sempre em primeiro lugar. A nossa equipa jovem é empenhada em proporcionar os melhores cuidados de saúde oral." The site drops "os melhores" (health advertising rules)
+- The flyer announces opening promotions: not on the site (health advertising rules); check with the client
+- Logo: extracted from the flyer; ask for the original file

@@ -16,10 +16,13 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 #   RewriteCond %{HTTP_HOST} !^www\. [NC]
 #   RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# 3. Single-page app: any path that isn't a real file is served by index.html (React Router).
+# 3. Every page has its own HTML file (plugins/prerender.ts): /servicos is served by servicos.html,
+#    with no redirect to /servicos/. Unknown paths get the real 404 page (404.html, status 404).
+DirectorySlash Off
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ index.html [L]
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+ErrorDocument 404 /404.html
 
 <IfModule mod_headers.c>
   Header always set Strict-Transport-Security "max-age=31536000"
@@ -28,7 +31,7 @@ RewriteRule ^ index.html [L]
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   # Adding analytics, maps or embeds? Allow their domains here (and in _headers).
-  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
 
   # index.html must always be fresh so visitors get the latest deploy (assets/ has its own rule).
   <FilesMatch "\.html$">

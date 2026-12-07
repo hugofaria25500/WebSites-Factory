@@ -1,3 +1,4 @@
+import { serviceConfigs } from './services';
 import type { PageConfig } from './types';
 
 /**
@@ -7,12 +8,20 @@ import type { PageConfig } from './types';
 export const pages = [
   { id: 'home', path: '/', isInNav: true, isInSitemap: true },
   { id: 'services', path: '/servicos', isInNav: true, isInSitemap: true },
-  { id: 'team', path: '/equipa', isInNav: true, isInSitemap: true },
-  { id: 'about', path: '/sobre', isInNav: true, isInSitemap: true },
-  { id: 'agreements', path: '/convenios', isInNav: false, isInSitemap: true },
   { id: 'contact', path: '/contactos', isInNav: true, isInSitemap: true },
   { id: 'privacy', path: '/politica-de-privacidade', isInNav: false, isInSitemap: false },
 ] as const satisfies readonly PageConfig[];
+
+/** One page per service (/servicos/<slug>): the main surface for searches like "implantologia Charneca". */
+export const servicePages: readonly PageConfig[] = serviceConfigs.map((service) => ({
+  id: `service-${service.id}`,
+  path: `/servicos/${service.slug}`,
+  isInNav: false,
+  isInSitemap: true,
+}));
+
+/** Static pages plus service pages: what the router tests and sitemap.xml cover. */
+export const allPages: readonly PageConfig[] = [...pages, ...servicePages];
 
 export type PageId = (typeof pages)[number]['id'];
 

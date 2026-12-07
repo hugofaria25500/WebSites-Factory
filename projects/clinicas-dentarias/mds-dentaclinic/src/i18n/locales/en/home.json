@@ -1,53 +1,52 @@
 {
   "seo": {
-    "description": "MDS Dentaclinic: quality services with a personal touch. Book by phone or WhatsApp."
+    "title": "Dentist in Charneca da Caparica",
+    "description": "MDS Dentaclinic, dental clinic in Charneca da Caparica. Book by phone or WhatsApp."
   },
   "hero": {
-    "eyebrow": "[PLACEHOLDER: town]",
-    "title": "Quality services, close to you",
-    "subtitle": "Friendly, professional service. Get in touch and book your visit today."
+    "eyebrow": "Charneca da Caparica · Dental clinic",
+    "title": "Your oral health",
+    "titleHighlight": "comes first.",
+    "subtitle": "Dentistry for the whole family, from the youngest to the oldest. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
   },
   "services": {
-    "title": "What we do",
-    "subtitle": "Discover our main services.",
+    "title": "Our services",
+    "subtitle": "From prevention to rehabilitation, in one place.",
     "seeAll": "See all services"
   },
-  "testimonials": {
-    "title": "What our clients say",
+  "trust": {
+    "label": "At a glance",
+    "services": "dental services",
+    "areas": "areas of care",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp"
+  },
+  "why": {
+    "title": "Why MDS Dentaclinic",
+    "subtitle": "Our way of caring, in three ideas.",
     "items": {
       "first": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
+        "title": "Everything in one place",
+        "text": "Prevention, treatment, rehabilitation and orthodontics in the same clinic."
       },
       "second": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
+        "title": "Attention to each person",
+        "text": "Each person’s oral health, wellbeing and quality of life come first."
       },
       "third": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email and speak directly with our team."
       }
     }
   },
-  "faq": {
-    "title": "Frequently asked questions",
-    "items": {
-      "booking": {
-        "question": "How can I book?",
-        "answer": "Call us or send a WhatsApp message. We reply on the same business day."
-      },
-      "payment": {
-        "question": "Which payment methods do you accept?",
-        "answer": "[PLACEHOLDER: accepted payment methods]"
-      },
-      "parking": {
-        "question": "Is there parking nearby?",
-        "answer": "[PLACEHOLDER: parking and public transport information]"
-      }
-    }
-  },
-  "finalCta": {
-    "title": "Ready to start?",
-    "subtitle": "Get in touch today. We reply quickly."
+  "intro": {
+    "title": "A young team, dedicated to your oral health.",
+    "text": "At MDS Dentaclinic we believe each person’s oral health, wellbeing and quality of life should always come first. Our young team is committed to providing attentive, rigorous oral care.",
+    "director": "Clinical director: Dr. Sandra Neves Coelho (OMD [PLACEHOLDER: licence number])",
+    "imageAlt": "MDS Dentaclinic symbol: a tooth with an implant",
+    "cta": "Discover our services"
   }
 }

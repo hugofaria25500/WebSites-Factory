@@ -2,8 +2,9 @@ import { useTranslation } from 'react-i18next';
 import { PageHeader } from '@/components/PageHeader';
 import { Section } from '@/components/Section';
 import { pathOf } from '@/config/pages';
+import { serviceCategories } from '@/config/services';
 import { usePageSeo } from '@/hooks/usePageSeo';
-import { CtaSection } from '@/sections/CtaSection';
+import { ContactSection } from '@/sections/ContactSection';
 import { ServicesGrid } from '@/sections/ServicesGrid';
 
 export function ServicesPage() {
@@ -17,10 +18,17 @@ export function ServicesPage() {
   return (
     <>
       <PageHeader title={t('title')} subtitle={t('subtitle')} />
-      <Section id="services-list">
-        <ServicesGrid />
-      </Section>
-      <CtaSection />
+      {serviceCategories.map((category, index) => (
+        <Section
+          key={category}
+          id={`services-${category}`}
+          title={t(`categories.${category}`)}
+          isTinted={index % 2 === 1}
+        >
+          <ServicesGrid category={category} />
+        </Section>
+      ))}
+      <ContactSection />
     </>
   );
 }

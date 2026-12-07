@@ -11,37 +11,31 @@ export const site: SiteConfig = {
   taxId: '[PLACEHOLDER: NIF]',
   url: 'https://www.example.pt' /* [PLACEHOLDER: domínio] */,
   description:
-    'MDS Dentaclinic, clínica dentária. Marque a sua consulta pelo telefone ou WhatsApp.',
+    'MDS Dentaclinic, clínica médica dentária na Charneca da Caparica. Marque por telefone ou WhatsApp.',
   businessType: 'Dentist',
-  ogImage: '',
-  // [PLACEHOLDER: telefone, WhatsApp e email reais]
+  ogImage: '/og-image.png',
   contact: {
-    phone: '+351 210 000 000',
-    whatsapp: '351910000000',
-    email: 'geral@example.pt',
+    phone: '+351 218 015 968',
+    mobile: '+351 937 328 205',
+    whatsapp: '351937328205',
+    email: 'mds.dentaclinic@gmail.com',
   },
-  // [PLACEHOLDER: morada e link do Google Maps]
   address: {
-    street: 'Rua Exemplo, 1',
-    postalCode: '1000-001',
-    city: '[PLACEHOLDER: localidade]',
-    region: '[PLACEHOLDER: distrito]',
+    street: 'Rua 25 de Abril, n.º 140, loja 7',
+    postalCode: '2820-492',
+    city: 'Charneca da Caparica',
+    region: 'Setúbal',
     country: 'PT',
-    mapsUrl: 'https://maps.google.com/?q=MDS+Dentaclinic',
+    // [PLACEHOLDER: link da ficha no Google Maps e coordenadas (latitude, longitude)]
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=MDS+Dentaclinic+Charneca+da+Caparica',
   },
-  // [PLACEHOLDER: horário real]
-  openingHours: [
-    {
-      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-      opens: '09:00',
-      closes: '19:00',
-    },
-    { days: ['Saturday'], opens: '09:00', closes: '13:00' },
-  ],
+  // [PLACEHOLDER: horário]
+  openingHours: [],
   health: {
     ersRegistration: '[PLACEHOLDER: registo ERS]',
     establishmentRegistry: '[PLACEHOLDER: registo do estabelecimento]',
     operatingLicence: '[PLACEHOLDER: licença de funcionamento]',
   },
+  // [PLACEHOLDER: link do Facebook e outras redes]
   social: {},
 };

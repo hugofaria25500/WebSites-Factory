@@ -30,6 +30,10 @@
       "title": "Os seus direitos",
       "body": "Pode pedir acesso, retificação, apagamento, limitação ou portabilidade dos seus dados, e opor-se ao seu tratamento, através de {{email}}. Tem ainda o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (www.cnpd.pt)."
     },
+    "map": {
+      "title": "Mapa",
+      "body": "O bloco de contactos mostra um mapa da Google. Quando a página o carrega, o seu navegador liga-se aos servidores da Google, que podem tratar o seu endereço IP e colocar cookies, nos termos da política de privacidade da Google."
+    },
     "cookies": {
       "title": "Cookies",
       "body": "Este site não usa cookies de publicidade nem de análise. Guarda apenas, no seu navegador, o idioma que escolher, para o manter nas próximas visitas."

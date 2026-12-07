@@ -1,53 +1,52 @@
 {
   "seo": {
-    "description": "MDS Dentaclinic: serviços de qualidade com atendimento próximo. Marque pelo telefone ou WhatsApp."
+    "title": "Clínica dentária na Charneca da Caparica",
+    "description": "MDS Dentaclinic, clínica médica dentária na Charneca da Caparica. Marque pelo telefone ou WhatsApp."
   },
   "hero": {
-    "eyebrow": "[PLACEHOLDER: localidade]",
-    "title": "Serviços de qualidade, perto de si",
-    "subtitle": "Atendimento próximo e profissional. Fale connosco e marque já a sua visita."
+    "eyebrow": "Charneca da Caparica · Clínica médica dentária",
+    "title": "A sua saúde oral",
+    "titleHighlight": "em primeiro lugar.",
+    "subtitle": "Medicina dentária para toda a família, dos mais novos aos mais velhos. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
   },
   "services": {
-    "title": "O que fazemos",
-    "subtitle": "Conheça os nossos principais serviços.",
+    "title": "Os nossos serviços",
+    "subtitle": "Da prevenção à reabilitação, num só lugar.",
     "seeAll": "Ver todos os serviços"
   },
-  "testimonials": {
-    "title": "O que dizem os nossos clientes",
+  "trust": {
+    "label": "Em resumo",
+    "services": "serviços de medicina dentária",
+    "areas": "áreas de cuidado",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp"
+  },
+  "why": {
+    "title": "Porquê a MDS Dentaclinic",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
     "items": {
       "first": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
+        "title": "Tudo num só lugar",
+        "text": "Prevenção, tratamentos, reabilitação e ortodontia na mesma clínica."
       },
       "second": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
+        "title": "Atenção a cada pessoa",
+        "text": "A saúde oral, o bem-estar e a qualidade de vida de cada pessoa vêm primeiro."
       },
       "third": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email e fale diretamente com a nossa equipa."
       }
     }
   },
-  "faq": {
-    "title": "Perguntas frequentes",
-    "items": {
-      "booking": {
-        "question": "Como posso marcar?",
-        "answer": "Ligue-nos ou envie mensagem por WhatsApp. Respondemos no próprio dia útil."
-      },
-      "payment": {
-        "question": "Que formas de pagamento aceitam?",
-        "answer": "[PLACEHOLDER: formas de pagamento aceites]"
-      },
-      "parking": {
-        "question": "Há estacionamento perto?",
-        "answer": "[PLACEHOLDER: informação sobre estacionamento e transportes]"
-      }
-    }
-  },
-  "finalCta": {
-    "title": "Pronto para começar?",
-    "subtitle": "Fale connosco hoje. Respondemos rapidamente."
+  "intro": {
+    "title": "Uma equipa jovem, dedicada à sua saúde oral.",
+    "text": "Na MDS Dentaclinic, acreditamos que a saúde oral, o bem-estar e a qualidade de vida de cada pessoa devem estar sempre em primeiro lugar. A nossa equipa jovem está empenhada em proporcionar cuidados de saúde oral com atenção e rigor.",
+    "director": "Direção clínica: Dra. Sandra Neves Coelho (OMD [PLACEHOLDER: n.º de cédula])",
+    "imageAlt": "Símbolo da MDS Dentaclinic: um dente com implante",
+    "cta": "Conhecer os serviços"
   }
 }

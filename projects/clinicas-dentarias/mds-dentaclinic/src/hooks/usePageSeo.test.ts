@@ -1,4 +1,5 @@
 import { renderHook } from '@testing-library/react';
+import { site } from '@/config/site';
 import { usePageSeo } from './usePageSeo';
 
 const head = (selector: string, attribute: string) =>
@@ -14,11 +15,11 @@ describe('usePageSeo', () => {
       usePageSeo({ title: 'Serviços', description: 'Os nossos serviços.', path: '/servicos' });
     });
 
-    expect(document.title).toBe('Serviços | MDS Dentaclinic');
+    expect(document.title).toBe(`Serviços | ${site.name}`);
     expect(head('meta[name="description"]', 'content')).toBe('Os nossos serviços.');
-    expect(head('link[rel="canonical"]', 'href')).toBe('https://www.example.pt/servicos');
-    expect(head('meta[property="og:title"]', 'content')).toBe('Serviços | MDS Dentaclinic');
-    expect(head('meta[property="og:url"]', 'content')).toBe('https://www.example.pt/servicos');
+    expect(head('link[rel="canonical"]', 'href')).toBe(`${site.url}/servicos`);
+    expect(head('meta[property="og:title"]', 'content')).toBe(`Serviços | ${site.name}`);
+    expect(head('meta[property="og:url"]', 'content')).toBe(`${site.url}/servicos`);
   });
 
   it('updates the existing tags instead of adding duplicates', () => {
@@ -27,7 +28,7 @@ describe('usePageSeo', () => {
     });
 
     expect(document.head.querySelectorAll('meta[name="description"]')).toHaveLength(1);
-    expect(document.title).toBe('MDS Dentaclinic');
+    expect(document.title).toBe(site.name);
   });
 
   it('adds noindex only to pages that ask for it, and removes it when leaving them', () => {
