@@ -16,7 +16,11 @@ import { WhyUsSection } from '@/sections/WhyUsSection';
 export function HomePage() {
   const { t } = useTranslation('home');
   const { t: tServices } = useTranslation('services');
-  usePageSeo({ description: t('seo.description'), path: pathOf('home') });
+  usePageSeo({
+    title: t('seo.title'),
+    description: t('seo.description'),
+    path: pathOf('home'),
+  });
 
   return (
     <>

@@ -8,3 +8,4 @@ Number them from `0001`, using the template in `/docs/adr/_template.md`. Use `/n
 | #   | Title | Status |
 | --- | ----- | ------ |
 | 0001 | [Google reviews through a local script](0001-google-reviews.md) | Accepted |
+| 0002 | [Route shells for SEO](0002-route-shells-for-seo.md) | Accepted |

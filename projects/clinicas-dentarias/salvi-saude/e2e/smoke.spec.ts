@@ -35,3 +35,37 @@ test('a deep link to an inner page works', async ({ page }) => {
 
   await expect(page.getByRole('heading', { level: 1, name: 'Contactos' })).toBeVisible();
 });
+
+test('every page has its own title, canonical, heading and structured data in the raw HTML', async ({
+  request,
+}) => {
+  const sitemap = await (await request.get('/sitemap.xml')).text();
+  const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1] ?? '');
+  const titles = new Set<string>();
+
+  for (const url of urls) {
+    const path = new URL(url).pathname;
+    const html = await (await request.get(path)).text();
+
+    expect(html, path).toContain(`<link rel="canonical" href="${url}" />`);
+    expect(html, path).toContain('<h1');
+    titles.add(/<title>([^<]*)<\/title>/.exec(html)?.[1] ?? '');
+  }
+  expect(titles.size).toBe(urls.length);
+});
+
+test('a service page describes the service for Google', async ({ request }) => {
+  const html = await (await request.get('/servicos/pediatria')).text();
+
+  expect(html).toContain('<title>Pediatria na Amora');
+  expect(html).toContain('"@type":"Service"');
+  expect(html).toContain('"@type":"BreadcrumbList"');
+});
+
+// The 404 status itself comes from Apache (ErrorDocument in .htaccess); vite preview can't show it.
+test('the 404 page stays out of search results', async ({ request }) => {
+  const html = await (await request.get('/404.html')).text();
+
+  expect(html).toContain('content="noindex"');
+  expect(html).toContain('<h1');
+});

@@ -14,8 +14,9 @@ type ServicePageProps = { id: ServiceId };
 export function ServicePage({ id }: ServicePageProps) {
   const { t } = useTranslation('services');
   usePageSeo({
-    title: t(`items.${id}.title`),
-    description: t(`items.${id}.description`),
+    // Same strings as lib/page-meta.ts (serviceSeo): a test keeps them equal.
+    title: `${t(`items.${id}.title`)} ${t('seoLocation')}`,
+    description: `${t(`items.${id}.description`)} ${t('seoSuffix')}`,
     path: servicePath(id),
   });
 
