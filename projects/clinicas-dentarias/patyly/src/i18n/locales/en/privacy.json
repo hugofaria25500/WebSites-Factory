@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Privacy policy",
+    "description": "How Patyly handles your personal data, in line with the GDPR."
+  },
+  "title": "Privacy policy",
+  "lastUpdated": "Last updated: December 2026",
+  "sections": {
+    "controller": {
+      "title": "Data controller",
+      "body": "{{legalName}}, VAT {{taxId}}, registered at {{address}}. For any question about your data, contact us at {{email}}."
+    },
+    "data": {
+      "title": "What data we process",
+      "body": "This site has no forms or user accounts. We only process the data you choose to send us when you contact us by phone, email or WhatsApp (for example your name, contact details and the content of your message)."
+    },
+    "purpose": {
+      "title": "Why we use it",
+      "body": "We use this data only to answer your request and, where applicable, to book and provide the service. The legal basis is taking steps at your request before a contract and our legitimate interest in answering the contacts we receive."
+    },
+    "retention": {
+      "title": "How long we keep it",
+      "body": "We keep the data only as long as needed to handle your request, or for the period required by law when there is a contract."
+    },
+    "sharing": {
+      "title": "Who we share it with",
+      "body": "We don't sell or hand over your data. The services you use to contact us (phone operator, email provider, WhatsApp) and this site's hosting provider process data on our behalf or under their own terms."
+    },
+    "rights": {
+      "title": "Your rights",
+      "body": "You can ask to access, correct, erase, restrict or port your data, and object to its processing, by writing to {{email}}. You also have the right to complain to the Portuguese data protection authority, CNPD (www.cnpd.pt)."
+    },
+    "map": {
+      "title": "Map",
+      "body": "The contact block shows a Google map. When the page loads it, your browser connects to Google servers, which may process your IP address and set cookies under Google's privacy policy."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "body": "This site uses no advertising or analytics cookies. It only stores, in your browser, the language you choose, to keep it on your next visits."
+    }
+  }
+}

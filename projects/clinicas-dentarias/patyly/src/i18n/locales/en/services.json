@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Dental services",
+    "description": "Implants, orthodontics, prostheses, children’s dentistry and more at Patyly, in Amora."
+  },
+  "title": "Services",
+  "subtitle": "Dentistry for children and adults.",
+  "items": {
+    "generalDentistry": {
+      "title": "General dentistry",
+      "description": "Assessment, prevention and follow-up of your oral health.",
+      "details": "A general dentistry appointment checks the health of your teeth, gums and mouth. It helps prevent problems, spot them early and agree the next steps, with each option clearly explained."
+    },
+    "operativeDentistry": {
+      "title": "Restorative dentistry",
+      "description": "Treatment of cavities and restoration of broken or worn teeth.",
+      "details": "Restorative dentistry treats cavities and repairs broken or worn teeth, with fillings that aim to give the tooth back its shape and function. The dentist first assesses the extent of the problem and explains the options."
+    },
+    "endodontics": {
+      "title": "Endodontics",
+      "description": "Treatment of the inside of the tooth, known as root canal treatment.",
+      "details": "Endodontics treats the inside of the tooth, the pulp, when it is inflamed or infected, in what is known as root canal treatment. The goal is to remove the infection and keep the tooth. It is indicated, for example, for persistent pain or lasting sensitivity."
+    },
+    "pediatricDentistry": {
+      "title": "Paediatric dentistry",
+      "description": "Oral health care for babies, children and teenagers.",
+      "details": "Paediatric dentistry looks after the oral health of the youngest. It follows the arrival of teeth, prevents and treats cavities and helps build good hygiene and eating habits. The appointment adapts to the age and pace of each child."
+    },
+    "implantology": {
+      "title": "Implantology",
+      "description": "Replacement of missing teeth with implants, after an individual assessment.",
+      "details": "Implantology replaces missing teeth with implants, small posts placed in the jawbone that support a crown, bridge or denture. Not everyone can have implants: the dentist first assesses oral health and the bone available and explains the alternatives."
+    },
+    "dentalProsthesis": {
+      "title": "Dentures and prostheses",
+      "description": "Replacing missing teeth with fixed or removable prostheses.",
+      "details": "Dental prostheses replace missing or badly damaged teeth, to help you chew, speak and smile. They can be fixed or removable. The choice depends on an individual assessment, where the alternatives are explained."
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Correcting tooth position and bite with braces and appliances.",
+      "details": "Orthodontics corrects the position of the teeth and the way the jaws fit together, using fixed or removable appliances. After an individual assessment, the dentist explains the options and the expected length, which varies from person to person."
+    }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "general": "Dentistry",
+    "rehabilitation": "Rehabilitation and orthodontics"
+  },
+  "seoLocation": "in Amora",
+  "seoSuffix": "Patyly, Amora."
+}

@@ -13,3 +13,4 @@ Status: `Draft` → `In preview` → `Live` (→ `Archived`).
 | clinicas-dentarias | [salvi-saude](clinicas-dentarias/salvi-saude/) | website | Draft | — | — |
 | clinicas-dentarias | [dentin-clinic](clinicas-dentarias/dentin-clinic/) | website | Draft | — | — |
 | clinicas-dentarias | [mds-dentaclinic](clinicas-dentarias/mds-dentaclinic/) | website | Draft | — | — |
+| clinicas-dentarias | [patyly](clinicas-dentarias/patyly/) | website | Draft | — | — |
