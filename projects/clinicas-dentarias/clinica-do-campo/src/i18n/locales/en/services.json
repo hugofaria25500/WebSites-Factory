@@ -1,0 +1,63 @@
+{
+  "seo": {
+    "title": "Dental services",
+    "description": "Implants, orthodontics, oral hygiene, children’s dentistry and more at Clínica do Campo, Santana."
+  },
+  "title": "Services",
+  "subtitle": "Dentistry for children and adults.",
+  "items": {
+    "hygiene": {
+      "title": "Oral hygiene",
+      "description": "Cleaning, tartar removal and advice for looking after your teeth at home.",
+      "details": "An oral hygiene appointment removes plaque and tartar and helps prevent cavities and gum disease. It includes brushing and interdental cleaning advice suited to each person."
+    },
+    "operativeDentistry": {
+      "title": "Restorative dentistry",
+      "description": "Treatment of cavities and restoration of broken or worn teeth.",
+      "details": "Restorative dentistry treats cavities and repairs broken or worn teeth, with fillings that aim to give the tooth back its shape and function. The dentist first assesses the extent of the problem and explains the options."
+    },
+    "endodontics": {
+      "title": "Endodontics",
+      "description": "Treatment of the inside of the tooth, known as root canal treatment.",
+      "details": "Endodontics treats the inside of the tooth, the pulp, when it is inflamed or infected, in what is known as root canal treatment. The goal is to remove the infection and keep the tooth. It is indicated, for example, for persistent pain or lasting sensitivity."
+    },
+    "pediatricDentistry": {
+      "title": "Paediatric dentistry",
+      "description": "Oral health care for babies, children and teenagers.",
+      "details": "Paediatric dentistry looks after the oral health of the youngest. It follows the arrival of teeth, prevents and treats cavities and helps build good hygiene and eating habits. The appointment adapts to the age and pace of each child."
+    },
+    "oralSurgery": {
+      "title": "Oral surgery",
+      "description": "Extractions and other minor mouth surgery, after an individual assessment.",
+      "details": "Oral surgery covers situations that need an intervention in the mouth, such as removing teeth, including wisdom teeth. Before any surgery the dentist assesses the case, explains the procedure and the care needed afterwards."
+    },
+    "implantology": {
+      "title": "Implantology",
+      "description": "Replacement of missing teeth with implants, after an individual assessment.",
+      "details": "Implantology replaces missing teeth with implants, small posts placed in the jawbone that support a crown, bridge or denture. Not everyone can have implants: the dentist first assesses oral health and the bone available and explains the alternatives."
+    },
+    "prosthodontics": {
+      "title": "Prosthodontics",
+      "description": "Replacing teeth with crowns, bridges and dentures.",
+      "details": "Prosthodontics replaces missing or badly damaged teeth with crowns, bridges or dentures, fixed or removable. The choice depends on an individual assessment, where the alternatives are explained."
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Correcting tooth position and bite with braces and appliances.",
+      "details": "Orthodontics corrects the position of the teeth and the way the jaws fit together, using fixed or removable appliances. After an individual assessment, the dentist explains the options and the expected length, which varies from person to person."
+    },
+    "occlusion": {
+      "title": "Occlusion",
+      "description": "Assessment of the bite, teeth grinding and jaw complaints.",
+      "details": "Occlusion looks at how the upper and lower teeth meet and how the jaws work. The appointment assesses complaints such as grinding or clenching, pain or clicking in the joint, and may include a splint."
+    }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "general": "Dentistry",
+    "rehabilitation": "Rehabilitation and orthodontics"
+  },
+  "seoLocation": "in Santana",
+  "seoSuffix": "Clínica do Campo, Santana."
+}
