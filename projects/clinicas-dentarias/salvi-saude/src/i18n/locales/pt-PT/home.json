@@ -57,5 +57,11 @@
         "text": "Marque por telefone, WhatsApp ou email e fale diretamente com a nossa equipa."
       }
     }
+  },
+  "intro": {
+    "title": "A Salvi-Saúde foi pensada para responder às necessidades de cada pessoa.",
+    "text": "Na Amora, no concelho do Seixal, reunimos num só espaço consultas médicas, medicina dentária, terapias e análises clínicas. O nosso objetivo é que cada pessoa se sinta ouvida, esclarecida e acompanhada.",
+    "imageAlt": "Entrada da clínica Salvi-Saúde, na Amora",
+    "cta": "Conhecer os serviços"
   }
 }

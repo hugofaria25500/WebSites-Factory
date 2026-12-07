@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { Outlet, ScrollRestoration } from 'react-router';
+import { HighlightTarget } from '@/components/HighlightTarget';
 import { WhatsAppButton } from '@/components/WhatsAppButton';
 import { SiteFooter } from './SiteFooter';
 import { SiteHeader } from './SiteHeader';
@@ -23,6 +24,7 @@ export function SiteLayout() {
       <WhatsAppButton />
       {/* Every navigation starts at the top of the new page; back/forward restore the position. */}
       <ScrollRestoration />
+      <HighlightTarget />
     </div>
   );
 }

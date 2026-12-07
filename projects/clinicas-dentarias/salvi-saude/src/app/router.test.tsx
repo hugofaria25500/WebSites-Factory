@@ -23,6 +23,16 @@ describe('site navigation', () => {
     expect(router.state.location.pathname).toBe(`/servicos/${serviceConfigs[0].slug}`);
   });
 
+  it('sends a service tile on the home page to its card on the services page', async () => {
+    const { user, router } = renderSite('/');
+
+    await user.click(screen.getAllByRole('link', { name: /dermatology/i })[0]!);
+
+    expect(router.state.location.pathname).toBe('/servicos');
+    expect(router.state.location.hash).toBe('#dermatologia');
+    expect(document.getElementById('dermatologia')).toBeInTheDocument();
+  });
+
   it('navigates between pages from the header', async () => {
     const { user, router } = renderSite('/');
 

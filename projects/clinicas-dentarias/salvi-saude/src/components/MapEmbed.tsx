@@ -15,7 +15,7 @@ export function MapEmbed() {
     `${site.address.street}, ${site.address.postalCode} ${site.address.city}`,
   );
   return (
-    <div className="relative aspect-video overflow-hidden rounded-xl bg-card text-foreground">
+    <div className="relative size-full min-h-96 overflow-hidden bg-accent text-foreground">
       {isLoaded ? (
         <iframe
           title={t('contactSection.mapTitle')}

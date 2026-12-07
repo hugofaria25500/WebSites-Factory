@@ -1,6 +1,7 @@
 import { ArrowRightIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
+import { pathOf } from '@/config/pages';
 import {
   type ServiceCategory,
   type ServiceId,
@@ -13,7 +14,10 @@ import { cn } from '@/lib/utils';
 type ServicesGridProps = {
   /** Only the services of one category. Default: all. */
   category?: ServiceCategory;
-  /** Short tiles (icon + name) for overviews; full cards also show the description. */
+  /**
+   * Short tiles (icon + name) for overviews: they link to the matching card on the services
+   * page. Full cards also show the description and link to the service's own page.
+   */
   isCompact?: boolean;
   /** Heading level of each card title, to keep the page outline in order. */
   headingAs?: 'h3' | 'h4';
@@ -32,12 +36,20 @@ export function ServicesGrid({ category, isCompact = false, headingAs = 'h3' }: 
       )}
     >
       {ids.map((id) => (
-        <li key={id}>
+        <li
+          key={id}
+          id={slugOf(id)}
+          className="scroll-mt-28 rounded-xl transition-shadow duration-500 data-highlight:ring-4 data-highlight:ring-primary/40"
+        >
           <ServiceCard id={id} isCompact={isCompact} headingAs={headingAs} />
         </li>
       ))}
     </ul>
   );
+}
+
+function slugOf(id: ServiceId): string {
+  return serviceConfigs.find((service) => service.id === id)?.slug ?? id;
 }
 
 function ServiceCard({
@@ -53,7 +65,7 @@ function ServiceCard({
   const Icon = serviceIcons[id];
   return (
     <Link
-      to={servicePath(id)}
+      to={isCompact ? `${pathOf('services')}#${slugOf(id)}` : servicePath(id)}
       className={cn(
         'group relative flex h-full flex-col overflow-hidden rounded-xl border bg-card',
         'transition-all duration-300 hover:border-primary hover:bg-primary hover:text-primary-foreground',

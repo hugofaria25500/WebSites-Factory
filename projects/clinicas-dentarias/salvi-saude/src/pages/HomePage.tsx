@@ -7,6 +7,7 @@ import { serviceCategories } from '@/config/services';
 import { usePageSeo } from '@/hooks/usePageSeo';
 import { ContactSection } from '@/sections/ContactSection';
 import { HeroSection } from '@/sections/HeroSection';
+import { IntroSection } from '@/sections/IntroSection';
 import { ServicesGrid } from '@/sections/ServicesGrid';
 import { TestimonialsSection } from '@/sections/TestimonialsSection';
 import { TrustBand } from '@/sections/TrustBand';
@@ -21,6 +22,7 @@ export function HomePage() {
     <>
       <HeroSection />
       <TrustBand />
+      <IntroSection />
       <Section id="services" title={t('services.title')} subtitle={t('services.subtitle')}>
         <div className="space-y-12">
           {serviceCategories.map((category) => (

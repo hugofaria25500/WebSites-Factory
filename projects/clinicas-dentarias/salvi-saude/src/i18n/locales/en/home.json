@@ -57,5 +57,11 @@
         "text": "Book by phone, WhatsApp or email and speak directly with our team."
       }
     }
+  },
+  "intro": {
+    "title": "Salvi-Saúde was designed to meet the needs of each person.",
+    "text": "In Amora, in the municipality of Seixal, we bring medical appointments, dental medicine, therapies and clinical analyses together in one place. Our aim is for every person to feel heard, informed and looked after.",
+    "imageAlt": "Entrance of the Salvi-Saúde clinic, in Amora",
+    "cta": "Discover our services"
   }
 }

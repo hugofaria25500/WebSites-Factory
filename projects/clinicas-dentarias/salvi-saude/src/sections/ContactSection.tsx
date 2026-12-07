@@ -87,20 +87,14 @@ export function ContactSection() {
         </div>
 
         <div className="flex flex-col gap-6">
-          <div className="relative flex flex-1 flex-col gap-6 overflow-hidden rounded-2xl bg-primary p-4 text-primary-foreground md:p-6">
-            <span
-              aria-hidden
-              className="absolute -top-16 -right-16 size-64 rounded-full bg-primary-foreground/10"
-            />
-            <div className="relative">
-              <MapEmbed />
-            </div>
-            <div className="relative space-y-3 px-2 pb-2">
-              <p className="text-2xl font-semibold">{t('contactSection.mapTitle')}</p>
-              <p className="text-lg opacity-90">
+          <div className="relative flex-1 overflow-hidden rounded-2xl border shadow-sm">
+            <MapEmbed />
+            <div className="absolute top-4 right-4 left-4 max-w-xs space-y-3 rounded-xl bg-card/95 p-5 shadow-lg ring-1 ring-border backdrop-blur sm:left-auto">
+              <p className="text-lg font-semibold">{t('contactSection.mapTitle')}</p>
+              <p className="text-sm text-muted-foreground">
                 {site.address.street}, {site.address.postalCode} {site.address.city}
               </p>
-              <Button asChild variant="secondary" size="lg">
+              <Button asChild size="sm">
                 <a href={site.address.mapsUrl} target="_blank" rel="noopener noreferrer">
                   {t('contact.directions')}
                   <ExternalLinkIcon aria-hidden />
