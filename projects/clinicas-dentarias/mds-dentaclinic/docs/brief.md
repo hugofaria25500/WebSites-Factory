@@ -67,7 +67,29 @@ Unknown answers stay as `[PLACEHOLDER: ...]` and go to "Open questions".
 
 ## Open questions
 
-- [PLACEHOLDER]
+Needed before going live:
+
+- ERS entity registration, establishment registry and operating licence numbers
+- Legal name and real NIF (the site shows MDS Dentaclinic and the stand-in 210 000 000)
+- OMD licence number of the clinical director, Dra. Sandra Neves Coelho
+- Domain (and who owns it)
+- Date of the privacy policy and who handles data requests
+- The clinical director's review of the service texts
+
+To improve the site:
+
+- Original logo file (SVG, PDF or large PNG); the current one is cut from the flyer
+- Photos taken or owned by the clinic: front, reception, consulting rooms, equipment (no identifiable patients without written consent)
+- Team to show, with name, role, professional body and licence number, plus consented photos
+- Google Maps listing link (gives the exact pin and the reviews button)
+- Facebook and Instagram profile links
+- Agreements and insurers, with their real conditions
+- Whether the English version is wanted
+
+Found online (unverified, 2026-12-07):
+
+- A Saúde Global directory lists the postal code as 2820-001; the flyer says 2820-492 (used on the site): confirm
+- DocDental has a listing for the clinic: check its data matches
 
 ## Log
 
