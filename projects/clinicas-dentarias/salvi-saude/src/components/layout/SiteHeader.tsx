@@ -69,7 +69,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <LanguageSwitcher />
           <PhoneLinks
-            hasIcons
+            hasIcon
             className="hidden px-2 text-sm leading-tight font-medium lg:flex"
             linkClassName="py-0.5 transition-colors hover:text-primary"
           />
