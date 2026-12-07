@@ -9,87 +9,87 @@
     "generalPractice": {
       "title": "Clínica geral",
       "description": "Consultas de clínica geral: avaliação, acompanhamento e encaminhamento para outras especialidades.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A clínica geral é a porta de entrada nos cuidados de saúde. O médico de clínica geral avalia sintomas, acompanha doenças crónicas como a hipertensão ou a diabetes, faz o seguimento de rotina e pede exames quando necessário. Se o seu caso exigir um especialista, encaminha-o para a especialidade adequada. É indicada para adultos e para quem procura um primeiro contacto com a clínica."
     },
     "internalMedicine": {
       "title": "Medicina interna",
       "description": "Consultas de medicina interna para a avaliação e o acompanhamento de doenças do adulto.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A medicina interna acompanha o adulto de forma global, sobretudo quando existem várias doenças ao mesmo tempo ou quando os sintomas são difíceis de explicar. O médico faz uma avaliação completa, interpreta análises e outros exames e define um plano de acompanhamento. É indicada para adultos com doenças crónicas, sintomas persistentes ou necessidade de uma visão de conjunto."
     },
     "geriatrics": {
       "title": "Geriatria",
       "description": "Acompanhamento da saúde da pessoa idosa, com atenção ao bem-estar e à autonomia.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A geriatria é a área da medicina dedicada à saúde das pessoas idosas. A consulta tem em conta as doenças, a medicação, a autonomia no dia a dia, a memória e o risco de quedas, com o objetivo de manter a qualidade de vida. É indicada para pessoas idosas e para familiares que procuram orientação sobre o seu acompanhamento."
     },
     "pediatrics": {
       "title": "Pediatria",
       "description": "Consultas de pediatria para acompanhar a saúde de bebés, crianças e adolescentes.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A pediatria cuida da saúde de bebés, crianças e adolescentes. A consulta inclui a vigilância do crescimento e do desenvolvimento, a avaliação de doenças comuns da infância e o esclarecimento de dúvidas dos pais sobre alimentação, sono e vacinação. É indicada desde o nascimento até à adolescência."
     },
     "gynecology": {
       "title": "Ginecologia e obstetrícia",
       "description": "Consultas de ginecologia e obstetrícia: saúde da mulher e acompanhamento da gravidez.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A ginecologia e obstetrícia acompanha a saúde da mulher ao longo da vida: consultas de rotina, contraceção, menopausa e avaliação de queixas ginecológicas, bem como o acompanhamento da gravidez. A consulta decorre num ambiente reservado e o médico explica cada passo. É indicada para mulheres de qualquer idade e para quem planeia ou vive uma gravidez."
     },
     "dermatology": {
       "title": "Dermatologia",
       "description": "Consultas de dermatologia para a saúde da pele, do cabelo e das unhas.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A dermatologia trata doenças da pele, do cabelo e das unhas, como acne, eczema, psoríase, verrugas ou queda de cabelo, e avalia pintas e outras lesões da pele. O médico observa a zona afetada e, se necessário, propõe exames ou tratamento. É indicada para quem tem uma alteração na pele que persiste, incomoda ou levanta dúvidas."
     },
     "psychiatry": {
       "title": "Psiquiatria",
       "description": "Consultas de psiquiatria para a avaliação e o acompanhamento da saúde mental.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A psiquiatria é a especialidade médica que avalia e trata problemas de saúde mental, como ansiedade, depressão, perturbações do sono ou alterações de humor. A consulta começa por uma conversa sobre o que sente e o seu historial, e o médico propõe um plano que pode incluir medicação e acompanhamento. É indicada para adultos que sentem sofrimento emocional que afeta o dia a dia."
     },
     "dentalMedicine": {
       "title": "Medicina dentária",
       "description": "Consultas de medicina dentária: avaliação, prevenção e tratamento da saúde oral.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A medicina dentária cuida da saúde da boca, dos dentes e das gengivas. Inclui consultas de avaliação, limpezas, tratamento de cáries, desvitalizações, extrações e reabilitação de dentes danificados. A primeira consulta serve para avaliar o estado da boca e definir, com o paciente, o que é necessário fazer. É indicada para crianças, adultos e idosos."
     },
     "orthodontics": {
       "title": "Ortodontia",
       "description": "Ortodontia: avaliação e tratamento do alinhamento dos dentes e da mordida.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A ortodontia corrige a posição dos dentes e a forma como os maxilares encaixam, com aparelhos fixos ou removíveis. Depois de uma avaliação individual, o médico dentista explica as opções possíveis e a duração prevista do tratamento, que varia de pessoa para pessoa. É indicada para crianças, adolescentes e adultos com dentes desalinhados ou problemas de mordida."
     },
     "implantology": {
       "title": "Implantologia",
       "description": "Implantologia: reabilitação oral com implantes dentários, após avaliação individual.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A implantologia repõe dentes em falta com implantes, que são pequenas peças colocadas no osso do maxilar e que servem de base a uma coroa, ponte ou prótese. Nem todas as pessoas podem fazer implantes: o médico dentista avalia primeiro a saúde da boca e a quantidade de osso disponível e explica as alternativas. É indicada para adultos com um ou mais dentes em falta."
     },
     "psychology": {
       "title": "Psicologia",
       "description": "Consultas de psicologia para apoio emocional e bem-estar psicológico.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A psicologia ajuda a compreender e a lidar com dificuldades emocionais, comportamentais e relacionais, como stress, ansiedade, luto ou problemas na escola e no trabalho. As sessões são conversas confidenciais, em que o psicólogo e a pessoa definem em conjunto os objetivos do acompanhamento. É indicada para crianças, adolescentes e adultos."
     },
     "childbirthPrep": {
       "title": "Preparação para o parto",
       "description": "Preparação para o parto: informação e apoio para viver a gravidez e o nascimento.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A preparação para o parto ajuda a grávida, e o acompanhante, a chegarem ao parto mais informados e tranquilos. Costuma abordar as fases do trabalho de parto, técnicas de respiração e relaxamento, os cuidados com o bebé e a amamentação. É indicada para grávidas, normalmente a partir do segundo ou terceiro trimestre, e para quem as acompanha."
     },
     "speechTherapy": {
       "title": "Terapia da fala",
       "description": "Terapia da fala: avaliação e intervenção em dificuldades de comunicação e linguagem.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A terapia da fala avalia e trata dificuldades de comunicação, linguagem, fala, voz e deglutição. Trabalha, por exemplo, atrasos na fala em crianças, trocas de sons, gaguez ou alterações da voz em adultos. A sessão começa por uma avaliação e o terapeuta define depois os exercícios adequados. É indicada para crianças e adultos."
     },
     "podiatry": {
       "title": "Podologia",
       "description": "Podologia: cuidados de saúde do pé, com avaliação e tratamento.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A podologia cuida da saúde dos pés: unhas encravadas, calos, calosidades, verrugas plantares e alterações na forma de pisar. O podologista avalia o pé e trata o problema, e dá conselhos sobre calçado e cuidados diários. É especialmente importante para quem tem diabetes ou má circulação. É indicada para adultos, crianças e idosos."
     },
     "dietetics": {
       "title": "Dietética",
       "description": "Consultas de dietética para uma alimentação equilibrada e adaptada a cada pessoa.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A dietética e nutrição ajuda a melhorar a alimentação de acordo com as necessidades de cada pessoa, seja para perder ou ganhar peso, controlar doenças como a diabetes ou o colesterol alto, ou simplesmente comer melhor. A consulta avalia os hábitos e o historial e propõe um plano alimentar adequado. É indicada para adultos, crianças e grávidas."
     },
     "massage": {
       "title": "Massagem",
       "description": "Massagem terapêutica e de relaxamento para o bem-estar do corpo.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "A massagem terapêutica atua nos músculos e articulações para aliviar tensão, dores e rigidez e promover o relaxamento. A técnica e a duração adaptam-se às queixas e às necessidades de cada pessoa, e deve ser evitada em algumas situações de saúde, que convém referir antes da sessão. É indicada para adultos com tensão muscular, stress ou desconforto no dia a dia."
     },
     "clinicalAnalyses": {
       "title": "Análises clínicas",
       "description": "Análises clínicas: colheita de amostras e exames laboratoriais.",
-      "details": "[PLACEHOLDER: explicação do serviço: o que é, para quem, como decorre a consulta]"
+      "details": "As análises clínicas são exames feitos a amostras, como sangue ou urina, que ajudam o médico a perceber o estado de saúde, a diagnosticar doenças e a acompanhar tratamentos. Para alguns exames é preciso estar em jejum ou cumprir outras indicações, que lhe são explicadas na marcação. É indicada para qualquer pessoa a quem o médico peça análises ou que queira fazer um controlo de rotina."
     }
   },
   "backToServices": "Ver todos os serviços",

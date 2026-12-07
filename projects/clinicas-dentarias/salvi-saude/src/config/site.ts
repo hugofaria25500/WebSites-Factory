@@ -15,13 +15,13 @@ export const site: SiteConfig = {
   businessType: 'MedicalClinic',
   ogImage: '/og-image.png',
   contact: {
-    phone: '+351 210 000 000',
-    whatsapp: '351910000000',
+    phone: '+351 212 255 231',
+    whatsapp: '351933796989',
     email: 'geral@example.pt',
   },
   address: {
-    street: 'Rua Exemplo, 1',
-    postalCode: '1000-001',
+    street: 'R. Joaquim Garcia Belo 1',
+    postalCode: '2845-567',
     city: 'Amora',
     region: 'Setúbal',
     country: 'PT',

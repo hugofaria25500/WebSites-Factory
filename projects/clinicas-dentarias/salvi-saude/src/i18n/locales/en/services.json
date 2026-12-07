@@ -9,87 +9,87 @@
     "generalPractice": {
       "title": "General practice",
       "description": "General practice appointments: assessment, follow-up and referral to other specialties.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "General practice is the first step in healthcare. The family doctor assesses symptoms, follows long-term conditions such as high blood pressure or diabetes, carries out routine check-ups and requests tests when needed. If your case needs a specialist, the doctor refers you to the right specialty. It suits adults and anyone looking for a first contact with the clinic."
     },
     "internalMedicine": {
       "title": "Internal medicine",
       "description": "Internal medicine appointments for the assessment and follow-up of adult conditions.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Internal medicine looks after the adult as a whole, especially when several conditions exist at once or when symptoms are hard to explain. The doctor carries out a full assessment, interprets blood tests and other exams and sets up a follow-up plan. It suits adults with long-term conditions, persistent symptoms or who need an overall view."
     },
     "geriatrics": {
       "title": "Geriatrics",
       "description": "Health follow-up for older adults, with attention to well-being and independence.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Geriatrics is the area of medicine dedicated to the health of older people. The appointment takes into account conditions, medication, independence in daily life, memory and the risk of falls, with the aim of keeping quality of life. It suits older people and relatives looking for guidance on their care."
     },
     "pediatrics": {
       "title": "Paediatrics",
       "description": "Paediatric appointments to follow the health of babies, children and teenagers.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Paediatrics looks after the health of babies, children and teenagers. The appointment includes monitoring growth and development, assessing common childhood illnesses and answering parents' questions about feeding, sleep and vaccination. It is suitable from birth to adolescence."
     },
     "gynecology": {
       "title": "Gynaecology and obstetrics",
       "description": "Gynaecology and obstetrics appointments: women’s health and pregnancy follow-up.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Gynaecology and obstetrics follows women's health throughout life: routine check-ups, contraception, menopause and assessment of gynaecological complaints, as well as pregnancy care. The appointment takes place in a private setting and the doctor explains each step. It suits women of any age and those planning or going through a pregnancy."
     },
     "dermatology": {
       "title": "Dermatology",
       "description": "Dermatology appointments for the health of skin, hair and nails.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Dermatology treats conditions of the skin, hair and nails, such as acne, eczema, psoriasis, warts or hair loss, and checks moles and other skin lesions. The doctor examines the affected area and, if needed, suggests tests or treatment. It suits anyone with a skin change that persists, bothers them or raises questions."
     },
     "psychiatry": {
       "title": "Psychiatry",
       "description": "Psychiatry appointments for the assessment and follow-up of mental health.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Psychiatry is the medical specialty that assesses and treats mental health problems, such as anxiety, depression, sleep disorders or mood changes. The appointment starts with a conversation about how you feel and your history, and the doctor proposes a plan that may include medication and follow-up. It suits adults whose emotional distress affects daily life."
     },
     "dentalMedicine": {
       "title": "Dental medicine",
       "description": "Dental appointments: assessment, prevention and treatment of oral health.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Dental medicine looks after the health of the mouth, teeth and gums. It includes check-ups, cleanings, treatment of cavities, root canals, extractions and restoration of damaged teeth. The first appointment assesses the state of the mouth and agrees with the patient what needs to be done. It suits children, adults and older people."
     },
     "orthodontics": {
       "title": "Orthodontics",
       "description": "Orthodontics: assessment and treatment of tooth alignment and bite.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Orthodontics corrects the position of the teeth and the way the jaws fit together, using fixed or removable appliances. After an individual assessment, the dentist explains the available options and the expected length of treatment, which varies from person to person. It suits children, teenagers and adults with crooked teeth or bite problems."
     },
     "implantology": {
       "title": "Implantology",
       "description": "Implantology: oral rehabilitation with dental implants, after an individual assessment.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Implantology replaces missing teeth with implants, small posts placed in the jawbone that support a crown, bridge or denture. Not everyone can have implants: the dentist first assesses oral health and the amount of bone available and explains the alternatives. It suits adults with one or more missing teeth."
     },
     "psychology": {
       "title": "Psychology",
       "description": "Psychology appointments for emotional support and psychological well-being.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Psychology helps people understand and deal with emotional, behavioural and relationship difficulties, such as stress, anxiety, grief or problems at school and at work. Sessions are confidential conversations in which the psychologist and the person set the goals of the support together. It suits children, teenagers and adults."
     },
     "childbirthPrep": {
       "title": "Childbirth preparation",
       "description": "Childbirth preparation: information and support for pregnancy and birth.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Childbirth preparation helps expectant mothers, and their companions, reach the birth better informed and calmer. It usually covers the stages of labour, breathing and relaxation techniques, newborn care and breastfeeding. It suits pregnant women, usually from the second or third trimester, and the people who support them."
     },
     "speechTherapy": {
       "title": "Speech therapy",
       "description": "Speech therapy: assessment and intervention for communication and language difficulties.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Speech therapy assesses and treats difficulties with communication, language, speech, voice and swallowing. It deals, for example, with speech delay in children, sound errors, stuttering or voice changes in adults. The session starts with an assessment and the therapist then sets suitable exercises. It suits children and adults."
     },
     "podiatry": {
       "title": "Podiatry",
       "description": "Podiatry: foot health care, with assessment and treatment.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Podiatry looks after the health of the feet: ingrown toenails, corns, calluses, plantar warts and changes in the way you walk. The podiatrist examines the foot, treats the problem and gives advice on footwear and daily care. It is especially important for people with diabetes or poor circulation. It suits adults, children and older people."
     },
     "dietetics": {
       "title": "Dietetics",
       "description": "Dietetics appointments for a balanced diet adapted to each person.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Dietetics and nutrition helps improve eating according to each person's needs, whether to lose or gain weight, manage conditions such as diabetes or high cholesterol, or simply to eat better. The appointment reviews habits and history and proposes a suitable meal plan. It suits adults, children and pregnant women."
     },
     "massage": {
       "title": "Massage",
       "description": "Therapeutic and relaxation massage for the well-being of the body.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Therapeutic massage works on muscles and joints to ease tension, pain and stiffness and to promote relaxation. The technique and length are adapted to each person's complaints and needs, and it should be avoided in some health situations, which are worth mentioning before the session. It suits adults with muscle tension, stress or everyday discomfort."
     },
     "clinicalAnalyses": {
       "title": "Clinical analyses",
       "description": "Clinical analyses: sample collection and laboratory tests.",
-      "details": "[PLACEHOLDER: explain the service: what it is, who it is for, how the appointment goes]"
+      "details": "Clinical analyses are tests on samples, such as blood or urine, that help the doctor understand your state of health, diagnose conditions and monitor treatment. Some tests require fasting or other instructions, which are explained when you book. It suits anyone whose doctor requests tests or who wants a routine check."
     }
   },
   "backToServices": "See all services",

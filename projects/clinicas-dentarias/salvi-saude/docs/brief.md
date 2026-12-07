@@ -50,10 +50,10 @@ From the sign "Acordos da clínica": Médis, Advance Care, Allianz, Saúde Prime
 
 |               |               |
 | ------------- | ------------- |
-| Phone         | [PLACEHOLDER] |
-| WhatsApp      | [PLACEHOLDER] |
+| Phone         | 21 225 5231 (given by the owner) |
+| WhatsApp      | 933 796 989 (given by the owner) |
 | Email         | [PLACEHOLDER] |
-| Address       | [PLACEHOLDER] |
+| Address       | R. Joaquim Garcia Belo 1, 2845-567 Amora (given by the owner) |
 | Opening hours | [PLACEHOLDER] |
 | Social media  | https://www.facebook.com/salvisaudecmd/ |
 | Domain        | [PLACEHOLDER] |
@@ -82,7 +82,7 @@ From the sign "Acordos da clínica": Médis, Advance Care, Allianz, Saúde Prime
 - Team, agreements, FAQ: removed from the site by decision of the owner (2026-12-06); the template still has them
 - Does the clinic still have a website or domain? (the owner thinks the old site is down)
 - Legal name, NIF, ERS registration, establishment registry and operating licence numbers
-- Address, phone, WhatsApp, email, opening hours (Google Maps / Google Business Profile)
+- Email, opening hours (Google Maps / Google Business Profile)
 - Services offered, medical and dental; which need a first assessment
 - Team: name, role, professional body and licence number of everyone shown
 - Agreements (convénios, insurers) and their real conditions
