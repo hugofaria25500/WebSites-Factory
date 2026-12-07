@@ -46,6 +46,7 @@ lib/         pure functions: seo.ts (also used at build time), contact-links.ts,
 
 ## SEO
 - Every page calls `usePageSeo({ title, description, path })` with text from its i18n `seo` keys. Title ≤ 60 chars, description 50–160.
+- **Title order: business name first**, then the page: `D & L Clínica Dentária | Dentista em Brejos de Azeitão`, never the other way round (owner's rule). Composed by `pageTitle` in `lib/seo.ts`. `templates/website` and the other clinic sites still use the old order (as of 2026-12-07): change it when copying from them.
 - Exactly one `<h1>` per page (tested); headings never skip levels.
 - URL slugs in Portuguese, lowercase, with dashes: `/servicos/implantes-dentarios`.
 - Images: modern format (`.webp`/`.avif`), explicit `width`/`height`, meaningful `alt`, `loading="lazy"` below the fold. Imported from `src/assets/` (hashed) unless they must keep a fixed URL (`public/`).

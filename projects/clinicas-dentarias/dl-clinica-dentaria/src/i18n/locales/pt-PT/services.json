@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Serviços de medicina dentária",
+    "description": "Implantes, ortodontia, cirurgia oral e próteses dentárias na D & L, em Brejos de Azeitão."
+  },
+  "title": "Serviços",
+  "subtitle": "Implantes, ortodontia, cirurgia e próteses.",
+  "items": {
+    "implantology": {
+      "title": "Implantes dentários",
+      "description": "Substituição de dentes em falta com implantes, após avaliação individual.",
+      "details": "A implantologia repõe dentes em falta com implantes, pequenas peças colocadas no osso do maxilar que servem de base a uma coroa, ponte ou prótese. Nem todas as pessoas podem fazer implantes: o médico dentista avalia primeiro a saúde da boca e o osso disponível e explica as alternativas."
+    },
+    "oralSurgery": {
+      "title": "Cirurgia oral",
+      "description": "Extrações e outras pequenas cirurgias na boca, após avaliação individual.",
+      "details": "A cirurgia oral trata situações que exigem uma intervenção na boca, como a extração de dentes, incluindo os do siso. Antes de qualquer cirurgia, o médico dentista avalia o caso, explica o procedimento e indica os cuidados a ter depois."
+    },
+    "orthodontics": {
+      "title": "Ortodontia",
+      "description": "Correção da posição dos dentes e da mordida com aparelhos.",
+      "details": "A ortodontia corrige a posição dos dentes e a forma como os maxilares encaixam, com aparelhos fixos ou removíveis. Depois de uma avaliação individual, o médico dentista explica as opções e a duração prevista, que varia de pessoa para pessoa."
+    },
+    "dentalProsthesis": {
+      "title": "Próteses dentárias",
+      "description": "Substituição de dentes em falta com próteses fixas ou removíveis.",
+      "details": "A prótese dentária repõe dentes em falta ou muito danificados, para ajudar a mastigar, falar e sorrir. Pode ser fixa ou removível. A escolha depende de uma avaliação individual, em que são explicadas as alternativas."
+    }
+  },
+  "backToServices": "Ver todos os serviços",
+  "learnMore": "Saber mais",
+  "categories": {
+    "surgery": "Implantes e cirurgia",
+    "rehabilitation": "Ortodontia e próteses"
+  },
+  "seoLocation": "em Azeitão",
+  "seoSuffix": "D & L, Brejos de Azeitão."
+}
