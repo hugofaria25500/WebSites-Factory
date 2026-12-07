@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Dentist in Azeitão",
+    "description": "Dentin Clinic, dental clinic in Azeitão. Book your appointment by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Azeitão · Dental clinic",
+    "title": "We transform smiles,",
+    "titleHighlight": "we create memories.",
+    "subtitle": "Dentistry in Azeitão. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "Dentistry, exams and facial aesthetics in one place.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "services available",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp"
+  },
+  "why": {
+    "title": "Why Dentin Clinic",
+    "subtitle": "Our way of caring, in three ideas.",
+    "items": {
+      "first": {
+        "title": "Several services",
+        "text": "Dentistry, exams and facial aesthetics at the same clinic."
+      },
+      "second": {
+        "title": "Every step explained",
+        "text": "You know your options before deciding."
+      },
+      "third": {
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email."
+      }
+    }
+  },
+  "intro": {
+    "title": "We transform smiles, change lives and create memories.",
+    "text": "At Dentin Clinic every appointment starts with listening. We assess your oral health, explain what we found and agree the next steps with you.",
+    "imageAlt": "A Dentin Clinic professional during an appointment",
+    "cta": "Discover our services"
+  }
+}

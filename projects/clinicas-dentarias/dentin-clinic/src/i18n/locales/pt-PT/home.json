@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Clínica dentária em Azeitão",
+    "description": "Dentin Clinic, clínica dentária em Azeitão. Marque a sua consulta por telefone ou WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Azeitão · Clínica dentária",
+    "title": "Transformamos sorrisos,",
+    "titleHighlight": "criamos memórias.",
+    "subtitle": "Medicina dentária em Azeitão. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
+  },
+  "services": {
+    "title": "Os nossos serviços",
+    "subtitle": "Medicina dentária, exames e estética facial num só espaço.",
+    "seeAll": "Ver todos os serviços"
+  },
+  "trust": {
+    "label": "Em resumo",
+    "services": "serviços disponíveis",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp"
+  },
+  "why": {
+    "title": "Porquê a Dentin Clinic",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
+    "items": {
+      "first": {
+        "title": "Vários serviços",
+        "text": "Medicina dentária, exames e estética facial na mesma clínica."
+      },
+      "second": {
+        "title": "Explicamos cada passo",
+        "text": "Fica a conhecer as opções antes de decidir."
+      },
+      "third": {
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email."
+      }
+    }
+  },
+  "intro": {
+    "title": "Transformamos sorrisos, mudamos vidas e criamos memórias.",
+    "text": "Na Dentin Clinic, cada consulta começa por ouvir. Avaliamos a sua saúde oral, explicamos o que encontrámos e combinamos consigo os próximos passos.",
+    "imageAlt": "Profissional da Dentin Clinic durante uma consulta",
+    "cta": "Conhecer os serviços"
+  }
+}
