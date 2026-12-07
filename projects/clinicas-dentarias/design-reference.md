@@ -171,3 +171,27 @@ treats as risky. Check the playbook's Legal section before adding any of these.
    font dependency (`@fontsource-variable/jost`): say why in the PR.
 4. **Corners:** B's 4 px is distinctive; our current 20 px is friendlier. Pick one for the whole site.
 5. **Photos:** the clinic must supply real photos; without them we use clean illustrations or none.
+
+## 8. Animation when a clinic has no photos
+
+The owner liked this one (Patyly, 2026-12-07). Use it where a photo would go, in the intro section.
+
+**What it looks like:** the clinic's symbol beats gently in a white circle; four service icons
+orbit it on a dashed ring, always upright; a faint ring pulses outwards. In the hero, small copies
+of the symbol rise slowly.
+
+| Piece | Where (in [patyly](patyly/)) |
+|---|---|
+| Orbit illustration | `src/components/SmileOrbit.tsx`, used by `src/sections/IntroSection.tsx` |
+| Rising symbols in the hero | `src/components/HeroBackground.tsx` |
+| Animations (`beat`, `orbit`, `ring`, `rise`) | `src/styles/globals.css` |
+| Symbol | `src/assets/mark.svg` |
+
+To reuse it, copy those pieces into the new project (projects never import from each other), then:
+
+- Swap `mark.svg` for the new clinic's symbol and keep its `width`/`height` in step.
+- Pick four icons that match services the clinic really offers.
+- Write the illustration's description in `intro.imageAlt` (both languages).
+- Keep every animation behind `motion-safe:`, so it stops for visitors who ask for less motion.
+
+Replace it with real photos when the clinic sends them.
