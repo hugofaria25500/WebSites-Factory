@@ -34,6 +34,7 @@ Why it is organized this way: [ADR 0006](docs/adr/0006-website-factory-monorepo.
 | Show the client | `/preview <company>` (Cloudflare Pages, noindex) |
 | Go live | `/launch <company>` (audit → Hostinger) |
 | Webapp feature | `/new-feature` (spec → plan → **wait for human approval** → code → review) |
+| Work on a branch is done | `/finish-branch` (**asks first** → merge into `main` → delete the branch) |
 | Bug | `/fix-bug` (failing test first) |
 | Technical decision | `/new-adr` (factory → `docs/adr/`; one client → its `docs/adr/`) |
 
