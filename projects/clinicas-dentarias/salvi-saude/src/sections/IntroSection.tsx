@@ -1,12 +1,12 @@
 import { ArrowRightIcon, QuoteIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
-import entrance from '@/assets/clinic-entrance.webp';
+import { ClinicIllustration } from '@/components/ClinicIllustration';
 import { Reveal } from '@/components/Reveal';
 import { Button } from '@/components/ui/button';
 import { pathOf } from '@/config/pages';
 
-/** A short, human introduction with a photo: gives the home page real text for search engines. */
+/** A short, human introduction with an illustration: gives the home page real text for search engines. */
 export function IntroSection() {
   const { t } = useTranslation('home');
   return (
@@ -17,13 +17,9 @@ export function IntroSection() {
             aria-hidden
             className="absolute -inset-4 rounded-3xl bg-accent motion-safe:rotate-2"
           />
-          <img
-            src={entrance}
-            alt={t('intro.imageAlt')}
-            width={480}
-            height={385}
-            loading="lazy"
-            className="relative w-full rounded-3xl object-cover shadow-xl"
+          <ClinicIllustration
+            aria-label={t('intro.imageAlt')}
+            className="relative w-full rounded-3xl shadow-xl"
           />
         </div>
         <div className="space-y-6">
