@@ -19,9 +19,9 @@ export function Section({ id, title, subtitle, isTinted = false, children }: Sec
     <section
       id={id}
       aria-labelledby={title ? headingId : undefined}
-      className={cn('py-16 md:py-24', isTinted && 'bg-accent')}
+      className={cn('py-10 md:py-14', isTinted && 'bg-accent')}
     >
-      <Reveal className="mx-auto max-w-6xl space-y-10 px-4 md:px-6">
+      <Reveal className="mx-auto max-w-6xl space-y-8 px-4 md:px-6">
         {title && (
           <header className="mx-auto max-w-2xl space-y-3 text-center">
             <h2 id={headingId} className="text-3xl font-semibold tracking-tight md:text-4xl">

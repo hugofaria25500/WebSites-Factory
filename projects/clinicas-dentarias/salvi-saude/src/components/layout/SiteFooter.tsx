@@ -29,7 +29,7 @@ export function SiteFooter() {
   return (
     <footer className="relative bg-foreground text-background">
       <div aria-hidden className="h-1 bg-linear-to-r from-primary via-highlight to-primary" />
-      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 md:grid-cols-2 md:px-6 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-12 md:grid-cols-2 md:px-6 lg:grid-cols-4">
         <div className="space-y-5">
           <div className="w-fit rounded-xl bg-card p-3 text-foreground">
             <BrandLogo />
