@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Política de privacidade",
+    "description": "Como a Clínica do Campo trata os seus dados pessoais, de acordo com o RGPD."
+  },
+  "title": "Política de privacidade",
+  "lastUpdated": "Última atualização: dezembro de 2026",
+  "sections": {
+    "controller": {
+      "title": "Responsável pelo tratamento",
+      "body": "{{legalName}}, NIF {{taxId}}, com sede em {{address}}. Para qualquer questão sobre os seus dados, contacte-nos através de {{email}}."
+    },
+    "data": {
+      "title": "Que dados tratamos",
+      "body": "Este site não tem formulários nem contas de utilizador. Só tratamos os dados que nos enviar por iniciativa própria quando nos contacta por telefone, email ou WhatsApp (por exemplo, nome, contacto e o conteúdo da mensagem)."
+    },
+    "purpose": {
+      "title": "Para que os usamos",
+      "body": "Usamos esses dados apenas para responder ao seu pedido e, se for o caso, marcar e prestar o serviço. A base legal é a execução de diligências pré-contratuais a seu pedido e o nosso interesse legítimo em responder aos contactos recebidos."
+    },
+    "retention": {
+      "title": "Durante quanto tempo",
+      "body": "Guardamos os dados apenas pelo tempo necessário para tratar o seu pedido, ou pelo prazo exigido por lei quando haja uma relação contratual."
+    },
+    "sharing": {
+      "title": "Com quem partilhamos",
+      "body": "Não vendemos nem cedemos os seus dados. Os serviços que usa para nos contactar (operador telefónico, fornecedor de email, WhatsApp) e o alojamento deste site tratam dados em nosso nome ou nos termos próprios desses serviços."
+    },
+    "rights": {
+      "title": "Os seus direitos",
+      "body": "Pode pedir acesso, retificação, apagamento, limitação ou portabilidade dos seus dados, e opor-se ao seu tratamento, através de {{email}}. Tem ainda o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (www.cnpd.pt)."
+    },
+    "map": {
+      "title": "Mapa",
+      "body": "O bloco de contactos mostra um mapa da Google. Quando a página o carrega, o seu navegador liga-se aos servidores da Google, que podem tratar o seu endereço IP e colocar cookies, nos termos da política de privacidade da Google."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "body": "Este site não usa cookies de publicidade nem de análise. Guarda apenas, no seu navegador, o idioma que escolher, para o manter nas próximas visitas."
+    }
+  }
+}

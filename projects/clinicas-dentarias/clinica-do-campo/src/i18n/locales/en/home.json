@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Dentist in Santana, Sesimbra",
+    "description": "Clínica do Campo, dental clinic in Santana, Sesimbra. Book by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Santana · Dental clinic",
+    "title": "Caring for your smile,",
+    "titleHighlight": "close to you.",
+    "subtitle": "Dentistry in Santana, for children and adults. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "From oral hygiene to rehabilitation.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "services available",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp"
+  },
+  "why": {
+    "title": "Why Clínica do Campo",
+    "subtitle": "Our way of caring, in three ideas.",
+    "items": {
+      "first": {
+        "title": "Several areas",
+        "text": "Prevention, treatments, implants and orthodontics in one clinic."
+      },
+      "second": {
+        "title": "Every step explained",
+        "text": "You know your options before deciding."
+      },
+      "third": {
+        "title": "Easy booking",
+        "text": "Book by phone or WhatsApp."
+      }
+    }
+  },
+  "intro": {
+    "title": "Your neighbourhood clinic.",
+    "text": "At Clínica do Campo we start by listening. We assess your oral health, explain what we found and agree the next steps with you.",
+    "imageAlt": "Clínica do Campo symbol, a cross, surrounded by the areas of care",
+    "cta": "Discover our services"
+  }
+}
