@@ -17,7 +17,7 @@ describe('ContactActions', () => {
     );
     expect(screen.getByRole('link', { name: 'Email' })).toHaveAttribute(
       'href',
-      expect.stringMatching(/^mailto:geral@example\.pt\?subject=/),
+      expect.stringContaining(`mailto:${site.contact.email}?subject=`),
     );
   });
 

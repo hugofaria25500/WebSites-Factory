@@ -10,11 +10,12 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { HealthRegistration } from '@/components/HealthRegistration';
 import { MapEmbed } from '@/components/MapEmbed';
+import { PhoneLinks } from '@/components/PhoneLinks';
 import { OpeningHoursList } from '@/components/OpeningHoursList';
 import { Reveal } from '@/components/Reveal';
 import { Button } from '@/components/ui/button';
 import { site } from '@/config/site';
-import { mailtoUrl, telUrl, whatsappUrl } from '@/lib/contact-links';
+import { mailtoUrl, whatsappUrl } from '@/lib/contact-links';
 
 /** Closing block of every content page: how to book, where we are, registration and complaints. */
 export function ContactSection() {
@@ -34,7 +35,7 @@ export function ContactSection() {
     {
       icon: PhoneIcon,
       label: t('contact.phoneLabel'),
-      value: <a href={telUrl(site.contact.phone)}>{site.contact.phone}</a>,
+      value: <PhoneLinks />,
     },
     {
       icon: MailIcon,

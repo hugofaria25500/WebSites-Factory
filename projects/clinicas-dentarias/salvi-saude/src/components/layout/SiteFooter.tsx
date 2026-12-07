@@ -5,11 +5,12 @@ import { Link } from 'react-router';
 import { HealthRegistration } from '@/components/HealthRegistration';
 import { BrandLogo } from '@/components/layout/BrandLogo';
 import { OpeningHoursList } from '@/components/OpeningHoursList';
+import { PhoneLinks } from '@/components/PhoneLinks';
 import { FacebookIcon, InstagramIcon } from '@/components/SocialIcons';
 import { pages, pathOf } from '@/config/pages';
 import { serviceCategories } from '@/config/services';
 import { site } from '@/config/site';
-import { mailtoUrl, telUrl } from '@/lib/contact-links';
+import { mailtoUrl } from '@/lib/contact-links';
 
 // Portuguese law (DL 74/2017) requires businesses with a website to link the online
 // Complaints Book (Livro de Reclamações) visibly.
@@ -97,9 +98,7 @@ export function SiteFooter() {
             </p>
             <p className="flex gap-3">
               <PhoneIcon className="mt-0.5 size-4 shrink-0 text-highlight" aria-hidden />
-              <a href={telUrl(site.contact.phone)} className={linkClass}>
-                {site.contact.phone}
-              </a>
+              <PhoneLinks linkClassName={linkClass} />
             </p>
             <p className="flex gap-3">
               <MailIcon className="mt-0.5 size-4 shrink-0 text-highlight" aria-hidden />

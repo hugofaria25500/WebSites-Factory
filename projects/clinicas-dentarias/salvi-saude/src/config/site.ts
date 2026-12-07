@@ -16,8 +16,9 @@ export const site: SiteConfig = {
   ogImage: '/og-image.png',
   contact: {
     phone: '+351 212 255 231',
+    mobile: '+351 933 796 989',
     whatsapp: '351933796989',
-    email: 'geral@example.pt',
+    email: 'rececao.salvi.saude@gmail.com',
   },
   address: {
     street: 'R. Joaquim Garcia Belo 1',
@@ -41,5 +42,7 @@ export const site: SiteConfig = {
   ],
   social: {
     facebook: 'https://www.facebook.com/salvisaudecmd/',
+    instagram:
+      'https://www.instagram.com/explore/locations/1025008547/salvi-saude-clinica-medica-e-dentaria/',
   },
 };
