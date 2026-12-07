@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Clínica dentária na Charneca da Caparica",
+    "description": "MDS Dentaclinic, clínica médica dentária na Charneca da Caparica. Marque pelo telefone ou WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Charneca da Caparica · Clínica médica dentária",
+    "title": "A sua saúde oral",
+    "titleHighlight": "em primeiro lugar.",
+    "subtitle": "Medicina dentária para toda a família, dos mais novos aos mais velhos. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
+  },
+  "services": {
+    "title": "Os nossos serviços",
+    "subtitle": "Da prevenção à reabilitação, num só lugar.",
+    "seeAll": "Ver todos os serviços"
+  },
+  "trust": {
+    "label": "Em resumo",
+    "services": "serviços de medicina dentária",
+    "areas": "áreas de cuidado",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp"
+  },
+  "why": {
+    "title": "Porquê a MDS Dentaclinic",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
+    "items": {
+      "first": {
+        "title": "Tudo num só lugar",
+        "text": "Prevenção, tratamentos, reabilitação e ortodontia na mesma clínica."
+      },
+      "second": {
+        "title": "Atenção a cada pessoa",
+        "text": "A saúde oral, o bem-estar e a qualidade de vida de cada pessoa vêm primeiro."
+      },
+      "third": {
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email e fale diretamente com a nossa equipa."
+      }
+    }
+  },
+  "intro": {
+    "title": "Uma equipa jovem, dedicada à sua saúde oral.",
+    "text": "Na MDS Dentaclinic, acreditamos que a saúde oral, o bem-estar e a qualidade de vida de cada pessoa devem estar sempre em primeiro lugar. A nossa equipa jovem está empenhada em proporcionar cuidados de saúde oral com atenção e rigor.",
+    "director": "Direção clínica: Dra. Sandra Neves Coelho",
+    "imageAlt": "Símbolo da MDS Dentaclinic: um dente com implante",
+    "cta": "Conhecer os serviços"
+  }
+}
