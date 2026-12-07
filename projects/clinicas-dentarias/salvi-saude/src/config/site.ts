@@ -13,7 +13,7 @@ export const site: SiteConfig = {
   description:
     'Salvi-Saúde, clínica médica e dentária na Amora. Marque a sua consulta pelo telefone ou WhatsApp.',
   businessType: 'MedicalClinic',
-  ogImage: '',
+  ogImage: '/og-image.png',
   contact: {
     phone: '+351 210 000 000',
     whatsapp: '351910000000',
