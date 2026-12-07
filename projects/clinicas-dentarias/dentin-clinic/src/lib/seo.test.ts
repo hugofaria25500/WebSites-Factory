@@ -2,10 +2,13 @@ import type { SiteConfig } from '@/config/types';
 import { site } from '@/config/site';
 import {
   absoluteUrl,
+  buildBreadcrumbJsonLd,
   buildHeadTags,
   buildLocalBusinessJsonLd,
   buildRobots,
+  buildServiceJsonLd,
   buildSitemap,
+  businessId,
   pageTitle,
 } from './seo';
 
@@ -40,10 +43,11 @@ describe('seo', () => {
     const jsonLd = buildLocalBusinessJsonLd({ ...site, ogImage: '', social: {} });
 
     expect(jsonLd).toMatchObject({
-      '@type': 'LocalBusiness',
+      '@type': site.businessType,
       name: site.name,
-      telephone: '+351210000000',
-      address: { addressLocality: 'Lisboa', addressCountry: 'PT' },
+      telephone: site.contact.phone.replaceAll(' ', ''),
+      address: { addressLocality: site.address.city, addressCountry: 'PT' },
+      hasMap: site.address.mapsUrl,
     });
     expect(jsonLd).not.toHaveProperty('image');
     expect(jsonLd).not.toHaveProperty('sameAs');
@@ -63,5 +67,60 @@ describe('seo', () => {
     expect(buildHeadTags({ ...site, ogImage: '/og.jpg' })).toContain(
       'content="https://www.example.pt/og.jpg"',
     );
+  });
+});
+
+describe('seo of a single page', () => {
+  const page = {
+    title: 'Endodontia em Azeitão | Dentin Clinic',
+    description: 'Consultas de endodontia.',
+    path: '/servicos/endodontia',
+  };
+
+  it('uses the page title, canonical URL and own structured data', () => {
+    const tags = buildHeadTags(site, {
+      ...page,
+      jsonLd: [buildBreadcrumbJsonLd(site, [{ name: 'Início', path: '/' }])],
+    });
+
+    expect(tags).toContain('<title>Endodontia em Azeitão | Dentin Clinic</title>');
+    expect(tags).toContain(
+      '<link rel="canonical" href="https://www.example.pt/servicos/endodontia" />',
+    );
+    expect(tags.match(/application\/ld\+json/g)).toHaveLength(2);
+    expect(tags).not.toContain('noindex');
+  });
+
+  it('keeps a page out of search results when asked', () => {
+    expect(buildHeadTags(site, { ...page, isNoIndex: true })).toContain('content="noindex"');
+  });
+
+  it('wraps the tags in markers so the build can replace them', () => {
+    const tags = buildHeadTags(site);
+
+    expect(tags.startsWith('<!-- seo:start -->')).toBe(true);
+    expect(tags.endsWith('<!-- seo:end -->')).toBe(true);
+  });
+
+  it('numbers the breadcrumbs from 1 with absolute URLs', () => {
+    const crumbs = buildBreadcrumbJsonLd(site, [
+      { name: 'Início', path: '/' },
+      { name: 'Serviços', path: '/servicos' },
+    ]);
+
+    expect(crumbs).toMatchObject({
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { position: 1, item: 'https://www.example.pt/' },
+        { position: 2, item: 'https://www.example.pt/servicos' },
+      ],
+    });
+  });
+
+  it('links a service to the business by its @id', () => {
+    const service = buildServiceJsonLd(site, { name: 'Pediatria', description: 'x', path: '/p' });
+
+    expect(service).toMatchObject({ '@type': 'Service', provider: { '@id': businessId(site) } });
+    expect(buildLocalBusinessJsonLd(site)).toMatchObject({ '@id': businessId(site) });
   });
 });

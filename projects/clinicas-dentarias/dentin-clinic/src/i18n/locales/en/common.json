@@ -6,11 +6,9 @@
     "closeMenu": "Close menu",
     "home": "Home",
     "services": "Services",
-    "about": "About us",
     "contact": "Contact",
     "privacy": "Privacy policy",
-    "team": "Team",
-    "agreements": "Agreements and insurance"
+    "book": "Book an appointment"
   },
   "health": {
     "ersRegistration": "Entity registered with the ERS (Portuguese Health Regulatory Authority), no. {{number}}",
@@ -29,7 +27,8 @@
     "emailLabel": "Email",
     "addressLabel": "Address",
     "hoursLabel": "Opening hours",
-    "closedOtherDays": "Closed on other days"
+    "closedOtherDays": "Closed on other days",
+    "hoursPending": "Opening hours to be confirmed"
   },
   "cta": {
     "book": "Book now",
@@ -39,7 +38,17 @@
     "social": "Social media",
     "rights": "© {{year}} {{legalName}}. All rights reserved.",
     "taxId": "VAT {{taxId}}",
-    "complaints": "Complaints Book"
+    "complaints": "Complaints Book",
+    "about": "Dental clinic in Azeitão.",
+    "nav": "Navigation",
+    "areas": "Areas",
+    "contact": "Contact",
+    "categories": {
+      "general": "Dentistry",
+      "surgery": "Surgery, implants and orthodontics",
+      "diagnostics": "Exams",
+      "facial": "Facial aesthetics"
+    }
   },
   "language": {
     "label": "Language",
@@ -56,5 +65,15 @@
     "title": "Page not found",
     "description": "The page you are looking for doesn't exist or has moved.",
     "home": "Go to the home page"
+  },
+  "brand": {
+    "tagline": "Dental Clinic"
+  },
+  "contactSection": {
+    "eyebrow": "Get in touch",
+    "title": "Book your appointment.",
+    "text": "If you have questions about any specialty or service, we are happy to help.",
+    "mapTitle": "Where we are",
+    "reviews": "See reviews on Google"
   }
 }

@@ -1,10 +1,10 @@
 {
   "seo": {
     "title": "Privacy policy",
-    "description": "How Empresa Exemplo handles your personal data, in line with the GDPR."
+    "description": "How Dentin Clinic handles your personal data, in line with the GDPR."
   },
   "title": "Privacy policy",
-  "lastUpdated": "Last updated: [PLACEHOLDER: date]",
+  "lastUpdated": "Last updated: December 2026",
   "sections": {
     "controller": {
       "title": "Data controller",
@@ -29,6 +29,10 @@
     "rights": {
       "title": "Your rights",
       "body": "You can ask to access, correct, erase, restrict or port your data, and object to its processing, by writing to {{email}}. You also have the right to complain to the Portuguese data protection authority, CNPD (www.cnpd.pt)."
+    },
+    "map": {
+      "title": "Map",
+      "body": "The contact block shows a Google map. When the page loads it, your browser connects to Google servers, which may process your IP address and set cookies under Google's privacy policy."
     },
     "cookies": {
       "title": "Cookies",

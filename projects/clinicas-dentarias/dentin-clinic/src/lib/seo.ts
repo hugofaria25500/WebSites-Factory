@@ -39,6 +39,7 @@ export function buildLocalBusinessJsonLd(site: SiteConfig): Record<string, unkno
   return {
     '@context': 'https://schema.org',
     '@type': site.businessType,
+    '@id': businessId(site),
     name: site.name,
     legalName: site.legalName,
     url: site.url,
@@ -54,6 +55,14 @@ export function buildLocalBusinessJsonLd(site: SiteConfig): Record<string, unkno
       addressRegion: site.address.region,
       addressCountry: site.address.country,
     },
+    ...(site.address.latitude !== undefined && {
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: site.address.latitude,
+        longitude: site.address.longitude,
+      },
+    }),
+    hasMap: site.address.mapsUrl,
     openingHoursSpecification: site.openingHours.map((hours) => ({
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: hours.days,
@@ -64,39 +73,98 @@ export function buildLocalBusinessJsonLd(site: SiteConfig): Record<string, unkno
   };
 }
 
+/** Stable id of the business in structured data, so other entities (services) can point to it. */
+export function businessId(site: SiteConfig): string {
+  return `${absoluteUrl(site.url, '/')}#business`;
+}
+
+/** schema.org breadcrumbs: Home › Services › Pediatrics. Lets Google show the path in results. */
+export function buildBreadcrumbJsonLd(
+  site: SiteConfig,
+  crumbs: readonly { name: string; path: string }[],
+): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((crumb, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: crumb.name,
+      item: absoluteUrl(site.url, crumb.path),
+    })),
+  };
+}
+
+/** schema.org Service offered by the business, in the area it serves. */
+export function buildServiceJsonLd(
+  site: SiteConfig,
+  service: { name: string; description: string; path: string },
+): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: service.name,
+    serviceType: service.name,
+    description: service.description,
+    url: absoluteUrl(site.url, service.path),
+    areaServed: { '@type': 'City', name: site.address.city },
+    provider: { '@id': businessId(site) },
+  };
+}
+
+/** What a page contributes to its <head>. `title` is the full browser title. */
+export type SeoPage = {
+  title: string;
+  description: string;
+  path: string;
+  /** Keep the page out of search results (404). */
+  isNoIndex?: boolean;
+  /** Structured data of this page, besides the business itself. */
+  jsonLd?: readonly Record<string, unknown>[];
+};
+
 /**
- * Default <head> tags for index.html (home page values). Crawlers that don't run JavaScript —
- * WhatsApp, Facebook and LinkedIn link previews — only see these. Pages update them at runtime.
+ * <head> tags between <!-- seo:start --> and <!-- seo:end -->. Without `page` they are the home
+ * page's, which is what index.html gets; plugins/prerender.ts calls it again for every route.
+ * Crawlers that don't run JavaScript (WhatsApp, Facebook, LinkedIn previews) only see these.
  */
-export function buildHeadTags(site: SiteConfig): string {
-  const url = absoluteUrl(site.url, '/');
+export function buildHeadTags(site: SiteConfig, page?: SeoPage): string {
+  const title = page?.title ?? site.name;
+  const description = page?.description ?? site.description;
+  const url = absoluteUrl(site.url, page?.path ?? '/');
+  const structuredData = [buildLocalBusinessJsonLd(site), ...(page?.jsonLd ?? [])];
   const tags = [
-    `<title>${escapeHtml(site.name)}</title>`,
-    meta('name', 'description', site.description),
+    '<!-- seo:start -->',
+    `<title>${escapeHtml(title)}</title>`,
+    meta('name', 'description', description),
     `<link rel="canonical" href="${escapeHtml(url)}" />`,
+    ...(page?.isNoIndex ? [meta('name', 'robots', 'noindex')] : []),
     meta('property', 'og:type', 'website'),
     meta('property', 'og:locale', 'pt_PT'),
     meta('property', 'og:site_name', site.name),
-    meta('property', 'og:title', site.name),
-    meta('property', 'og:description', site.description),
+    meta('property', 'og:title', title),
+    meta('property', 'og:description', description),
     meta('property', 'og:url', url),
     ...(site.ogImage ? [meta('property', 'og:image', absoluteUrl(site.url, site.ogImage))] : []),
     meta('name', 'twitter:card', site.ogImage ? 'summary_large_image' : 'summary'),
-    `<script type="application/ld+json">${jsonForScript(buildLocalBusinessJsonLd(site))}</script>`,
+    ...structuredData.map(
+      (data) => `<script type="application/ld+json">${jsonForScript(data)}</script>`,
+    ),
+    '<!-- seo:end -->',
   ];
   return tags.join('\n    ');
 }
 
-function meta(attribute: 'name' | 'property', key: string, content: string): string {
-  return `<meta ${attribute}="${key}" content="${escapeHtml(content)}" />`;
-}
-
-function escapeHtml(value: string): string {
+export function escapeHtml(value: string): string {
   return value
     .replaceAll('&', '&amp;')
     .replaceAll('"', '&quot;')
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;');
+}
+
+function meta(attribute: 'name' | 'property', key: string, content: string): string {
+  return `<meta ${attribute}="${key}" content="${escapeHtml(content)}" />`;
 }
 
 /** JSON safe inside <script>: a "</script>" in the data can't close the tag early. */

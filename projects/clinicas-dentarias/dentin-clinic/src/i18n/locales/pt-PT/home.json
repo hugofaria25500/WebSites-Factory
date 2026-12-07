@@ -1,53 +1,50 @@
 {
   "seo": {
-    "description": "Empresa Exemplo em Lisboa: serviços de qualidade com atendimento próximo. Marque pelo telefone ou WhatsApp."
+    "title": "Clínica dentária em Azeitão",
+    "description": "Dentin Clinic, clínica dentária em Azeitão. Marque a sua consulta por telefone ou WhatsApp."
   },
   "hero": {
-    "eyebrow": "Lisboa · Desde 2010",
-    "title": "Serviços de qualidade, perto de si",
-    "subtitle": "Atendimento próximo e profissional. Fale connosco e marque já a sua visita."
+    "eyebrow": "Azeitão · Clínica dentária",
+    "title": "Transformamos sorrisos,",
+    "titleHighlight": "criamos memórias.",
+    "subtitle": "Medicina dentária em Azeitão. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
   },
   "services": {
-    "title": "O que fazemos",
-    "subtitle": "Conheça os nossos principais serviços.",
+    "title": "Os nossos serviços",
+    "subtitle": "Medicina dentária, exames e estética facial num só espaço.",
     "seeAll": "Ver todos os serviços"
   },
-  "testimonials": {
-    "title": "O que dizem os nossos clientes",
+  "trust": {
+    "label": "Em resumo",
+    "services": "serviços disponíveis",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp"
+  },
+  "why": {
+    "title": "Porquê a Dentin Clinic",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
     "items": {
       "first": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
+        "title": "Vários serviços",
+        "text": "Medicina dentária, exames e estética facial na mesma clínica."
       },
       "second": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
+        "title": "Explicamos cada passo",
+        "text": "Fica a conhecer as opções antes de decidir."
       },
       "third": {
-        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
-        "author": "[PLACEHOLDER: nome do cliente]"
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email."
       }
     }
   },
-  "faq": {
-    "title": "Perguntas frequentes",
-    "items": {
-      "booking": {
-        "question": "Como posso marcar?",
-        "answer": "Ligue-nos ou envie mensagem por WhatsApp. Respondemos no próprio dia útil."
-      },
-      "payment": {
-        "question": "Que formas de pagamento aceitam?",
-        "answer": "[PLACEHOLDER: formas de pagamento aceites]"
-      },
-      "parking": {
-        "question": "Há estacionamento perto?",
-        "answer": "[PLACEHOLDER: informação sobre estacionamento e transportes]"
-      }
-    }
-  },
-  "finalCta": {
-    "title": "Pronto para começar?",
-    "subtitle": "Fale connosco hoje. Respondemos rapidamente."
+  "intro": {
+    "title": "Transformamos sorrisos, mudamos vidas e criamos memórias.",
+    "text": "Na Dentin Clinic, cada consulta começa por ouvir. Avaliamos a sua saúde oral, explicamos o que encontrámos e combinamos consigo os próximos passos.",
+    "imageAlt": "Profissional da Dentin Clinic durante uma consulta",
+    "cta": "Conhecer os serviços"
   }
 }

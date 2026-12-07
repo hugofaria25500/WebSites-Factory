@@ -1,22 +1,70 @@
 {
   "seo": {
-    "title": "Services",
-    "description": "All services from Empresa Exemplo in Lisbon. Ask for information by phone or WhatsApp."
+    "title": "Dental services",
+    "description": "Dentistry, implants, orthodontics, children’s dentistry and more at Dentin Clinic, Azeitão."
   },
   "title": "Services",
-  "subtitle": "Everything we can do for you.",
+  "subtitle": "Dentistry, exams and facial aesthetics.",
   "items": {
-    "consultation": {
-      "title": "Consultation",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+    "operativeDentistry": {
+      "title": "Restorative dentistry",
+      "description": "Treatment of cavities and restoration of broken or worn teeth.",
+      "details": "Restorative dentistry treats cavities and repairs broken or worn teeth, with fillings that aim to give the tooth back its shape and function. The dentist first assesses the extent of the problem and explains the options."
     },
-    "treatment": {
-      "title": "Treatment",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+    "endodontics": {
+      "title": "Endodontics",
+      "description": "Treatment of the inside of the tooth, known as root canal treatment.",
+      "details": "Endodontics treats the inside of the tooth, the pulp, when it is inflamed or infected, in what is known as root canal treatment. The goal is to remove the infection and keep the tooth. It is indicated, for example, for persistent pain or lasting sensitivity."
     },
-    "followUp": {
-      "title": "Follow-up",
-      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+    "pediatricDentistry": {
+      "title": "Paediatric dentistry",
+      "description": "Oral health care for babies, children and teenagers.",
+      "details": "Paediatric dentistry looks after the oral health of the youngest. It follows the arrival of teeth, prevents and treats cavities and helps build good hygiene and eating habits. The appointment adapts to the age and pace of each child."
+    },
+    "oralSurgery": {
+      "title": "Oral surgery",
+      "description": "Extractions and other minor mouth surgery, after an individual assessment.",
+      "details": "Oral surgery covers situations that need an intervention in the mouth, such as removing teeth, including wisdom teeth. Before any surgery the dentist assesses the case, explains the procedure and the care needed afterwards."
+    },
+    "implantology": {
+      "title": "Implantology",
+      "description": "Replacement of missing teeth with implants, after an individual assessment.",
+      "details": "Implantology replaces missing teeth with implants, small posts placed in the jawbone that support a crown, bridge or denture. Not everyone can have implants: the dentist first assesses oral health and the bone available and explains the alternatives."
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Correcting tooth position and bite with braces and appliances.",
+      "details": "Orthodontics corrects the position of the teeth and the way the jaws fit together, using fixed or removable appliances. After an individual assessment, the dentist explains the options and the expected length, which varies from person to person."
+    },
+    "panoramicXray": {
+      "title": "Panoramic X-ray",
+      "description": "Panoramic radiograph of the teeth and jaws.",
+      "details": "A panoramic X-ray shows the teeth, jaws and nearby structures in a single image. It helps with diagnosis and treatment planning. It is taken when the dentist considers it appropriate."
+    },
+    "clinicalTests": {
+      "title": "Clinical tests",
+      "description": "Clinical tests: contact us to find out how to book.",
+      "details": "Clinical tests help assess your health, for example before some treatments. Contact us to find out which tests are available, how to book and what preparation is needed."
+    },
+    "hyaluronicAcid": {
+      "title": "Hyaluronic acid",
+      "description": "Hyaluronic acid treatment, after an individual assessment.",
+      "details": "Hyaluronic acid is used to restore volume and soften lines around the face and mouth. It depends on an individual assessment, where care and risks are explained. Results vary from person to person."
+    },
+    "botulinumToxin": {
+      "title": "Botulinum toxin",
+      "description": "Treatment subject to assessment and clinical indication.",
+      "details": "Botulinum toxin is only applied after an individual assessment and when there is an indication for it. Care, risks and contraindications are explained at the appointment. Results vary from person to person."
     }
-  }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "general": "Dentistry",
+    "surgery": "Surgery, implants and orthodontics",
+    "diagnostics": "Exams",
+    "facial": "Facial aesthetics"
+  },
+  "seoLocation": "in Azeitão",
+  "seoSuffix": "Dentin Clinic, Azeitão."
 }

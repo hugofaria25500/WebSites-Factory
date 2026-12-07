@@ -27,6 +27,7 @@ the repo root (`/CLAUDE.md`, `/.claude/`, `/docs/`).
 | `src/styles/globals.css`   | Design tokens: brand color, radius, font                                                      |
 | `public/`                  | Static files; `.htaccess` (Hostinger) and `_headers` (Cloudflare preview)                     |
 | `plugins/seo.ts`           | Builds `<head>` tags, `sitemap.xml` and `robots.txt` from the config                          |
+| `plugins/prerender.ts` | After the build, writes one HTML file per page and `404.html` ([ADR 0002](docs/adr/0002-route-shells-for-seo.md)) |
 
 ## Commands
 

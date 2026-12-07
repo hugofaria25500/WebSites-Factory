@@ -1,10 +1,10 @@
 {
   "seo": {
     "title": "Política de privacidade",
-    "description": "Como a Empresa Exemplo trata os seus dados pessoais, de acordo com o RGPD."
+    "description": "Como a Dentin Clinic trata os seus dados pessoais, de acordo com o RGPD."
   },
   "title": "Política de privacidade",
-  "lastUpdated": "Última atualização: [PLACEHOLDER: data]",
+  "lastUpdated": "Última atualização: dezembro de 2026",
   "sections": {
     "controller": {
       "title": "Responsável pelo tratamento",
@@ -29,6 +29,10 @@
     "rights": {
       "title": "Os seus direitos",
       "body": "Pode pedir acesso, retificação, apagamento, limitação ou portabilidade dos seus dados, e opor-se ao seu tratamento, através de {{email}}. Tem ainda o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (www.cnpd.pt)."
+    },
+    "map": {
+      "title": "Mapa",
+      "body": "O bloco de contactos mostra um mapa da Google. Quando a página o carrega, o seu navegador liga-se aos servidores da Google, que podem tratar o seu endereço IP e colocar cookies, nos termos da política de privacidade da Google."
     },
     "cookies": {
       "title": "Cookies",

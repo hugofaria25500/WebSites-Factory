@@ -6,11 +6,9 @@
     "closeMenu": "Fechar menu",
     "home": "Início",
     "services": "Serviços",
-    "about": "Sobre nós",
     "contact": "Contactos",
     "privacy": "Política de privacidade",
-    "team": "Equipa",
-    "agreements": "Convénios e seguros"
+    "book": "Marcar consulta"
   },
   "health": {
     "ersRegistration": "Entidade inscrita na ERS com o n.º {{number}}",
@@ -29,7 +27,8 @@
     "emailLabel": "Email",
     "addressLabel": "Morada",
     "hoursLabel": "Horário",
-    "closedOtherDays": "Encerrado nos restantes dias"
+    "closedOtherDays": "Encerrado nos restantes dias",
+    "hoursPending": "Horário por confirmar"
   },
   "cta": {
     "book": "Marcar agora",
@@ -39,7 +38,17 @@
     "social": "Redes sociais",
     "rights": "© {{year}} {{legalName}}. Todos os direitos reservados.",
     "taxId": "NIF {{taxId}}",
-    "complaints": "Livro de Reclamações"
+    "complaints": "Livro de Reclamações",
+    "about": "Clínica dentária em Azeitão.",
+    "nav": "Navegação",
+    "areas": "Áreas",
+    "contact": "Contactos",
+    "categories": {
+      "general": "Medicina dentária",
+      "surgery": "Cirurgia, implantes e ortodontia",
+      "diagnostics": "Exames",
+      "facial": "Estética facial"
+    }
   },
   "language": {
     "label": "Idioma",
@@ -56,5 +65,15 @@
     "title": "Página não encontrada",
     "description": "A página que procura não existe ou foi movida.",
     "home": "Ir para o início"
+  },
+  "brand": {
+    "tagline": "Clínica Dentária"
+  },
+  "contactSection": {
+    "eyebrow": "Fale connosco",
+    "title": "Marque a sua consulta.",
+    "text": "Se tiver dúvidas sobre qualquer especialidade ou serviço, estamos disponíveis para ajudar.",
+    "mapTitle": "Onde estamos",
+    "reviews": "Ver avaliações no Google"
   }
 }

@@ -1,53 +1,50 @@
 {
   "seo": {
-    "description": "Empresa Exemplo in Lisbon: quality services with a personal touch. Book by phone or WhatsApp."
+    "title": "Dentist in Azeitão",
+    "description": "Dentin Clinic, dental clinic in Azeitão. Book your appointment by phone or WhatsApp."
   },
   "hero": {
-    "eyebrow": "Lisbon · Since 2010",
-    "title": "Quality services, close to you",
-    "subtitle": "Friendly, professional service. Get in touch and book your visit today."
+    "eyebrow": "Azeitão · Dental clinic",
+    "title": "We transform smiles,",
+    "titleHighlight": "we create memories.",
+    "subtitle": "Dentistry in Azeitão. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
   },
   "services": {
-    "title": "What we do",
-    "subtitle": "Discover our main services.",
+    "title": "Our services",
+    "subtitle": "Dentistry, exams and facial aesthetics in one place.",
     "seeAll": "See all services"
   },
-  "testimonials": {
-    "title": "What our clients say",
+  "trust": {
+    "label": "At a glance",
+    "services": "services available",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp"
+  },
+  "why": {
+    "title": "Why Dentin Clinic",
+    "subtitle": "Our way of caring, in three ideas.",
     "items": {
       "first": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
+        "title": "Several services",
+        "text": "Dentistry, exams and facial aesthetics at the same clinic."
       },
       "second": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
+        "title": "Every step explained",
+        "text": "You know your options before deciding."
       },
       "third": {
-        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
-        "author": "[PLACEHOLDER: client name]"
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email."
       }
     }
   },
-  "faq": {
-    "title": "Frequently asked questions",
-    "items": {
-      "booking": {
-        "question": "How can I book?",
-        "answer": "Call us or send a WhatsApp message. We reply on the same business day."
-      },
-      "payment": {
-        "question": "Which payment methods do you accept?",
-        "answer": "[PLACEHOLDER: accepted payment methods]"
-      },
-      "parking": {
-        "question": "Is there parking nearby?",
-        "answer": "[PLACEHOLDER: parking and public transport information]"
-      }
-    }
-  },
-  "finalCta": {
-    "title": "Ready to start?",
-    "subtitle": "Get in touch today. We reply quickly."
+  "intro": {
+    "title": "We transform smiles, change lives and create memories.",
+    "text": "At Dentin Clinic every appointment starts with listening. We assess your oral health, explain what we found and agree the next steps with you.",
+    "imageAlt": "A Dentin Clinic professional during an appointment",
+    "cta": "Discover our services"
   }
 }

@@ -17,9 +17,9 @@ describe('usePageSeo', () => {
 
     expect(document.title).toBe(`Serviços | ${site.name}`);
     expect(head('meta[name="description"]', 'content')).toBe('Os nossos serviços.');
-    expect(head('link[rel="canonical"]', 'href')).toBe('https://www.example.pt/servicos');
+    expect(head('link[rel="canonical"]', 'href')).toBe(`${site.url}/servicos`);
     expect(head('meta[property="og:title"]', 'content')).toBe(`Serviços | ${site.name}`);
-    expect(head('meta[property="og:url"]', 'content')).toBe('https://www.example.pt/servicos');
+    expect(head('meta[property="og:url"]', 'content')).toBe(`${site.url}/servicos`);
   });
 
   it('updates the existing tags instead of adding duplicates', () => {

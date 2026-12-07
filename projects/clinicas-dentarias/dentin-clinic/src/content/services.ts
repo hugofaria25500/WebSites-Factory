@@ -1,9 +1,29 @@
-import { HeartHandshakeIcon, RefreshCwIcon, StethoscopeIcon, type LucideIcon } from 'lucide-react';
+import {
+  SmileIcon,
+  ActivityIcon,
+  BabyIcon,
+  ScissorsIcon,
+  GemIcon,
+  SmilePlusIcon,
+  ScanIcon,
+  TestTubeIcon,
+  SyringeIcon,
+  SparklesIcon,
+  type LucideIcon,
+} from 'lucide-react';
+import type { ServiceId } from '@/config/services';
 
-// Structure of the services (order, icon). Their text lives in i18n: services:items.<id>.
-// To add a service: add it here and add `items.<id>` to services.json in every language.
-export const services = [
-  { id: 'consultation', icon: StethoscopeIcon },
-  { id: 'treatment', icon: HeartHandshakeIcon },
-  { id: 'followUp', icon: RefreshCwIcon },
-] as const satisfies readonly { id: string; icon: LucideIcon }[];
+// Icons of the services (ids, slugs and categories: config/services.ts). Text lives in i18n:
+// services:items.<id>. To add a service: config/services.ts, here, and services.json (both languages).
+export const serviceIcons: Record<ServiceId, LucideIcon> = {
+  operativeDentistry: SmileIcon,
+  endodontics: ActivityIcon,
+  pediatricDentistry: BabyIcon,
+  oralSurgery: ScissorsIcon,
+  implantology: GemIcon,
+  orthodontics: SmilePlusIcon,
+  panoramicXray: ScanIcon,
+  clinicalTests: TestTubeIcon,
+  hyaluronicAcid: SyringeIcon,
+  botulinumToxin: SparklesIcon,
+};

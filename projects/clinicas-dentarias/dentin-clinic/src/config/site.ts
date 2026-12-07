@@ -7,34 +7,43 @@ import type { SiteConfig } from './types';
  */
 export const site: SiteConfig = {
   name: 'Dentin Clinic',
-  legalName: 'Empresa Exemplo, Lda.',
-  taxId: '500000000',
-  url: 'https://www.example.pt',
-  description:
-    'Empresa Exemplo: serviços de qualidade em Lisboa. Marque já pelo telefone ou WhatsApp.',
-  businessType: 'LocalBusiness',
-  ogImage: '',
+  // [PLACEHOLDER: designação legal e NIF]
+  legalName: 'Dentin Clinic',
+  taxId: '000 000 000',
+  url: 'https://www.example.pt' /* [PLACEHOLDER: domínio] */,
+  description: 'Dentin Clinic, clínica dentária em Azeitão. Marque por telefone ou WhatsApp.',
+  businessType: 'Dentist',
+  ogImage: '/og-image.png',
   contact: {
-    phone: '+351 210 000 000',
-    whatsapp: '351910000000',
-    email: 'geral@example.pt',
+    phone: '+351 210 853 637',
+    mobile: '+351 939 963 321',
+    whatsapp: '351939963321', // [PLACEHOLDER: confirmar que o telemóvel tem WhatsApp]
+    email: 'clinicdentin29@gmail.com',
   },
   address: {
-    street: 'Rua Exemplo, 1',
-    postalCode: '1000-001',
-    city: 'Lisboa',
-    region: 'Lisboa',
+    // [PLACEHOLDER: confirmar morada] Read from the Google Maps card for "Dentin Clinic".
+    street: 'Rua de São Gonçalo, 171, loja 4',
+    postalCode: '2925-524',
+    city: 'Azeitão', // [PLACEHOLDER: confirmar localidade]
+    region: 'Setúbal',
     country: 'PT',
-    mapsUrl: 'https://maps.google.com/?q=Lisboa',
+    // [PLACEHOLDER: link da ficha no Google Maps e coordenadas]
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Dentin+Clinic+Azeit%C3%A3o',
   },
+  // Two entries for the same days = a lunch break.
   openingHours: [
     {
       days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-      opens: '09:00',
+      opens: '09:30',
+      closes: '13:00',
+    },
+    {
+      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '14:30',
       closes: '19:00',
     },
-    { days: ['Saturday'], opens: '09:00', closes: '13:00' },
   ],
+  // [PLACEHOLDER: números da ERS e licença — add `health` here; required before going live]
   social: {
     instagram: 'https://www.instagram.com/dentinclinicazeitao/',
     facebook: 'https://www.facebook.com/Dentinclinic/',
