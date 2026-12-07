@@ -44,7 +44,7 @@ export function ContactSection() {
     { icon: ClockIcon, label: t('contact.hoursLabel'), value: <OpeningHoursList /> },
   ];
   return (
-    <section id="contact" aria-labelledby="contact-title" className="bg-accent py-16 md:py-24">
+    <section id="contact" aria-labelledby="contact-title" className="bg-accent py-10 md:py-14">
       <Reveal className="mx-auto grid max-w-6xl gap-8 px-4 md:px-6 lg:grid-cols-2">
         <div className="space-y-8 rounded-2xl border bg-card p-8 shadow-sm md:p-10">
           <header className="space-y-4">

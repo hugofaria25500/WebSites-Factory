@@ -10,7 +10,7 @@ import { pathOf } from '@/config/pages';
 export function IntroSection() {
   const { t } = useTranslation('home');
   return (
-    <section aria-labelledby="intro-title" className="py-16 md:py-24">
+    <section aria-labelledby="intro-title" className="py-10 md:py-14">
       <Reveal className="mx-auto grid max-w-6xl items-center gap-12 px-4 md:grid-cols-2 md:px-6 lg:gap-20">
         <div className="relative">
           <span

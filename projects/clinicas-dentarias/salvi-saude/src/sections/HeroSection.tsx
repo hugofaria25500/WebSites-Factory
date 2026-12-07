@@ -10,7 +10,7 @@ export function HeroSection() {
   return (
     <section className="relative overflow-hidden bg-linear-to-b from-accent via-background to-background">
       <HeroBackground />
-      <div className="relative mx-auto flex max-w-4xl flex-col items-center gap-8 px-4 pt-24 pb-36 text-center md:px-6 md:pt-36 md:pb-48">
+      <div className="relative mx-auto flex max-w-4xl flex-col items-center gap-8 px-4 pt-20 pb-32 text-center md:px-6 md:pt-28 md:pb-40">
         <p className="flex items-center gap-4 text-sm font-medium tracking-widest text-primary uppercase">
           <span aria-hidden className="h-px w-8 bg-primary/40" />
           {t('hero.eyebrow')}
