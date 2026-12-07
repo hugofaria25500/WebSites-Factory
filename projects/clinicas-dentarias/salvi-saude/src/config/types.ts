@@ -43,6 +43,8 @@ export type SiteConfig = {
   contact: {
     /** As displayed, international format: "+351 210 000 000". */
     phone: string;
+    /** Optional mobile number, same format as `phone`. */
+    mobile?: string;
     /** WhatsApp number, digits only with country code: "351910000000". Empty = no WhatsApp. */
     whatsapp: string;
     email: string;

@@ -45,7 +45,7 @@ describe('seo', () => {
     expect(jsonLd).toMatchObject({
       '@type': site.businessType,
       name: site.name,
-      telephone: '+351210000000',
+      telephone: site.contact.phone.replaceAll(' ', ''),
       address: { addressLocality: site.address.city, addressCountry: 'PT' },
       geo: { latitude: site.address.latitude, longitude: site.address.longitude },
       hasMap: site.address.mapsUrl,
