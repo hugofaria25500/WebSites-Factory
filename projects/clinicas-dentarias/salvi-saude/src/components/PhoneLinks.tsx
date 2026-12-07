@@ -17,7 +17,7 @@ export function PhoneLinks({ hasIcon = false, className, linkClassName }: PhoneL
   return (
     <span className={cn('flex items-center gap-2', className)}>
       {hasIcon && <PhoneIcon className="size-4 shrink-0" aria-hidden />}
-      <span className="flex flex-col">
+      <span className="flex flex-col tabular-nums">
         {numbers.map((number) => (
           <a key={number} href={telUrl(number)} className={linkClassName}>
             {number}
