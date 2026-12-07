@@ -17,6 +17,8 @@
     "e2e:install": "playwright install --with-deps chromium",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "reviews:find": "node scripts/fetch-google-reviews.ts --find",
+    "reviews:fetch": "node scripts/fetch-google-reviews.ts",
     "deploy:preview": "pnpm build && pnpm dlx wrangler@4 pages deploy dist"
   },
   "dependencies": {

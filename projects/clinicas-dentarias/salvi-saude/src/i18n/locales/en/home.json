@@ -54,23 +54,6 @@
     "rating": "Rating: {{rating}} out of 5",
     "count_one": "{{count}} review",
     "count_other": "{{count}} reviews",
-    "source": "Google",
-    "items": {
-      "first": {
-        "quote": "[PLACEHOLDER: real Google review, copied as written]",
-        "author": "[PLACEHOLDER: author name]",
-        "when": "[PLACEHOLDER: when, as shown on Google]"
-      },
-      "second": {
-        "quote": "[PLACEHOLDER: real Google review, copied as written]",
-        "author": "[PLACEHOLDER: author name]",
-        "when": "[PLACEHOLDER: when, as shown on Google]"
-      },
-      "third": {
-        "quote": "[PLACEHOLDER: real Google review, copied as written]",
-        "author": "[PLACEHOLDER: author name]",
-        "when": "[PLACEHOLDER: when, as shown on Google]"
-      }
-    }
+    "source": "Google"
   }
 }

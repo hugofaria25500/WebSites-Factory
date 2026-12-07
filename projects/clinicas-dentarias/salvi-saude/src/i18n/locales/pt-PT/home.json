@@ -54,23 +54,6 @@
     "rating": "Avaliação: {{rating}} em 5",
     "count_one": "{{count}} avaliação",
     "count_other": "{{count}} avaliações",
-    "source": "Google",
-    "items": {
-      "first": {
-        "quote": "[PLACEHOLDER: avaliação real do Google, copiada tal como foi escrita]",
-        "author": "[PLACEHOLDER: nome do autor]",
-        "when": "[PLACEHOLDER: quando, como no Google]"
-      },
-      "second": {
-        "quote": "[PLACEHOLDER: avaliação real do Google, copiada tal como foi escrita]",
-        "author": "[PLACEHOLDER: nome do autor]",
-        "when": "[PLACEHOLDER: quando, como no Google]"
-      },
-      "third": {
-        "quote": "[PLACEHOLDER: avaliação real do Google, copiada tal como foi escrita]",
-        "author": "[PLACEHOLDER: nome do autor]",
-        "when": "[PLACEHOLDER: quando, como no Google]"
-      }
-    }
+    "source": "Google"
   }
 }

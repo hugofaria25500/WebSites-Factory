@@ -60,8 +60,6 @@ export type SiteConfig = {
   openingHours: readonly OpeningHours[];
   /** Health-care sites only: the registration numbers shown in the footer and contact page. */
   health?: HealthRegistration;
-  /** Overall Google rating and the link to the profile, copied from Google. Leave out until real. */
-  googleReviews?: { rating: number; count: number; url: string };
   /** Full profile URLs. Leave a network out if the business doesn't use it. */
   social: Partial<Record<'instagram' | 'facebook' | 'linkedin' | 'tiktok' | 'youtube', string>>;
 };
