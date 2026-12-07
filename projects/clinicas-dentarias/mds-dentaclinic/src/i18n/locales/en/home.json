@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentist in Charneca da Caparica",
+    "description": "MDS Dentaclinic, dental clinic in Charneca da Caparica. Book by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Charneca da Caparica · Dental clinic",
+    "title": "Your oral health",
+    "titleHighlight": "comes first.",
+    "subtitle": "Dentistry for the whole family, from the youngest to the oldest. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "From prevention to rehabilitation, in one place.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "dental services",
+    "areas": "areas of care",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp"
+  },
+  "why": {
+    "title": "Why MDS Dentaclinic",
+    "subtitle": "Our way of caring, in three ideas.",
+    "items": {
+      "first": {
+        "title": "Everything in one place",
+        "text": "Prevention, treatment, rehabilitation and orthodontics in the same clinic."
+      },
+      "second": {
+        "title": "Attention to each person",
+        "text": "Each person’s oral health, wellbeing and quality of life come first."
+      },
+      "third": {
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email and speak directly with our team."
+      }
+    }
+  },
+  "intro": {
+    "title": "A young team, dedicated to your oral health.",
+    "text": "At MDS Dentaclinic we believe each person’s oral health, wellbeing and quality of life should always come first. Our young team is committed to providing attentive, rigorous oral care.",
+    "director": "Clinical director: Dr. Sandra Neves Coelho",
+    "imageAlt": "MDS Dentaclinic symbol: a tooth with an implant",
+    "cta": "Discover our services"
+  }
+}

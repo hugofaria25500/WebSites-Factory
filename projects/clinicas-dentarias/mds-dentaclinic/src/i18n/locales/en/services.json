@@ -1,0 +1,74 @@
+{
+  "seo": {
+    "title": "Dental services",
+    "description": "Implants, orthodontics, children’s dentistry and more at MDS Dentaclinic, Charneca da Caparica."
+  },
+  "title": "Services",
+  "subtitle": "Dentistry for the whole family.",
+  "items": {
+    "preventiveDentistry": {
+      "title": "Preventive dentistry",
+      "description": "Routine check-ups, oral hygiene and prevention of cavities and gum disease.",
+      "details": "Preventive dentistry aims to avoid problems before they appear. It includes routine check-ups, cleaning and tartar removal, fluoride or sealants when indicated and oral hygiene advice adapted to each person. It suits all ages."
+    },
+    "pediatricDentistry": {
+      "title": "Paediatric dentistry",
+      "description": "Oral health care for babies, children and teenagers.",
+      "details": "Paediatric dentistry looks after the oral health of the youngest. It follows the arrival of teeth, prevents and treats cavities and helps build good hygiene and eating habits. The appointment adapts to the age and pace of each child."
+    },
+    "sportsDentistry": {
+      "title": "Sports dentistry",
+      "description": "Prevention and treatment of oral problems in people who do sport.",
+      "details": "Sports dentistry follows the oral health of people who do sport. It includes assessing risks, advice on mouthguards and treating injuries to the teeth and mouth. It suits athletes of any level, including children and teenagers."
+    },
+    "operativeDentistry": {
+      "title": "Restorative dentistry",
+      "description": "Treatment of cavities and restoration of broken or worn teeth.",
+      "details": "Restorative dentistry treats cavities and repairs broken or worn teeth, with fillings that aim to give the tooth back its shape and function. The dentist first assesses the extent of the problem and explains the options."
+    },
+    "endodontics": {
+      "title": "Endodontics",
+      "description": "Treatment of the inside of the tooth, known as root canal treatment.",
+      "details": "Endodontics treats the inside of the tooth, the pulp, when it is inflamed or infected, in what is known as root canal treatment. The goal is to remove the infection and keep the tooth. It is indicated, for example, for persistent pain or lasting sensitivity."
+    },
+    "periodontology": {
+      "title": "Periodontics",
+      "description": "Prevention and treatment of disease of the gums and supporting bone.",
+      "details": "Periodontics prevents and treats disease of the gums and the bone that supports the teeth, such as gingivitis and periodontitis. Bleeding gums, persistent bad breath or loose teeth are signs that justify an assessment."
+    },
+    "occlusion": {
+      "title": "Occlusion",
+      "description": "Assessment of the bite, teeth grinding and jaw complaints.",
+      "details": "Occlusion looks at how the upper and lower teeth meet and how the jaws work. The appointment assesses complaints such as grinding or clenching, pain or clicking in the joint, and may include a splint."
+    },
+    "implantology": {
+      "title": "Implantology",
+      "description": "Replacement of missing teeth with implants, after an individual assessment.",
+      "details": "Implantology replaces missing teeth with implants, small posts placed in the jawbone that support a crown, bridge or denture. Not everyone can have implants: the dentist first assesses oral health and the bone available and explains the alternatives."
+    },
+    "oralRehabilitation": {
+      "title": "Oral rehabilitation",
+      "description": "Restoring chewing and the smile with crowns, bridges or dentures.",
+      "details": "Oral rehabilitation restores chewing, speech and the smile when teeth are badly damaged or missing. It may combine crowns, bridges, dentures and implants, in a plan set after an individual assessment."
+    },
+    "aesthetics": {
+      "title": "Cosmetic dentistry",
+      "description": "Treatments that improve the colour, shape and harmony of the smile.",
+      "details": "Cosmetic dentistry works on the colour, shape and visual alignment of the teeth, for example with whitening or veneers. An assessment of oral health always comes first, and results vary from person to person."
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Correcting tooth position and bite with braces and appliances.",
+      "details": "Orthodontics corrects the position of the teeth and the way the jaws fit together, using fixed or removable appliances. After an individual assessment, the dentist explains the options and the expected length, which varies from person to person."
+    }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "prevention": "Prevention and children",
+    "treatment": "Treatments",
+    "rehabilitation": "Rehabilitation and cosmetics"
+  },
+  "seoLocation": "in Charneca",
+  "seoSuffix": "MDS Dentaclinic, Charneca da Caparica."
+}

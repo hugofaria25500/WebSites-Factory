@@ -1,0 +1,74 @@
+{
+  "seo": {
+    "title": "Serviços de medicina dentária",
+    "description": "Implantologia, ortodontia, odontopediatria e mais, na MDS Dentaclinic, Charneca da Caparica."
+  },
+  "title": "Serviços",
+  "subtitle": "Medicina dentária para toda a família.",
+  "items": {
+    "preventiveDentistry": {
+      "title": "Medicina dentária preventiva",
+      "description": "Consultas de rotina, higiene oral e prevenção de cáries e doenças das gengivas.",
+      "details": "A medicina dentária preventiva procura evitar problemas antes de surgirem. Inclui consultas de rotina, limpeza e remoção de tártaro, aplicação de flúor ou selantes quando indicado e conselhos de higiene oral adaptados a cada pessoa. É indicada para todas as idades."
+    },
+    "pediatricDentistry": {
+      "title": "Odontopediatria",
+      "description": "Cuidados de saúde oral para bebés, crianças e adolescentes.",
+      "details": "A odontopediatria cuida da saúde oral dos mais novos. Acompanha o nascimento dos dentes, previne e trata cáries e ajuda a criar bons hábitos de higiene e alimentação. A consulta adapta-se à idade e ao ritmo de cada criança."
+    },
+    "sportsDentistry": {
+      "title": "Medicina dentária desportiva",
+      "description": "Prevenção e tratamento de problemas orais em quem pratica desporto.",
+      "details": "A medicina dentária desportiva acompanha a saúde oral de quem pratica desporto. Inclui a avaliação de riscos, o aconselhamento sobre protetores bucais e o tratamento de lesões nos dentes e na boca. É indicada para atletas de qualquer nível, incluindo crianças e jovens."
+    },
+    "operativeDentistry": {
+      "title": "Dentisteria operatória",
+      "description": "Tratamento de cáries e restauração de dentes partidos ou desgastados.",
+      "details": "A dentisteria operatória trata cáries e recupera dentes partidos ou desgastados, com restaurações que procuram devolver a forma e a função ao dente. O médico dentista avalia primeiro a extensão do problema e explica as opções."
+    },
+    "endodontics": {
+      "title": "Endodontia",
+      "description": "Tratamento do interior do dente, conhecido como desvitalização.",
+      "details": "A endodontia trata o interior do dente, a polpa, quando está inflamada ou infetada, no tratamento conhecido como desvitalização. O objetivo é eliminar a infeção e conservar o dente. É indicada, por exemplo, quando há dor persistente ou sensibilidade prolongada."
+    },
+    "periodontology": {
+      "title": "Periodontologia",
+      "description": "Prevenção e tratamento de doenças das gengivas e do osso que suporta os dentes.",
+      "details": "A periodontologia previne e trata doenças das gengivas e do osso que suporta os dentes, como a gengivite e a periodontite. Gengivas que sangram, mau hálito persistente ou dentes a abanar são sinais que justificam uma avaliação."
+    },
+    "occlusion": {
+      "title": "Oclusão",
+      "description": "Avaliação da mordida, do ranger de dentes e das queixas nos maxilares.",
+      "details": "A oclusão estuda a forma como os dentes de cima e de baixo se encontram e como trabalham os maxilares. A consulta avalia queixas como ranger ou apertar os dentes, dor ou estalidos na articulação, e pode incluir uma goteira."
+    },
+    "implantology": {
+      "title": "Implantologia",
+      "description": "Substituição de dentes em falta com implantes, após avaliação individual.",
+      "details": "A implantologia repõe dentes em falta com implantes, pequenas peças colocadas no osso do maxilar que servem de base a uma coroa, ponte ou prótese. Nem todas as pessoas podem fazer implantes: o médico dentista avalia primeiro a saúde da boca e o osso disponível e explica as alternativas."
+    },
+    "oralRehabilitation": {
+      "title": "Reabilitação oral",
+      "description": "Recuperação da mastigação e do sorriso com coroas, pontes ou próteses.",
+      "details": "A reabilitação oral recupera a mastigação, a fala e o sorriso quando há dentes muito danificados ou em falta. Pode combinar coroas, pontes, próteses e implantes, num plano definido depois de uma avaliação individual."
+    },
+    "aesthetics": {
+      "title": "Estética dentária",
+      "description": "Tratamentos que melhoram a cor, a forma e a harmonia do sorriso.",
+      "details": "A estética dentária trata a cor, a forma e o alinhamento visual dos dentes, por exemplo com branqueamento ou facetas. A avaliação da saúde oral vem sempre primeiro, e os resultados variam de pessoa para pessoa."
+    },
+    "orthodontics": {
+      "title": "Ortodontia",
+      "description": "Correção da posição dos dentes e da mordida com aparelhos.",
+      "details": "A ortodontia corrige a posição dos dentes e a forma como os maxilares encaixam, com aparelhos fixos ou removíveis. Depois de uma avaliação individual, o médico dentista explica as opções e a duração prevista, que varia de pessoa para pessoa."
+    }
+  },
+  "backToServices": "Ver todos os serviços",
+  "learnMore": "Saber mais",
+  "categories": {
+    "prevention": "Prevenção e crianças",
+    "treatment": "Tratamentos",
+    "rehabilitation": "Reabilitação e estética"
+  },
+  "seoLocation": "na Charneca",
+  "seoSuffix": "MDS Dentaclinic, Charneca da Caparica."
+}
