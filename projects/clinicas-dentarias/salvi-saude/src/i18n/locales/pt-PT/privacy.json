@@ -32,7 +32,7 @@
     },
     "map": {
       "title": "Mapa",
-      "body": "O mapa só é carregado se clicar em \"Ver mapa\". Nesse momento, o seu navegador liga-se aos servidores da Google, que podem tratar o seu endereço IP e colocar cookies, nos termos da política de privacidade da Google. Se não clicar, nenhum serviço da Google é contactado."
+      "body": "O bloco de contactos mostra um mapa da Google. Quando a página o carrega, o seu navegador liga-se aos servidores da Google, que podem tratar o seu endereço IP e colocar cookies, nos termos da política de privacidade da Google."
     },
     "cookies": {
       "title": "Cookies",

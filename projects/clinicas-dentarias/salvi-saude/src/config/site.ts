@@ -25,7 +25,11 @@ export const site: SiteConfig = {
     city: 'Amora',
     region: 'Setúbal',
     country: 'PT',
-    mapsUrl: 'https://maps.google.com/?q=Salvi-Saúde+Clínica+Médica+e+Dentária+Amora',
+    mapsUrl:
+      'https://www.google.com/maps/place/Salvi+Sa%C3%BAde+-+Cl%C3%ADnica+M%C3%A9dica+e+Dent%C3%A1ria/@38.623474,-9.12963,17.75z/data=!4m6!3m5!1s0xd194a73d40414cb:0x1ce71ca7a0adf7cc!8m2!3d38.6235595!4d-9.1287809!16s%2Fg%2F1tghfdv0',
+    // Coordinates of the Google Maps listing: drive the embedded map and the structured data.
+    latitude: 38.6235595,
+    longitude: -9.1287809,
   },
   openingHours: [
     {

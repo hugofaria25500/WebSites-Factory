@@ -32,7 +32,7 @@
     },
     "map": {
       "title": "Map",
-      "body": "The map only loads if you click \"Show map\". At that moment, your browser connects to Google servers, which may process your IP address and set cookies under Google's privacy policy. If you do not click, no Google service is contacted."
+      "body": "The contact block shows a Google map. When the page loads it, your browser connects to Google servers, which may process your IP address and set cookies under Google's privacy policy."
     },
     "cookies": {
       "title": "Cookies",
