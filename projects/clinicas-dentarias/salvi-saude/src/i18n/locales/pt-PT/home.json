@@ -47,14 +47,5 @@
     "text": "Na Amora, no concelho do Seixal, reunimos num só espaço consultas médicas, medicina dentária, terapias e análises clínicas. O nosso objetivo é que cada pessoa se sinta ouvida, esclarecida e acompanhada.",
     "imageAlt": "Ilustração de uma clínica médica e dentária",
     "cta": "Conhecer os serviços"
-  },
-  "reviews": {
-    "title": "Avaliações no Google",
-    "subtitle": "O que dizem as pessoas que nos visitaram.",
-    "seeAll": "Ver no Google",
-    "rating": "Avaliação: {{rating}} em 5",
-    "count_one": "{{count}} avaliação",
-    "count_other": "{{count}} avaliações",
-    "source": "Google"
   }
 }

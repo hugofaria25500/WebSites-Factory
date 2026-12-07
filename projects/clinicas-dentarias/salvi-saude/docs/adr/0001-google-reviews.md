@@ -1,6 +1,6 @@
 # ADR 0001 — Google reviews through a local script
 
-- **Status:** Accepted
+- **Status:** Superseded by [0003](0003-google-reviews-link.md)
 - **Date:** 2026-12-07
 
 ## Context

@@ -78,7 +78,7 @@ From the sign "Acordos da clínica": Médis, Advance Care, Allianz, Saúde Prime
 
 ## Open questions
 
-- Google reviews: the section is built and reads `src/content/google-reviews.json` (empty, so hidden). To fill it: create a Places API key, put it and the place id in `.env`, run `pnpm reviews:fetch` ([ADR 0001](adr/0001-google-reviews.md)); then check the advertising rules with the client
+- Google reviews: no review cards. The contact block links to the clinic's Google listing ("Ver avaliações no Google") through `site.address.mapsUrl`; replace it with the exact listing link ([ADR 0003](adr/0003-google-reviews-link.md)).
 - Team, agreements, FAQ: removed from the site by decision of the owner (2026-12-06); the template still has them
 - Does the clinic still have a website or domain? (the owner thinks the old site is down)
 - Legal name, NIF, ERS registration, establishment registry and operating licence numbers

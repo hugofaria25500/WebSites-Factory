@@ -5,6 +5,7 @@ import {
   MessageCircleIcon,
   PhoneIcon,
   ClockIcon,
+  StarIcon,
 } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -72,18 +73,26 @@ export function ContactSection() {
               </li>
             ))}
           </ul>
-          {site.contact.whatsapp && (
-            <Button asChild size="lg">
-              <a
-                href={whatsappUrl(site.contact.whatsapp, t('contact.whatsappMessage'))}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <MessageCircleIcon aria-hidden />
-                {t('contact.whatsapp')}
+          <div className="flex flex-wrap gap-3">
+            {site.contact.whatsapp && (
+              <Button asChild size="lg">
+                <a
+                  href={whatsappUrl(site.contact.whatsapp, t('contact.whatsappMessage'))}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MessageCircleIcon aria-hidden />
+                  {t('contact.whatsapp')}
+                </a>
+              </Button>
+            )}
+            <Button asChild size="lg" variant="outline">
+              <a href={site.address.mapsUrl} target="_blank" rel="noopener noreferrer">
+                <StarIcon aria-hidden />
+                {t('contactSection.reviews')}
               </a>
             </Button>
-          )}
+          </div>
         </div>
 
         <div className="flex flex-col gap-6">

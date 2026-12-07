@@ -74,6 +74,7 @@
     "text": "If you have questions about any specialty or service, we are happy to help.",
     "mapTitle": "Where we are",
     "showMap": "Show map",
-    "mapNotice": "Loads Google Maps when you click."
+    "mapNotice": "Loads Google Maps when you click.",
+    "reviews": "See reviews on Google"
   }
 }
