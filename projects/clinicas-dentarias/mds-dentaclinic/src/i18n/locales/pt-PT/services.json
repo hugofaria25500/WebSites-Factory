@@ -1,0 +1,22 @@
+{
+  "seo": {
+    "title": "Serviços",
+    "description": "Todos os serviços da MDS Dentaclinic. Peça informações pelo telefone ou WhatsApp."
+  },
+  "title": "Serviços",
+  "subtitle": "Tudo o que podemos fazer por si.",
+  "items": {
+    "consultation": {
+      "title": "Consulta",
+      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]"
+    },
+    "treatment": {
+      "title": "Tratamento",
+      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]"
+    },
+    "followUp": {
+      "title": "Acompanhamento",
+      "description": "[PLACEHOLDER: descrição do serviço em 1–2 frases, focada no benefício para o cliente]"
+    }
+  }
+}

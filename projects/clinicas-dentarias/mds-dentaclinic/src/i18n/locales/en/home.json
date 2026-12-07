@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "description": "MDS Dentaclinic: quality services with a personal touch. Book by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "[PLACEHOLDER: town]",
+    "title": "Quality services, close to you",
+    "subtitle": "Friendly, professional service. Get in touch and book your visit today."
+  },
+  "services": {
+    "title": "What we do",
+    "subtitle": "Discover our main services.",
+    "seeAll": "See all services"
+  },
+  "testimonials": {
+    "title": "What our clients say",
+    "items": {
+      "first": {
+        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
+        "author": "[PLACEHOLDER: client name]"
+      },
+      "second": {
+        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
+        "author": "[PLACEHOLDER: client name]"
+      },
+      "third": {
+        "quote": "[PLACEHOLDER: real client testimonial, with permission]",
+        "author": "[PLACEHOLDER: client name]"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": {
+      "booking": {
+        "question": "How can I book?",
+        "answer": "Call us or send a WhatsApp message. We reply on the same business day."
+      },
+      "payment": {
+        "question": "Which payment methods do you accept?",
+        "answer": "[PLACEHOLDER: accepted payment methods]"
+      },
+      "parking": {
+        "question": "Is there parking nearby?",
+        "answer": "[PLACEHOLDER: parking and public transport information]"
+      }
+    }
+  },
+  "finalCta": {
+    "title": "Ready to start?",
+    "subtitle": "Get in touch today. We reply quickly."
+  }
+}

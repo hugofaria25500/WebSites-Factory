@@ -1,0 +1,22 @@
+{
+  "seo": {
+    "title": "Services",
+    "description": "All services from MDS Dentaclinic. Ask for information by phone or WhatsApp."
+  },
+  "title": "Services",
+  "subtitle": "Everything we can do for you.",
+  "items": {
+    "consultation": {
+      "title": "Consultation",
+      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+    },
+    "treatment": {
+      "title": "Treatment",
+      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+    },
+    "followUp": {
+      "title": "Follow-up",
+      "description": "[PLACEHOLDER: service description in 1–2 sentences, focused on the client's benefit]"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "description": "MDS Dentaclinic: serviços de qualidade com atendimento próximo. Marque pelo telefone ou WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "[PLACEHOLDER: localidade]",
+    "title": "Serviços de qualidade, perto de si",
+    "subtitle": "Atendimento próximo e profissional. Fale connosco e marque já a sua visita."
+  },
+  "services": {
+    "title": "O que fazemos",
+    "subtitle": "Conheça os nossos principais serviços.",
+    "seeAll": "Ver todos os serviços"
+  },
+  "testimonials": {
+    "title": "O que dizem os nossos clientes",
+    "items": {
+      "first": {
+        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
+        "author": "[PLACEHOLDER: nome do cliente]"
+      },
+      "second": {
+        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
+        "author": "[PLACEHOLDER: nome do cliente]"
+      },
+      "third": {
+        "quote": "[PLACEHOLDER: testemunho real de um cliente, com autorização]",
+        "author": "[PLACEHOLDER: nome do cliente]"
+      }
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": {
+      "booking": {
+        "question": "Como posso marcar?",
+        "answer": "Ligue-nos ou envie mensagem por WhatsApp. Respondemos no próprio dia útil."
+      },
+      "payment": {
+        "question": "Que formas de pagamento aceitam?",
+        "answer": "[PLACEHOLDER: formas de pagamento aceites]"
+      },
+      "parking": {
+        "question": "Há estacionamento perto?",
+        "answer": "[PLACEHOLDER: informação sobre estacionamento e transportes]"
+      }
+    }
+  },
+  "finalCta": {
+    "title": "Pronto para começar?",
+    "subtitle": "Fale connosco hoje. Respondemos rapidamente."
+  }
+}
