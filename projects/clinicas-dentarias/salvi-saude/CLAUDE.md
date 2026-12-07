@@ -38,7 +38,6 @@ the repo root (`/CLAUDE.md`, `/.claude/`, `/docs/`).
 | Lint, types, format   | `pnpm lint && pnpm typecheck && pnpm format:check`          |
 | Production build      | `pnpm build` → `dist/`                                      |
 | E2E (build + preview) | `pnpm e2e` (once: `pnpm e2e:install`)                       |
-| Google reviews        | `pnpm reviews:find "<name town>"` then `pnpm reviews:fetch` (needs `.env`, [ADR 0001](docs/adr/0001-google-reviews.md)) |
 | Client preview        | `pnpm deploy:preview` → Cloudflare Pages (`/preview` skill) |
 | Production            | Upload `dist/` to Hostinger (`/launch` skill)               |
 

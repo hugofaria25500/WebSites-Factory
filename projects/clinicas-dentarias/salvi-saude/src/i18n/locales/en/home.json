@@ -47,14 +47,5 @@
     "text": "In Amora, in the municipality of Seixal, we bring medical appointments, dental medicine, therapies and clinical analyses together in one place. Our aim is for every person to feel heard, informed and looked after.",
     "imageAlt": "Illustration of a medical and dental clinic",
     "cta": "Discover our services"
-  },
-  "reviews": {
-    "title": "Google reviews",
-    "subtitle": "What people who visited us say.",
-    "seeAll": "See on Google",
-    "rating": "Rating: {{rating}} out of 5",
-    "count_one": "{{count}} review",
-    "count_other": "{{count}} reviews",
-    "source": "Google"
   }
 }
