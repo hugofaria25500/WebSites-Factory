@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentist in Montijo",
+    "description": "Dental clinic in Montijo, on Rua Joaquim Serra. Book by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Montijo · Dental Medicine",
+    "title": "We look after",
+    "titleHighlight": "your smile.",
+    "subtitle": "From children’s teeth to rehabilitation with implants. Get in touch and book your visit.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "For all ages, from prevention to rehabilitation.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "services available",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp",
+    "lateValue": "Until {{time}}",
+    "late": "Monday to Friday"
+  },
+  "why": {
+    "title": "Why our clinic",
+    "subtitle": "The way we care, in three ideas.",
+    "items": {
+      "first": {
+        "title": "Several areas in one place",
+        "text": "From children’s dentistry to implants, without changing clinics."
+      },
+      "second": {
+        "title": "We explain each step",
+        "text": "You learn the options before deciding."
+      },
+      "third": {
+        "title": "Open into the evening",
+        "text": "Open until 8 pm on weekdays, by appointment."
+      }
+    }
+  },
+  "intro": {
+    "title": "Caring for you, step by step.",
+    "text": "We start by listening. We assess your oral health, explain what we found and agree the next steps with you.",
+    "imageAlt": "The clinic’s symbol",
+    "cta": "Discover our services"
+  }
+}

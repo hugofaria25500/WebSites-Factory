@@ -18,3 +18,4 @@ Status: `Draft` → `In preview` → `Live` (→ `Archived`).
 | clinicas-dentarias | [dl-clinica-dentaria](clinicas-dentarias/dl-clinica-dentaria/) | website | Draft | — | — |
 | clinicas-dentarias | [centro-tecnico-dentario](clinicas-dentarias/centro-tecnico-dentario/) | website | Draft | — | — |
 | clinicas-dentarias | [espaco-oral-face](clinicas-dentarias/espaco-oral-face/) | website | Draft | — | — |
+| clinicas-dentarias | [clinica-dentaria-montijo](clinicas-dentarias/clinica-dentaria-montijo/) | website | Draft | — | — |

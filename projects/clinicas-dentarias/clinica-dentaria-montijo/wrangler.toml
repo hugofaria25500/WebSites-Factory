@@ -1,0 +1,4 @@
+# Cloudflare Pages: client previews only (`pnpm deploy:preview`). Production is on Hostinger.
+# The name becomes the preview URL: https://<name>.pages.dev
+name = "clinicas-dentarias-clinica-dentaria-montijo"
+pages_build_output_dir = "dist"
