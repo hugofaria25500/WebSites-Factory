@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentist in Santana, Sesimbra",
+    "description": "Dental and facial aesthetics clinic in Santana, Sesimbra. Book by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Santana · Sesimbra",
+    "title": "Your smile,",
+    "titleHighlight": "in harmony with your face.",
+    "subtitle": "Dentistry and facial aesthetics, with imaging and 3D scanning in the clinic.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "From prevention to rehabilitation, plus facial aesthetics.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "services available",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp",
+    "team": "dentists"
+  },
+  "why": {
+    "title": "Why Espaço Oral Face",
+    "subtitle": "Three things you find at the clinic.",
+    "items": {
+      "first": {
+        "title": "Many areas in one place",
+        "text": "From restorations to implants, from orthodontics to facial harmonisation."
+      },
+      "second": {
+        "title": "Individual care",
+        "text": "Each person is assessed and learns the options before deciding."
+      },
+      "third": {
+        "title": "Digital in-house",
+        "text": "Digital radiology and 3D scanning with Primescan."
+      }
+    }
+  },
+  "intro": {
+    "title": "Health, aesthetics and well-being.",
+    "text": "We work with personalised approaches: we listen, assess and explain, caring for oral health and respecting the natural beauty of each face.",
+    "imageAlt": "The clinic team looking at a panoramic X-ray",
+    "director": "Clinical director: Dr. Maycon Braz Fabricante, OMD licence no. 12337.",
+    "cta": "Meet the team"
+  }
+}

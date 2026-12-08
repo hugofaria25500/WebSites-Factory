@@ -1,0 +1,69 @@
+{
+  "seo": {
+    "title": "Dental treatments in Sesimbra",
+    "description": "Restorative dentistry, implants, orthodontics, children’s dentistry, facial harmonisation and imaging."
+  },
+  "title": "Services",
+  "subtitle": "Dentistry, facial aesthetics and imaging in one place.",
+  "items": {
+    "operativeDentistry": {
+      "title": "Restorative dentistry",
+      "description": "Repair of teeth with decay or fractures.",
+      "details": "Restorative dentistry rebuilds the shape of teeth damaged by decay or fractures. After assessing the extent of the problem, the dentist explains the restoration options."
+    },
+    "cosmeticDentistry": {
+      "title": "Cosmetic dentistry",
+      "description": "Treatments focused on the look of your teeth and smile.",
+      "details": "Cosmetic dentistry focuses on the appearance of the teeth, looking for a more harmonious smile. What suits each case depends on an individual assessment."
+    },
+    "implantology": {
+      "title": "Implant dentistry",
+      "description": "Replacing the roots of missing teeth with implants.",
+      "details": "Implant dentistry replaces the roots of missing teeth with implants that support artificial teeth. Suitability depends on each person’s oral and general health and is assessed in a visit."
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Correcting the position of teeth and jaws.",
+      "details": "Orthodontics corrects badly positioned teeth and jaws. Prevention starts early, in children’s dentistry visits, and adults can also be treated after an assessment."
+    },
+    "endodontics": {
+      "title": "Endodontics",
+      "description": "Treatment of the inside of the tooth, known as root canal.",
+      "details": "Endodontics treats the dental pulp, inside the tooth, and the tissues around the root. Known as root canal treatment, it aims to keep the tooth."
+    },
+    "paediatricDentistry": {
+      "title": "Children’s dentistry",
+      "description": "Oral health care for children and teenagers.",
+      "details": "Children’s dentistry follows the oral health of children and teenagers, in baby and permanent teeth, with prevention and advice for parents."
+    },
+    "prosthodontics": {
+      "title": "Prosthodontics",
+      "description": "Fixed or removable prostheses for missing teeth.",
+      "details": "Prosthodontics replaces lost teeth to help you chew and smile. Prostheses can be fixed or removable, complete or partial, supported by teeth or implants."
+    },
+    "facialHarmonization": {
+      "title": "Facial harmonisation",
+      "description": "Procedures for the aesthetic and functional balance of the face.",
+      "details": "Facial harmonisation brings together procedures that look for aesthetic and functional balance of the facial features. Every procedure starts with an individual assessment explaining options and aftercare."
+    },
+    "imaging": {
+      "title": "Dental imaging",
+      "description": "Digital radiology, panoramic and periapical X-rays.",
+      "details": "The clinic offers digital radiology, panoramic X-rays, which give an overview of both dental arches, and periapical X-rays, which show the roots and surrounding structures in detail. They support diagnosis."
+    },
+    "intraoralScan": {
+      "title": "3D scanning",
+      "description": "3D images of the mouth with Primescan, without traditional moulds.",
+      "details": "Primescan is a device that captures detailed 3D images of the mouth. It replaces traditional moulds with a scan, a quicker and more comfortable process."
+    }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "dental": "Dentistry",
+    "face": "Facial aesthetics",
+    "technology": "Imaging and 3D scanning"
+  },
+  "seoLocation": "in Sesimbra",
+  "seoSuffix": "Santana, Sesimbra."
+}

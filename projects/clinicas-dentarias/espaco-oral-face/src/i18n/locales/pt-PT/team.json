@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Equipa em Santana, Sesimbra",
+    "description": "A equipa do Espaço Oral Face em Santana, Sesimbra: médicos dentistas, com cédula profissional, e apoio."
+  },
+  "title": "A nossa equipa",
+  "subtitle": "As pessoas que o recebem e acompanham.",
+  "dentists": "Médicos dentistas",
+  "staff": "Receção e apoio clínico",
+  "licence": "Cédula OMD n.º {{number}}",
+  "members": {
+    "maycon": {
+      "role": "Médico dentista · Diretor clínico",
+      "areas": "Implantologia, cirurgia oral e reabilitação oral"
+    },
+    "karyne": {
+      "role": "Médica dentista",
+      "areas": "Ortodontia e ortopedia facial, odontopediatria, radiologia e clínica geral"
+    },
+    "patricia": {
+      "role": "Médica dentista",
+      "areas": "Harmonização facial"
+    },
+    "diogo": {
+      "role": "Médico dentista",
+      "areas": "Endodontia"
+    },
+    "mafalda": {
+      "role": "Médica dentista",
+      "areas": "Clínica geral"
+    },
+    "anne": {
+      "role": "Receção e gestão da clínica"
+    },
+    "elena": {
+      "role": "Assistente dentária"
+    },
+    "beatriz": {
+      "role": "Esterilização de equipamentos"
+    }
+  }
+}
