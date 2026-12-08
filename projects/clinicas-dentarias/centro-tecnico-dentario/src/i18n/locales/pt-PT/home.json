@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentista na Charneca da Caparica",
+    "description": "Centro Técnico Dentário, na Charneca da Caparica. Marque por telefone ou WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Charneca da Caparica · Clínica dentária",
+    "title": "Dentes, próteses",
+    "titleHighlight": "e saúde num só sítio.",
+    "subtitle": "Medicina dentária e fabrico de próteses dentárias. Fale connosco e marque a sua consulta.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
+  },
+  "services": {
+    "title": "Os nossos serviços",
+    "subtitle": "Medicina dentária, próteses e outras áreas de saúde.",
+    "seeAll": "Ver todos os serviços"
+  },
+  "trust": {
+    "label": "Em resumo",
+    "services": "serviços disponíveis",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp",
+    "labValue": "Próteses",
+    "lab": "com fabrico de próteses dentárias"
+  },
+  "why": {
+    "title": "Porquê o Centro Técnico Dentário",
+    "subtitle": "A nossa forma de cuidar, em três ideias.",
+    "items": {
+      "first": {
+        "title": "Fabrico de próteses",
+        "text": "Medicina dentária e fabrico de próteses no mesmo centro."
+      },
+      "second": {
+        "title": "Explicamos cada passo",
+        "text": "Fica a conhecer as opções antes de decidir."
+      },
+      "third": {
+        "title": "Marcação simples",
+        "text": "Marque por telefone, WhatsApp ou email."
+      }
+    }
+  },
+  "intro": {
+    "title": "Cuidar de si, passo a passo.",
+    "text": "Começamos por ouvir. Avaliamos a sua saúde oral, explicamos o que encontrámos e combinamos consigo os próximos passos.",
+    "imageAlt": "Um dente a sorrir, rodeado pelas áreas da clínica",
+    "cta": "Conhecer os serviços"
+  }
+}

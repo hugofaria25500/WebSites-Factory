@@ -1,0 +1,190 @@
+/*
+ * Design system tokens — the ONLY place for colors, fonts and radius.
+ * Rebrand the site by changing the values below (see .claude/rules/frontend-styling.md).
+ * Components use semantic names (bg-primary, text-muted-foreground), never raw colors.
+ *
+ * Palette: white + a deep violet (chosen by us: the clinic has no logo yet). Values are OKLCH; every pair
+ * (x / x-foreground) must meet WCAG AA contrast (≥ 4.5:1). Light theme only (ADR 0007).
+ */
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+@import '@fontsource-variable/inter';
+
+/* No dark theme on websites. The variant is still bound to a `.dark` class (never set) so that
+   the `dark:` classes inside shadcn/ui components don't follow the visitor's OS setting. */
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-star: var(--star);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.5);
+}
+
+:root {
+  --radius: 1rem;
+
+  --background: oklch(0.993 0.004 290);
+  --foreground: oklch(0.23 0.04 285);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.23 0.04 285);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.23 0.04 285);
+
+  --primary: oklch(0.45 0.13 288); /* deep violet */
+  --primary-foreground: oklch(0.99 0.003 290);
+  --secondary: oklch(0.962 0.016 290);
+  --secondary-foreground: oklch(0.23 0.04 285);
+  --muted: oklch(0.962 0.016 290);
+  --muted-foreground: oklch(0.46 0.04 285);
+  --accent: oklch(0.95 0.025 290);
+  --accent-foreground: oklch(0.23 0.04 285);
+
+  --highlight: oklch(0.86 0.07 295); /* soft lilac: on dark backgrounds and decoration */
+  --star: oklch(0.8 0.16 85);
+  --destructive: oklch(0.577 0.245 27.325); /* red-600 */
+  --destructive-foreground: oklch(0.985 0 0);
+
+  --border: oklch(0.915 0.02 290);
+  --input: oklch(0.915 0.02 290);
+  --ring: oklch(0.6 0.13 290);
+}
+
+/* Slow, decorative motion. Every use is wrapped in motion-safe: so it stops for visitors who ask for less motion. */
+@theme {
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 11s ease-in-out infinite reverse;
+  --animate-drift: drift 18s ease-in-out infinite;
+  --animate-drift-b: drift 24s ease-in-out -8s infinite reverse;
+  --animate-drift-c: drift 30s ease-in-out -15s infinite;
+  --animate-rise-a: rise 14s linear infinite;
+  --animate-rise-b: rise 19s linear -6s infinite;
+  --animate-rise-c: rise 24s linear -12s infinite;
+  --animate-ring: ring 6s ease-out infinite;
+
+  --animate-orbit: spin 40s linear infinite;
+  --animate-orbit-back: spin 40s linear infinite reverse;
+  --animate-beat: beat 3s ease-in-out infinite;
+
+  @keyframes beat {
+    0%,
+    30%,
+    100% {
+      transform: scale(1);
+    }
+    10%,
+    20% {
+      transform: scale(1.08);
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-0.75rem);
+    }
+  }
+  @keyframes rise {
+    0% {
+      transform: translateY(2rem) rotate(-10deg);
+      opacity: 0;
+    }
+    15%,
+    85% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-34rem) rotate(10deg);
+      opacity: 0;
+    }
+  }
+  @keyframes ring {
+    0% {
+      transform: scale(0.6);
+      opacity: 0.6;
+    }
+    100% {
+      transform: scale(1.6);
+      opacity: 0;
+    }
+  }
+  @keyframes drift {
+    0%,
+    100% {
+      transform: translate(0, 0) scale(1);
+    }
+    50% {
+      transform: translate(2rem, -1.5rem) scale(1.08);
+    }
+  }
+}
+
+/* Static summary that plugins/prerender.ts puts inside #root: shown until React takes over. */
+.prerender-shell {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 6rem 1rem;
+  color: var(--foreground);
+}
+.prerender-shell h1 {
+  font-size: 2.25rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.prerender-shell p,
+.prerender-shell address {
+  margin-top: 1rem;
+  color: var(--muted-foreground);
+  font-style: normal;
+}
+.prerender-shell ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 2rem;
+  list-style: none;
+  padding: 0;
+}
+.prerender-shell a {
+  color: var(--primary);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply scroll-smooth font-sans antialiased motion-reduce:scroll-auto;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

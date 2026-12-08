@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentist in Charneca da Caparica",
+    "description": "Centro Técnico Dentário, in Charneca da Caparica. Book by phone or WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Charneca da Caparica · Dental clinic",
+    "title": "Teeth, prostheses",
+    "titleHighlight": "and health in one place.",
+    "subtitle": "Dentistry and dental prosthesis making. Get in touch and book your appointment.",
+    "book": "Book an appointment",
+    "seeServices": "See services"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "Dentistry, prostheses and other health services.",
+    "seeAll": "See all services"
+  },
+  "trust": {
+    "label": "At a glance",
+    "services": "services available",
+    "place": "Come and visit us",
+    "bookingValue": "Book now",
+    "booking": "By phone or WhatsApp",
+    "labValue": "Prostheses",
+    "lab": "we make dental prostheses"
+  },
+  "why": {
+    "title": "Why Centro Técnico Dentário",
+    "subtitle": "Our way of caring, in three ideas.",
+    "items": {
+      "first": {
+        "title": "Prosthesis making",
+        "text": "Dentistry and prosthesis making in the same centre."
+      },
+      "second": {
+        "title": "Every step explained",
+        "text": "You know your options before deciding."
+      },
+      "third": {
+        "title": "Easy booking",
+        "text": "Book by phone, WhatsApp or email."
+      }
+    }
+  },
+  "intro": {
+    "title": "Caring for you, step by step.",
+    "text": "We start by listening. We assess your oral health, explain what we found and agree the next steps with you.",
+    "imageAlt": "A smiling tooth surrounded by the areas of the clinic",
+    "cta": "Discover our services"
+  }
+}

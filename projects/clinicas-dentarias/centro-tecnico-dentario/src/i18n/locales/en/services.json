@@ -1,0 +1,74 @@
+{
+  "seo": {
+    "title": "Dental services",
+    "description": "Dentistry, prostheses, tests, physiotherapy and psychology in Charneca da Caparica."
+  },
+  "title": "Services",
+  "subtitle": "Dentistry, prostheses and other health services.",
+  "items": {
+    "generalDentistry": {
+      "title": "General dentistry",
+      "description": "Assessment, prevention and follow-up of your oral health.",
+      "details": "A general dentistry appointment checks the health of your teeth, gums and mouth. It helps prevent problems, spot them early and agree the next steps, with each option clearly explained."
+    },
+    "hygiene": {
+      "title": "Oral hygiene",
+      "description": "Cleaning, tartar removal and advice for looking after your teeth at home.",
+      "details": "An oral hygiene appointment removes plaque and tartar and helps prevent cavities and gum disease. It includes brushing and interdental cleaning advice suited to each person."
+    },
+    "operativeDentistry": {
+      "title": "Restorative dentistry",
+      "description": "Treatment of cavities and restoration of broken or worn teeth.",
+      "details": "Restorative dentistry treats cavities and repairs broken or worn teeth, with fillings that aim to give the tooth back its shape and function. The dentist first assesses the extent of the problem and explains the options."
+    },
+    "endodontics": {
+      "title": "Endodontics",
+      "description": "Treatment of the inside of the tooth, known as root canal treatment.",
+      "details": "Endodontics treats the inside of the tooth, the pulp, when it is inflamed or infected, in what is known as root canal treatment. The goal is to remove the infection and keep the tooth. It is indicated, for example, for persistent pain or lasting sensitivity."
+    },
+    "periodontology": {
+      "title": "Periodontics",
+      "description": "Prevention and treatment of disease of the gums and supporting bone.",
+      "details": "Periodontics prevents and treats disease of the gums and the bone that supports the teeth, such as gingivitis and periodontitis. Bleeding gums, persistent bad breath or loose teeth are signs that justify an assessment."
+    },
+    "oralSurgery": {
+      "title": "Oral surgery",
+      "description": "Extractions and other minor mouth surgery, after an individual assessment.",
+      "details": "Oral surgery covers situations that need an intervention in the mouth, such as removing teeth, including wisdom teeth. Before any surgery the dentist assesses the case, explains the procedure and the care needed afterwards."
+    },
+    "dentalProsthesis": {
+      "title": "Dentures and prostheses",
+      "description": "Replacing missing teeth with fixed or removable prostheses.",
+      "details": "Dental prostheses replace missing or badly damaged teeth, to help you chew, speak and smile. They can be fixed or removable. The choice depends on an individual assessment, where the alternatives are explained."
+    },
+    "clinicalTests": {
+      "title": "Clinical tests",
+      "description": "Clinical tests: contact us to find out how to book.",
+      "details": "Clinical tests help assess your health, for example before some treatments. Contact us to find out which tests are available, how to book and what preparation is needed."
+    },
+    "electrocardiogram": {
+      "title": "Electrocardiogram",
+      "description": "A test that records the electrical activity of the heart.",
+      "details": "An electrocardiogram records the electrical activity of the heart. It is quick and painless, and is done when there is an indication for it. Contact us to find out how to book."
+    },
+    "physiotherapy": {
+      "title": "Physiotherapy",
+      "description": "Assessment and follow-up of movement and physical function.",
+      "details": "Physiotherapy assesses and follows up problems of movement, strength and mobility. The plan depends on an individual assessment. Contact us to find out how to book."
+    },
+    "psychology": {
+      "title": "Psychology",
+      "description": "Psychology appointments, by booking.",
+      "details": "Psychology appointments are a space for assessment and follow-up, suited to each person. Contact us to find out how to book."
+    }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "dental": "Dentistry",
+    "prosthesis": "Dental prostheses",
+    "health": "Other health services"
+  },
+  "seoLocation": "in Charneca",
+  "seoSuffix": "Charneca da Caparica."
+}
