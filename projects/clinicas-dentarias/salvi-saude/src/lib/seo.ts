@@ -7,9 +7,9 @@ export function absoluteUrl(siteUrl: string, path: string): string {
   return new URL(path, `${siteUrl}/`).toString();
 }
 
-/** Page title as shown in the browser tab and Google: "Serviços | Empresa". Home: just the name. */
+/** Page title as shown in the browser tab and Google, name first: "Empresa | Serviços". */
 export function pageTitle(siteName: string, title?: string): string {
-  return title ? `${title} | ${siteName}` : siteName;
+  return title ? `${siteName} | ${title}` : siteName;
 }
 
 /** sitemap.xml listing the pages marked `isInSitemap`. */

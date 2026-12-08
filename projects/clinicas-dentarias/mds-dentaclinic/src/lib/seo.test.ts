@@ -21,7 +21,7 @@ describe('seo', () => {
   });
 
   it('adds the site name to page titles, except on the home page', () => {
-    expect(pageTitle('Clínica', 'Serviços')).toBe('Serviços | Clínica');
+    expect(pageTitle('Clínica', 'Serviços')).toBe('Clínica | Serviços');
     expect(pageTitle('Clínica')).toBe('Clínica');
   });
 
@@ -72,7 +72,7 @@ describe('seo', () => {
 
 describe('seo of a single page', () => {
   const page = {
-    title: 'Endodontia na Charneca | MDS Dentaclinic',
+    title: 'MDS Dentaclinic | Endodontia na Charneca',
     description: 'Consultas de endodontia.',
     path: '/servicos/endodontia',
   };
@@ -83,7 +83,7 @@ describe('seo of a single page', () => {
       jsonLd: [buildBreadcrumbJsonLd(site, [{ name: 'Início', path: '/' }])],
     });
 
-    expect(tags).toContain('<title>Endodontia na Charneca | MDS Dentaclinic</title>');
+    expect(tags).toContain('<title>MDS Dentaclinic | Endodontia na Charneca</title>');
     expect(tags).toContain(
       '<link rel="canonical" href="https://www.example.pt/servicos/endodontia" />',
     );
