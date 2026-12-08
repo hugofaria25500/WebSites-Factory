@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Dentista em Santana, Sesimbra",
+    "description": "Clínica de medicina dentária e estética facial em Santana, Sesimbra. Marque por telefone ou WhatsApp."
+  },
+  "hero": {
+    "eyebrow": "Santana · Sesimbra",
+    "title": "O seu sorriso,",
+    "titleHighlight": "em harmonia com o rosto.",
+    "subtitle": "Medicina dentária e estética facial, com imagiologia e digitalização 3D na própria clínica.",
+    "book": "Marcar consulta",
+    "seeServices": "Ver serviços"
+  },
+  "services": {
+    "title": "Os nossos serviços",
+    "subtitle": "Da prevenção à reabilitação, e também estética facial.",
+    "seeAll": "Ver todos os serviços"
+  },
+  "trust": {
+    "label": "Em resumo",
+    "services": "serviços disponíveis",
+    "place": "Venha visitar-nos",
+    "bookingValue": "Marque já",
+    "booking": "Por telefone ou WhatsApp",
+    "team": "médicos dentistas"
+  },
+  "why": {
+    "title": "Porquê o Espaço Oral Face",
+    "subtitle": "Três coisas que encontra na clínica.",
+    "items": {
+      "first": {
+        "title": "Várias áreas num só espaço",
+        "text": "Da dentisteria aos implantes, da ortodontia à harmonização facial."
+      },
+      "second": {
+        "title": "Cuidado individual",
+        "text": "Cada pessoa é avaliada e fica a conhecer as opções antes de decidir."
+      },
+      "third": {
+        "title": "Digital na clínica",
+        "text": "Radiologia digital e digitalização 3D com o Primescan."
+      }
+    }
+  },
+  "intro": {
+    "title": "Saúde, estética e bem-estar.",
+    "text": "Trabalhamos com abordagens personalizadas: ouvimos, avaliamos e explicamos, para cuidar da saúde oral e respeitar a beleza natural de cada rosto.",
+    "imageAlt": "A equipa da clínica a analisar um raio-x panorâmico",
+    "director": "Direção clínica: Dr. Maycon Braz Fabricante, cédula OMD n.º 12337.",
+    "cta": "Conhecer a equipa"
+  }
+}

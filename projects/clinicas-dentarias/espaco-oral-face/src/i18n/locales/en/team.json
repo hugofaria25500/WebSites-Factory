@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Our team in Santana, Sesimbra",
+    "description": "The Espaço Oral Face team in Santana, Sesimbra: dentists, with their licence numbers, and support staff."
+  },
+  "title": "Our team",
+  "subtitle": "The people who welcome and look after you.",
+  "dentists": "Dentists",
+  "staff": "Reception and clinical support",
+  "licence": "OMD licence no. {{number}}",
+  "members": {
+    "maycon": {
+      "role": "Dentist · Clinical director",
+      "areas": "Implants, oral surgery and oral rehabilitation"
+    },
+    "karyne": {
+      "role": "Dentist",
+      "areas": "Orthodontics and facial orthopaedics, children’s dentistry, radiology and general practice"
+    },
+    "patricia": {
+      "role": "Dentist",
+      "areas": "Facial harmonisation"
+    },
+    "diogo": {
+      "role": "Dentist",
+      "areas": "Endodontics"
+    },
+    "mafalda": {
+      "role": "Dentist",
+      "areas": "General practice"
+    },
+    "anne": {
+      "role": "Reception and clinic management"
+    },
+    "elena": {
+      "role": "Dental assistant"
+    },
+    "beatriz": {
+      "role": "Equipment sterilisation"
+    }
+  }
+}

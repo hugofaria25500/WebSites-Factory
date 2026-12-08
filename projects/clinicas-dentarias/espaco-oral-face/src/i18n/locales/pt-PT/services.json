@@ -1,0 +1,69 @@
+{
+  "seo": {
+    "title": "Tratamentos dentários em Sesimbra",
+    "description": "Dentisteria, implantologia, ortodontia, odontopediatria, harmonização facial e imagiologia em Santana."
+  },
+  "title": "Serviços",
+  "subtitle": "Medicina dentária, estética facial e imagiologia no mesmo espaço.",
+  "items": {
+    "operativeDentistry": {
+      "title": "Dentisteria",
+      "description": "Recuperação de dentes com cáries ou fraturas.",
+      "details": "A dentisteria restabelece a forma dos dentes comprometida por lesões de cárie ou fraturas. Depois de avaliar a extensão do problema, o médico dentista explica as opções de restauração."
+    },
+    "cosmeticDentistry": {
+      "title": "Dentisteria estética",
+      "description": "Tratamentos focados na aparência dos dentes e do sorriso.",
+      "details": "A dentisteria estética tem como foco a aparência dos dentes, à procura de um sorriso mais harmonioso. O que é adequado em cada caso depende de uma avaliação individual."
+    },
+    "implantology": {
+      "title": "Implantologia",
+      "description": "Substituição das raízes de dentes em falta com implantes.",
+      "details": "A implantologia substitui as raízes dos dentes em falta por implantes, que servem de apoio a dentes artificiais. A indicação depende da saúde oral e geral de cada pessoa e é avaliada em consulta."
+    },
+    "orthodontics": {
+      "title": "Ortodontia",
+      "description": "Correção da posição dos dentes e dos maxilares.",
+      "details": "A ortodontia corrige más posições dos dentes e dos maxilares. A prevenção começa cedo, nas consultas de odontopediatria, mas o tratamento também é possível em adultos, após avaliação."
+    },
+    "endodontics": {
+      "title": "Endodontia",
+      "description": "Tratamento do interior do dente, conhecido como desvitalização.",
+      "details": "A endodontia trata a polpa dentária, no interior do dente, e os tecidos à volta da raiz. É o tratamento conhecido como desvitalização e procura conservar o dente."
+    },
+    "paediatricDentistry": {
+      "title": "Odontopediatria",
+      "description": "Cuidados de saúde oral para crianças e adolescentes.",
+      "details": "A odontopediatria acompanha a saúde oral de crianças e adolescentes, nos dentes de leite e nos definitivos, com prevenção e conselhos para os pais."
+    },
+    "prosthodontics": {
+      "title": "Prostodontia",
+      "description": "Próteses fixas ou removíveis para dentes em falta.",
+      "details": "A prostodontia substitui dentes perdidos, para ajudar a mastigar e a sorrir. As próteses podem ser fixas ou removíveis, totais ou parciais, apoiadas em dentes ou em implantes."
+    },
+    "facialHarmonization": {
+      "title": "Harmonização facial",
+      "description": "Procedimentos para o equilíbrio estético e funcional do rosto.",
+      "details": "A harmonização facial reúne procedimentos que procuram o equilíbrio estético e funcional dos traços do rosto. Antes de qualquer procedimento há uma avaliação individual, com explicação das opções e dos cuidados."
+    },
+    "imaging": {
+      "title": "Imagiologia",
+      "description": "Radiologia digital, ortopantomografia e raio-x periapical.",
+      "details": "Na clínica faz radiologia digital, ortopantomografia, que dá uma vista geral das arcadas dentárias, e raio-x periapical, que mostra em detalhe as raízes e as estruturas à volta. São exames que apoiam o diagnóstico."
+    },
+    "intraoralScan": {
+      "title": "Digitalização 3D",
+      "description": "Imagens 3D da boca com o Primescan, sem moldes tradicionais.",
+      "details": "O Primescan é um equipamento que capta imagens 3D detalhadas da boca. Substitui os moldes tradicionais por uma digitalização, um processo mais rápido e mais confortável."
+    }
+  },
+  "backToServices": "Ver todos os serviços",
+  "learnMore": "Saber mais",
+  "categories": {
+    "dental": "Medicina Dentária",
+    "face": "Estética facial",
+    "technology": "Imagiologia e digitalização 3D"
+  },
+  "seoLocation": "em Sesimbra",
+  "seoSuffix": "Santana, Sesimbra."
+}

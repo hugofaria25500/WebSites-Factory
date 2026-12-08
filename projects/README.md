@@ -17,3 +17,4 @@ Status: `Draft` → `In preview` → `Live` (→ `Archived`).
 | clinicas-dentarias | [clinica-do-campo](clinicas-dentarias/clinica-do-campo/) | website | Draft | — | — |
 | clinicas-dentarias | [dl-clinica-dentaria](clinicas-dentarias/dl-clinica-dentaria/) | website | Draft | — | — |
 | clinicas-dentarias | [centro-tecnico-dentario](clinicas-dentarias/centro-tecnico-dentario/) | website | Draft | — | — |
+| clinicas-dentarias | [espaco-oral-face](clinicas-dentarias/espaco-oral-face/) | website | Draft | — | — |
