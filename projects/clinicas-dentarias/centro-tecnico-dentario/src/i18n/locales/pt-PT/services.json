@@ -1,0 +1,74 @@
+{
+  "seo": {
+    "title": "Serviços de medicina dentária",
+    "description": "Medicina dentária, próteses, análises, fisioterapia e psicologia na Charneca da Caparica."
+  },
+  "title": "Serviços",
+  "subtitle": "Medicina dentária, próteses e outras áreas de saúde.",
+  "items": {
+    "generalDentistry": {
+      "title": "Medicina dentária",
+      "description": "Consultas de avaliação, prevenção e acompanhamento da saúde oral.",
+      "details": "A consulta de medicina dentária avalia a saúde dos dentes, das gengivas e da boca. Serve para prevenir problemas, identificá-los cedo e definir os próximos passos, com explicações claras sobre cada opção."
+    },
+    "hygiene": {
+      "title": "Higiene oral",
+      "description": "Limpeza, remoção de tártaro e conselhos para cuidar dos dentes em casa.",
+      "details": "A consulta de higiene oral remove placa bacteriana e tártaro e ajuda a prevenir cáries e doenças das gengivas. Inclui conselhos de escovagem e higiene entre os dentes, adaptados a cada pessoa."
+    },
+    "operativeDentistry": {
+      "title": "Dentisteria",
+      "description": "Tratamento de cáries e restauração de dentes partidos ou desgastados.",
+      "details": "A dentisteria operatória trata cáries e recupera dentes partidos ou desgastados, com restaurações que procuram devolver a forma e a função ao dente. O médico dentista avalia primeiro a extensão do problema e explica as opções."
+    },
+    "endodontics": {
+      "title": "Endodontia",
+      "description": "Tratamento do interior do dente, conhecido como desvitalização.",
+      "details": "A endodontia trata o interior do dente, a polpa, quando está inflamada ou infetada, no tratamento conhecido como desvitalização. O objetivo é eliminar a infeção e conservar o dente. É indicada, por exemplo, quando há dor persistente ou sensibilidade prolongada."
+    },
+    "periodontology": {
+      "title": "Periodontologia",
+      "description": "Prevenção e tratamento de doenças das gengivas e do osso que suporta os dentes.",
+      "details": "A periodontologia previne e trata doenças das gengivas e do osso que suporta os dentes, como a gengivite e a periodontite. Gengivas que sangram, mau hálito persistente ou dentes a abanar são sinais que justificam uma avaliação."
+    },
+    "oralSurgery": {
+      "title": "Cirurgia oral",
+      "description": "Extrações e outras pequenas cirurgias na boca, após avaliação individual.",
+      "details": "A cirurgia oral trata situações que exigem uma intervenção na boca, como a extração de dentes, incluindo os do siso. Antes de qualquer cirurgia, o médico dentista avalia o caso, explica o procedimento e indica os cuidados a ter depois."
+    },
+    "dentalProsthesis": {
+      "title": "Prótese dentária",
+      "description": "Substituição de dentes em falta com próteses fixas ou removíveis.",
+      "details": "A prótese dentária repõe dentes em falta ou muito danificados, para ajudar a mastigar, falar e sorrir. Pode ser fixa ou removível. A escolha depende de uma avaliação individual, em que são explicadas as alternativas."
+    },
+    "clinicalTests": {
+      "title": "Análises clínicas",
+      "description": "Análises clínicas: contacte-nos para saber como marcar.",
+      "details": "As análises clínicas ajudam a avaliar o estado de saúde, por exemplo antes de alguns tratamentos. Contacte-nos para saber que análises estão disponíveis, como marcar e que preparação é necessária."
+    },
+    "electrocardiogram": {
+      "title": "Eletrocardiograma",
+      "description": "Exame que regista a atividade elétrica do coração.",
+      "details": "O eletrocardiograma regista a atividade elétrica do coração. É rápido e indolor, e é feito quando há indicação para isso. Contacte-nos para saber como marcar."
+    },
+    "physiotherapy": {
+      "title": "Fisioterapia",
+      "description": "Avaliação e acompanhamento do movimento e da função física.",
+      "details": "A fisioterapia avalia e acompanha problemas de movimento, força e mobilidade. O plano depende de uma avaliação individual. Contacte-nos para saber como marcar."
+    },
+    "psychology": {
+      "title": "Psicologia",
+      "description": "Consultas de psicologia, após marcação.",
+      "details": "As consultas de psicologia são um espaço de avaliação e acompanhamento, adaptado a cada pessoa. Contacte-nos para saber como marcar."
+    }
+  },
+  "backToServices": "Ver todos os serviços",
+  "learnMore": "Saber mais",
+  "categories": {
+    "dental": "Medicina dentária",
+    "prosthesis": "Próteses dentárias",
+    "health": "Outras áreas de saúde"
+  },
+  "seoLocation": "na Charneca",
+  "seoSuffix": "Charneca da Caparica."
+}
