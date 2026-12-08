@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "Services in Montijo",
+    "description": "Implants, orthodontics, root canals, prostheses, children’s and cosmetic dentistry in Montijo."
+  },
+  "title": "Services",
+  "subtitle": "Several areas of dentistry in one place.",
+  "items": {
+    "implantology": {
+      "title": "Implant dentistry",
+      "description": "Dental implants to replace missing teeth.",
+      "details": "Implant dentistry places implants that replace the root of missing teeth and support artificial teeth. Suitability depends on each person’s oral and general health and is assessed in a visit."
+    },
+    "prosthodontics": {
+      "title": "Prosthodontics",
+      "description": "Oral rehabilitation with fixed or removable prostheses.",
+      "details": "Prosthodontics restores the mouth with fixed or removable dental prostheses to help you chew, speak and smile. The choice depends on an individual assessment where the alternatives are explained."
+    },
+    "endodontics": {
+      "title": "Endodontics",
+      "description": "Root canal treatment.",
+      "details": "Endodontics treats the inside of the tooth and its root canals when the pulp is inflamed or infected. Known as root canal treatment, it aims to keep the tooth."
+    },
+    "periodontology": {
+      "title": "Periodontology",
+      "description": "Prevention and treatment of gum disease.",
+      "details": "Periodontology prevents and treats diseases of the gums and the structures supporting the teeth. Bleeding gums, persistent bad breath or loose teeth are reasons for an assessment."
+    },
+    "oralSurgery": {
+      "title": "Oral surgery",
+      "description": "Extractions, including wisdom teeth, and minor surgery.",
+      "details": "Oral surgery covers extractions, such as wisdom teeth, and minor surgery in the mouth. Beforehand the dentist assesses the case, explains the procedure and gives aftercare instructions."
+    },
+    "paediatricDentistry": {
+      "title": "Children’s dentistry",
+      "description": "Oral health for babies, children and teenagers.",
+      "details": "Children’s dentistry looks after the oral health of babies, children and teenagers, with prevention, follow-up of growing teeth and advice for parents."
+    },
+    "orthodontics": {
+      "title": "Orthodontics",
+      "description": "Braces to correct tooth alignment and bite.",
+      "details": "Orthodontics uses appliances to correct tooth alignment and the way teeth meet. It suits children, teenagers and adults, after an assessment that sets the plan."
+    },
+    "aestheticDentistry": {
+      "title": "Cosmetic dentistry",
+      "description": "Whitening and treatments for the colour and look of your smile.",
+      "details": "Cosmetic dentistry includes whitening and other treatments for the colour and appearance of teeth. An assessment first checks oral health and explains what is suitable."
+    }
+  },
+  "backToServices": "See all services",
+  "learnMore": "Learn more",
+  "categories": {
+    "health": "Oral health",
+    "rehabilitation": "Oral rehabilitation",
+    "aesthetics": "Alignment and aesthetics"
+  },
+  "seoLocation": "in Montijo",
+  "seoSuffix": "Montijo."
+}

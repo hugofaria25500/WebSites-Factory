@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "Serviços no Montijo",
+    "description": "Implantes, ortodontia, endodontia, próteses, odontopediatria e estética dentária no Montijo."
+  },
+  "title": "Serviços",
+  "subtitle": "Várias áreas da medicina dentária no mesmo sítio.",
+  "items": {
+    "implantology": {
+      "title": "Implantologia",
+      "description": "Implantes dentários para substituir dentes em falta.",
+      "details": "A implantologia oral coloca implantes que substituem a raiz de dentes em falta e servem de apoio a dentes artificiais. A indicação depende da saúde oral e geral de cada pessoa e é avaliada em consulta."
+    },
+    "prosthodontics": {
+      "title": "Prostodontia",
+      "description": "Reabilitação oral com próteses fixas ou removíveis.",
+      "details": "A prostodontia reabilita a boca com próteses dentárias fixas ou removíveis, para ajudar a mastigar, falar e sorrir. A escolha depende de uma avaliação individual, em que são explicadas as alternativas."
+    },
+    "endodontics": {
+      "title": "Endodontia",
+      "description": "Desvitalizações e tratamento dos canais radiculares.",
+      "details": "A endodontia trata o interior do dente e os canais das raízes, quando a polpa está inflamada ou infetada. É o tratamento conhecido como desvitalização e procura conservar o dente."
+    },
+    "periodontology": {
+      "title": "Periodontologia",
+      "description": "Prevenção e tratamento das doenças das gengivas.",
+      "details": "A periodontologia previne e trata doenças das gengivas e das estruturas que suportam os dentes. Gengivas que sangram, mau hálito persistente ou dentes a abanar justificam uma avaliação."
+    },
+    "oralSurgery": {
+      "title": "Cirurgia oral",
+      "description": "Extrações, incluindo dentes do siso, e pequenas cirurgias.",
+      "details": "A cirurgia oral inclui extrações dentárias, como as dos dentes do siso, e pequenas cirurgias na boca. Antes, o médico dentista avalia o caso, explica o procedimento e indica os cuidados a ter depois."
+    },
+    "paediatricDentistry": {
+      "title": "Odontopediatria",
+      "description": "Saúde oral de bebés, crianças e adolescentes.",
+      "details": "A odontopediatria dedica-se à saúde oral de bebés, crianças e adolescentes, com prevenção, acompanhamento do crescimento dos dentes e conselhos para os pais."
+    },
+    "orthodontics": {
+      "title": "Ortodontia",
+      "description": "Aparelhos para corrigir o alinhamento dos dentes e a mordida.",
+      "details": "A ortodontia usa aparelhos para corrigir o alinhamento dos dentes e a forma como encaixam. É possível em crianças, jovens e adultos, depois de uma avaliação que define o plano."
+    },
+    "aestheticDentistry": {
+      "title": "Estética dentária",
+      "description": "Branqueamento e tratamentos para a cor e a aparência do sorriso.",
+      "details": "A estética dentária inclui o branqueamento e outros tratamentos para a cor e a aparência dos dentes. Antes é feita uma avaliação, para confirmar a saúde oral e explicar o que é adequado."
+    }
+  },
+  "backToServices": "Ver todos os serviços",
+  "learnMore": "Saber mais",
+  "categories": {
+    "health": "Saúde oral",
+    "rehabilitation": "Reabilitação oral",
+    "aesthetics": "Alinhamento e estética"
+  },
+  "seoLocation": "no Montijo",
+  "seoSuffix": "Montijo."
+}
