@@ -15,10 +15,10 @@ describe('usePageSeo', () => {
       usePageSeo({ title: 'Serviços', description: 'Os nossos serviços.', path: '/servicos' });
     });
 
-    expect(document.title).toBe(`Serviços | ${site.name}`);
+    expect(document.title).toBe(`${site.name} | Serviços`);
     expect(head('meta[name="description"]', 'content')).toBe('Os nossos serviços.');
     expect(head('link[rel="canonical"]', 'href')).toBe(`${site.url}/servicos`);
-    expect(head('meta[property="og:title"]', 'content')).toBe(`Serviços | ${site.name}`);
+    expect(head('meta[property="og:title"]', 'content')).toBe(`${site.name} | Serviços`);
     expect(head('meta[property="og:url"]', 'content')).toBe(`${site.url}/servicos`);
   });
 

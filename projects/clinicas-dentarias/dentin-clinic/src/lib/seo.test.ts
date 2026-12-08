@@ -21,7 +21,7 @@ describe('seo', () => {
   });
 
   it('adds the site name to page titles, except on the home page', () => {
-    expect(pageTitle('Clínica', 'Serviços')).toBe('Serviços | Clínica');
+    expect(pageTitle('Clínica', 'Serviços')).toBe('Clínica | Serviços');
     expect(pageTitle('Clínica')).toBe('Clínica');
   });
 
@@ -72,7 +72,7 @@ describe('seo', () => {
 
 describe('seo of a single page', () => {
   const page = {
-    title: 'Endodontia em Azeitão | Dentin Clinic',
+    title: 'Dentin Clinic | Endodontia em Azeitão',
     description: 'Consultas de endodontia.',
     path: '/servicos/endodontia',
   };
@@ -83,7 +83,7 @@ describe('seo of a single page', () => {
       jsonLd: [buildBreadcrumbJsonLd(site, [{ name: 'Início', path: '/' }])],
     });
 
-    expect(tags).toContain('<title>Endodontia em Azeitão | Dentin Clinic</title>');
+    expect(tags).toContain('<title>Dentin Clinic | Endodontia em Azeitão</title>');
     expect(tags).toContain(
       '<link rel="canonical" href="https://www.example.pt/servicos/endodontia" />',
     );

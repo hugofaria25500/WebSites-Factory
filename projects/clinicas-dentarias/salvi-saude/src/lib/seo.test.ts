@@ -21,7 +21,7 @@ describe('seo', () => {
   });
 
   it('adds the site name to page titles, except on the home page', () => {
-    expect(pageTitle('Clínica', 'Serviços')).toBe('Serviços | Clínica');
+    expect(pageTitle('Clínica', 'Serviços')).toBe('Clínica | Serviços');
     expect(pageTitle('Clínica')).toBe('Clínica');
   });
 
@@ -73,7 +73,7 @@ describe('seo', () => {
 
 describe('seo of a single page', () => {
   const page = {
-    title: 'Pediatria na Amora | Salvi-Saúde',
+    title: 'Salvi-Saúde | Pediatria na Amora',
     description: 'Consultas de pediatria.',
     path: '/servicos/pediatria',
   };
@@ -84,7 +84,7 @@ describe('seo of a single page', () => {
       jsonLd: [buildBreadcrumbJsonLd(site, [{ name: 'Início', path: '/' }])],
     });
 
-    expect(tags).toContain('<title>Pediatria na Amora | Salvi-Saúde</title>');
+    expect(tags).toContain('<title>Salvi-Saúde | Pediatria na Amora</title>');
     expect(tags).toContain(
       '<link rel="canonical" href="https://www.example.pt/servicos/pediatria" />',
     );

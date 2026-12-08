@@ -57,7 +57,7 @@ test('every page has its own title, canonical, heading and structured data in th
 test('a service page describes the service for Google', async ({ request }) => {
   const html = await (await request.get('/servicos/endodontia')).text();
 
-  expect(html).toContain('<title>Endodontia na Charneca');
+  expect(html).toContain('<title>MDS Dentaclinic | Endodontia na Charneca</title>');
   expect(html).toContain('"@type":"Service"');
   expect(html).toContain('"@type":"BreadcrumbList"');
 });
